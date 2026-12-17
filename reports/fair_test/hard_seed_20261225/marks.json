@@ -1,0 +1,7239 @@
+{
+ "seed": 20261225,
+ "locked_predictions_sha256": "13a9cbcd42f0b79153da2242c41c7bc061db8f2337294b99558ece2dc10b6ef2",
+ "commit": "2165fb00635c732e60803a11ee42a651635293a2",
+ "config_sha256": "d7b551bb7e1b9c476912287fab4de54878eab7eda1964c3c25d3df7ce683e4e0",
+ "mode": "hard",
+ "summary": {
+  "like our model": {
+   "microscopes": 20,
+   "one_scan": {
+    "no correction": {
+     "median": [
+      66.05,
+      597.4
+     ],
+     "worst": [
+      216.04,
+      1562.64
+     ]
+    },
+    "constant speed": {
+     "median": [
+      49.99,
+      359.39
+     ],
+     "worst": [
+      244.52,
+      1954.18
+     ]
+    },
+    "live sensors": {
+     "median": [
+      4.33,
+      38.29
+     ],
+     "worst": [
+      3606.03,
+      131.43
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      24.54,
+      162.49
+     ],
+     "worst": [
+      10700.49,
+      419.63
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      4.95,
+      17.8
+     ],
+     "worst": [
+      22.74,
+      75.13
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      2.74,
+      5.94
+     ],
+     "worst": [
+      1144.31,
+      88.36
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      2.49,
+      4.52
+     ],
+     "worst": [
+      1462.09,
+      107.07
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      2.88,
+      5.44
+     ],
+     "worst": [
+      1306.66,
+      108.18
+     ]
+    }
+   },
+   "one_scan_levelled": {
+    "no correction": {
+     "median": [
+      3.06,
+      21.34
+     ],
+     "worst": [
+      14.75,
+      131.02
+     ]
+    },
+    "constant speed": {
+     "median": [
+      3.06,
+      21.34
+     ],
+     "worst": [
+      14.75,
+      131.02
+     ]
+    },
+    "live sensors": {
+     "median": [
+      1.7,
+      11.23
+     ],
+     "worst": [
+      41.07,
+      63.23
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      3.68,
+      22.05
+     ],
+     "worst": [
+      82.75,
+      85.74
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      0.63,
+      3.74
+     ],
+     "worst": [
+      3.85,
+      12.76
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      0.38,
+      1.22
+     ],
+     "worst": [
+      18.64,
+      8.19
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      0.38,
+      0.9
+     ],
+     "worst": [
+      30.91,
+      12.66
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      0.46,
+      1.11
+     ],
+     "worst": [
+      17.84,
+      9.38
+     ]
+    }
+   },
+   "pair": {
+    "no correction": {
+     "median": [
+      51.53,
+      244.62
+     ],
+     "worst": [
+      319.16,
+      2124.65
+     ]
+    },
+    "forecast only": {
+     "median": [
+      1.16,
+      1.91
+     ],
+     "worst": [
+      1030.27,
+      20.73
+     ]
+    },
+    "two directions, model": {
+     "median": [
+      1.62,
+      0.59
+     ],
+     "worst": [
+      1030.26,
+      18.65
+     ]
+    },
+    "two directions, no model": {
+     "median": [
+      76.89,
+      11.03
+     ],
+     "worst": [
+      496.0,
+      1937.13
+     ]
+    },
+    "two directions if they agree, else forecast": {
+     "median": [
+      1.16,
+      1.91
+     ],
+     "worst": [
+      1030.27,
+      20.73
+     ]
+    }
+   },
+   "our_height_better_than": {
+    "no correction": 20,
+    "constant speed": 20,
+    "live sensors": 19,
+    "no physics, fitted to images": 20,
+    "model fitted to sensors": 16,
+    "model fitted to images and sensors": 11,
+    "flexible model fitted to images": 10
+   },
+   "two_directions_agree": {
+    "model": 0,
+    "no model": 0
+   }
+  },
+  "wired at random": {
+   "microscopes": 20,
+   "one_scan": {
+    "no correction": {
+     "median": [
+      106.86,
+      448.53
+     ],
+     "worst": [
+      185.92,
+      814.08
+     ]
+    },
+    "constant speed": {
+     "median": [
+      76.48,
+      310.85
+     ],
+     "worst": [
+      146.9,
+      688.92
+     ]
+    },
+    "live sensors": {
+     "median": [
+      6.58,
+      21.21
+     ],
+     "worst": [
+      3166.23,
+      2864.48
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      24.76,
+      133.03
+     ],
+     "worst": [
+      5700.28,
+      894.84
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      12.18,
+      49.77
+     ],
+     "worst": [
+      43.73,
+      295.35
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      6.23,
+      16.63
+     ],
+     "worst": [
+      3544.27,
+      156.29
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      2.88,
+      7.14
+     ],
+     "worst": [
+      2180.76,
+      315.04
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      4.05,
+      10.65
+     ],
+     "worst": [
+      2745.42,
+      230.06
+     ]
+    }
+   },
+   "one_scan_levelled": {
+    "no correction": {
+     "median": [
+      4.42,
+      19.19
+     ],
+     "worst": [
+      8.75,
+      48.69
+     ]
+    },
+    "constant speed": {
+     "median": [
+      4.42,
+      19.19
+     ],
+     "worst": [
+      8.75,
+      48.69
+     ]
+    },
+    "live sensors": {
+     "median": [
+      2.08,
+      8.8
+     ],
+     "worst": [
+      173.37,
+      40.41
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      4.68,
+      14.54
+     ],
+     "worst": [
+      258.27,
+      44.34
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      2.06,
+      9.07
+     ],
+     "worst": [
+      8.7,
+      102.23
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      1.01,
+      3.35
+     ],
+     "worst": [
+      197.47,
+      23.3
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      0.45,
+      1.57
+     ],
+     "worst": [
+      92.64,
+      31.13
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      0.56,
+      1.78
+     ],
+     "worst": [
+      98.06,
+      28.56
+     ]
+    }
+   },
+   "pair": {
+    "no correction": {
+     "median": [
+      57.28,
+      288.72
+     ],
+     "worst": [
+      284.25,
+      1339.37
+     ]
+    },
+    "forecast only": {
+     "median": [
+      1.63,
+      2.68
+     ],
+     "worst": [
+      4751.72,
+      116.31
+     ]
+    },
+    "two directions, model": {
+     "median": [
+      2.51,
+      1.13
+     ],
+     "worst": [
+      4751.82,
+      116.31
+     ]
+    },
+    "two directions, no model": {
+     "median": [
+      187.31,
+      5.82
+     ],
+     "worst": [
+      365.35,
+      1339.37
+     ]
+    },
+    "two directions if they agree, else forecast": {
+     "median": [
+      1.63,
+      2.68
+     ],
+     "worst": [
+      4751.72,
+      116.31
+     ]
+    }
+   },
+   "our_height_better_than": {
+    "no correction": 20,
+    "constant speed": 20,
+    "live sensors": 17,
+    "no physics, fitted to images": 20,
+    "model fitted to sensors": 15,
+    "model fitted to images and sensors": 13,
+    "flexible model fitted to images": 6
+   },
+   "two_directions_agree": {
+    "model": 0,
+    "no model": 0
+   }
+  },
+  "heat spreads gradually": {
+   "microscopes": 20,
+   "one_scan": {
+    "no correction": {
+     "median": [
+      50.62,
+      378.35
+     ],
+     "worst": [
+      151.04,
+      903.41
+     ]
+    },
+    "constant speed": {
+     "median": [
+      58.87,
+      240.31
+     ],
+     "worst": [
+      199.49,
+      1189.64
+     ]
+    },
+    "live sensors": {
+     "median": [
+      5.17,
+      18.12
+     ],
+     "worst": [
+      26.3,
+      145.53
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      19.35,
+      113.3
+     ],
+     "worst": [
+      48.61,
+      218.93
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      5.06,
+      20.85
+     ],
+     "worst": [
+      12.55,
+      31.44
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      2.69,
+      5.89
+     ],
+     "worst": [
+      6.98,
+      25.7
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      2.36,
+      4.3
+     ],
+     "worst": [
+      6.38,
+      40.45
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      2.45,
+      4.81
+     ],
+     "worst": [
+      6.12,
+      21.42
+     ]
+    }
+   },
+   "one_scan_levelled": {
+    "no correction": {
+     "median": [
+      3.91,
+      16.14
+     ],
+     "worst": [
+      14.0,
+      82.32
+     ]
+    },
+    "constant speed": {
+     "median": [
+      3.91,
+      16.14
+     ],
+     "worst": [
+      14.0,
+      82.32
+     ]
+    },
+    "live sensors": {
+     "median": [
+      1.67,
+      7.69
+     ],
+     "worst": [
+      8.28,
+      46.98
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      3.44,
+      19.83
+     ],
+     "worst": [
+      10.09,
+      37.7
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      0.69,
+      2.57
+     ],
+     "worst": [
+      3.02,
+      12.81
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      0.45,
+      0.9
+     ],
+     "worst": [
+      1.33,
+      3.7
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      0.38,
+      0.86
+     ],
+     "worst": [
+      3.34,
+      20.44
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      0.43,
+      1.2
+     ],
+     "worst": [
+      1.13,
+      4.09
+     ]
+    }
+   },
+   "pair": {
+    "no correction": {
+     "median": [
+      35.12,
+      235.44
+     ],
+     "worst": [
+      126.8,
+      1065.35
+     ]
+    },
+    "forecast only": {
+     "median": [
+      1.02,
+      1.73
+     ],
+     "worst": [
+      3.77,
+      12.56
+     ]
+    },
+    "two directions, model": {
+     "median": [
+      1.15,
+      0.5
+     ],
+     "worst": [
+      5.33,
+      2.09
+     ]
+    },
+    "two directions, no model": {
+     "median": [
+      56.37,
+      3.21
+     ],
+     "worst": [
+      528.73,
+      692.76
+     ]
+    },
+    "two directions if they agree, else forecast": {
+     "median": [
+      1.02,
+      1.73
+     ],
+     "worst": [
+      3.77,
+      12.56
+     ]
+    }
+   },
+   "our_height_better_than": {
+    "no correction": 20,
+    "constant speed": 20,
+    "live sensors": 19,
+    "no physics, fitted to images": 20,
+    "model fitted to sensors": 15,
+    "model fitted to images and sensors": 12,
+    "flexible model fitted to images": 9
+   },
+   "two_directions_agree": {
+    "model": 0,
+    "no model": 0
+   }
+  },
+  "all": {
+   "microscopes": 60,
+   "one_scan": {
+    "no correction": {
+     "median": [
+      64.46,
+      445.72
+     ],
+     "worst": [
+      216.04,
+      1562.64
+     ]
+    },
+    "constant speed": {
+     "median": [
+      60.27,
+      307.44
+     ],
+     "worst": [
+      244.52,
+      1954.18
+     ]
+    },
+    "live sensors": {
+     "median": [
+      5.68,
+      26.99
+     ],
+     "worst": [
+      3606.03,
+      2864.48
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      21.18,
+      128.42
+     ],
+     "worst": [
+      10700.49,
+      894.84
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      7.24,
+      25.53
+     ],
+     "worst": [
+      43.73,
+      295.35
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      3.46,
+      6.82
+     ],
+     "worst": [
+      3544.27,
+      156.29
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      2.54,
+      4.85
+     ],
+     "worst": [
+      2180.76,
+      315.04
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      2.75,
+      5.94
+     ],
+     "worst": [
+      2745.42,
+      230.06
+     ]
+    }
+   },
+   "one_scan_levelled": {
+    "no correction": {
+     "median": [
+      3.73,
+      19.42
+     ],
+     "worst": [
+      14.75,
+      131.02
+     ]
+    },
+    "constant speed": {
+     "median": [
+      3.73,
+      19.42
+     ],
+     "worst": [
+      14.75,
+      131.02
+     ]
+    },
+    "live sensors": {
+     "median": [
+      1.79,
+      9.25
+     ],
+     "worst": [
+      173.37,
+      63.23
+     ]
+    },
+    "no physics, fitted to images": {
+     "median": [
+      3.77,
+      17.58
+     ],
+     "worst": [
+      258.27,
+      85.74
+     ]
+    },
+    "model fitted to sensors": {
+     "median": [
+      1.33,
+      4.64
+     ],
+     "worst": [
+      8.7,
+      102.23
+     ]
+    },
+    "model fitted to images and sensors": {
+     "median": [
+      0.6,
+      1.37
+     ],
+     "worst": [
+      197.47,
+      23.3
+     ]
+    },
+    "flexible model fitted to images": {
+     "median": [
+      0.41,
+      0.93
+     ],
+     "worst": [
+      92.64,
+      31.13
+     ]
+    },
+    "model fitted to images": {
+     "median": [
+      0.49,
+      1.28
+     ],
+     "worst": [
+      98.06,
+      28.56
+     ]
+    }
+   },
+   "pair": {
+    "no correction": {
+     "median": [
+      44.1,
+      267.81
+     ],
+     "worst": [
+      319.16,
+      2124.65
+     ]
+    },
+    "forecast only": {
+     "median": [
+      1.22,
+      1.93
+     ],
+     "worst": [
+      4751.72,
+      116.31
+     ]
+    },
+    "two directions, model": {
+     "median": [
+      1.45,
+      0.59
+     ],
+     "worst": [
+      4751.82,
+      116.31
+     ]
+    },
+    "two directions, no model": {
+     "median": [
+      101.18,
+      5.83
+     ],
+     "worst": [
+      528.73,
+      1937.13
+     ]
+    },
+    "two directions if they agree, else forecast": {
+     "median": [
+      1.22,
+      1.93
+     ],
+     "worst": [
+      4751.72,
+      116.31
+     ]
+    }
+   },
+   "our_height_better_than": {
+    "no correction": 60,
+    "constant speed": 60,
+    "live sensors": 55,
+    "no physics, fitted to images": 60,
+    "model fitted to sensors": 46,
+    "model fitted to images and sensors": 36,
+    "flexible model fitted to images": 25
+   },
+   "two_directions_agree": {
+    "model": 0,
+    "no model": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "kind": "like our model",
+   "plan": [
+    50.3,
+    10.6,
+    6.2,
+    4.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     51.12682480470637,
+     963.8119550722755
+    ],
+    "constant speed": [
+     50.761905968066706,
+     746.517211765104
+    ],
+    "live sensors": [
+     642.6218592449857,
+     71.10380507261014
+    ],
+    "no physics, fitted to images": [
+     2278.771289599077,
+     177.59645136406465
+    ],
+    "model fitted to sensors": [
+     5.327391158302748,
+     28.891186923138193
+    ],
+    "model fitted to images and sensors": [
+     188.18722113623454,
+     88.360563953249
+    ],
+    "flexible model fitted to images": [
+     616.3032876272401,
+     84.68240842434372
+    ],
+    "model fitted to images": [
+     224.98862014343538,
+     108.17837731027068
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.1203625941492468,
+     39.5819248853877
+    ],
+    "constant speed": [
+     3.1203625941492468,
+     39.5819248853877
+    ],
+    "live sensors": [
+     30.14804033334458,
+     17.484590378843794
+    ],
+    "no physics, fitted to images": [
+     19.50749751965678,
+     14.556926360127456
+    ],
+    "model fitted to sensors": [
+     0.5827875810790463,
+     4.61446657641392
+    ],
+    "model fitted to images and sensors": [
+     18.638235413458645,
+     5.15418700088407
+    ],
+    "flexible model fitted to images": [
+     30.90784285297082,
+     12.660178019450674
+    ],
+    "model fitted to images": [
+     17.729609897662524,
+     4.975342309523514
+    ]
+   },
+   "pair_start_min": 9.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     39.338832071212344,
+     602.4441796288583
+    ],
+    "forecast only": [
+     32.730605131996846,
+     15.163095061308852
+    ],
+    "two directions, model": [
+     76.13485367725951,
+     4.5612627192664315
+    ],
+    "two directions, no model": [
+     39.338832071212344,
+     602.4441796288583
+    ],
+    "two directions if they agree, else forecast": [
+     32.730605131996846,
+     15.163095061308852
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 2.9697074005557895,
+    "no model": 49.98858517074007
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    35.2,
+    7.7,
+    20.1,
+    3.8,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     125.77296281935735,
+     745.8894170033179
+    ],
+    "constant speed": [
+     103.29672309630331,
+     558.9580744584009
+    ],
+    "live sensors": [
+     4.153972061061938,
+     48.22752992799601
+    ],
+    "no physics, fitted to images": [
+     28.159295752136913,
+     192.60157412467896
+    ],
+    "model fitted to sensors": [
+     22.74291228454185,
+     38.687334548732274
+    ],
+    "model fitted to images and sensors": [
+     1.385762956380799,
+     5.720194089165792
+    ],
+    "flexible model fitted to images": [
+     1.5955152986382348,
+     5.729903677866293
+    ],
+    "model fitted to images": [
+     1.6407979250666536,
+     6.330866303429598
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     6.376091075410376,
+     29.813425062204207
+    ],
+    "constant speed": [
+     6.376091075410376,
+     29.813425062204207
+    ],
+    "live sensors": [
+     1.356217475577841,
+     12.453494151549695
+    ],
+    "no physics, fitted to images": [
+     3.5319990749896157,
+     29.150847361132158
+    ],
+    "model fitted to sensors": [
+     3.8549225471635857,
+     11.554870164533027
+    ],
+    "model fitted to images and sensors": [
+     0.281860408011271,
+     1.1582026344015173
+    ],
+    "flexible model fitted to images": [
+     0.3665907815730253,
+     1.0659152761059991
+    ],
+    "model fitted to images": [
+     0.3620730401394777,
+     1.2885030875233177
+    ]
+   },
+   "pair_start_min": 22.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     64.30247134304359,
+     643.0839910545852
+    ],
+    "forecast only": [
+     1.2737644034150377,
+     3.4905140503554106
+    ],
+    "two directions, model": [
+     1.757000546431889,
+     0.8860500740229419
+    ],
+    "two directions, no model": [
+     62.56500198228039,
+     556.6921811367981
+    ],
+    "two directions if they agree, else forecast": [
+     1.2737644034150377,
+     3.4905140503554106
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.1228680618017282,
+    "no model": 49.989193391883674
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    34.5,
+    13.1,
+    16.0,
+    3.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     63.67912955727948,
+     252.6692881395975
+    ],
+    "constant speed": [
+     89.95701071492289,
+     203.70522766815273
+    ],
+    "live sensors": [
+     9.64073234980507,
+     18.934239489287783
+    ],
+    "no physics, fitted to images": [
+     20.914776941465572,
+     62.70273848349279
+    ],
+    "model fitted to sensors": [
+     2.8093075777707774,
+     9.229512169542565
+    ],
+    "model fitted to images and sensors": [
+     1.493170928310289,
+     2.881426231669253
+    ],
+    "flexible model fitted to images": [
+     1.6972055221726607,
+     3.067946765671012
+    ],
+    "model fitted to images": [
+     2.0316238616633915,
+     2.6741805373320915
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     6.494059078280583,
+     12.281668319395713
+    ],
+    "constant speed": [
+     6.494059078280583,
+     12.281668319395713
+    ],
+    "live sensors": [
+     3.5792673619865574,
+     7.0455913944412
+    ],
+    "no physics, fitted to images": [
+     4.174300116459693,
+     12.858551947057029
+    ],
+    "model fitted to sensors": [
+     0.44559331632047483,
+     2.6131816112230277
+    ],
+    "model fitted to images and sensors": [
+     0.3559526015188688,
+     0.6054174396338682
+    ],
+    "flexible model fitted to images": [
+     0.3962555097212722,
+     0.4192922833984394
+    ],
+    "model fitted to images": [
+     0.40602297181375196,
+     0.31027093086153557
+    ]
+   },
+   "pair_start_min": 16.2,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     58.641532343230324,
+     112.72768106298574
+    ],
+    "forecast only": [
+     0.69288419782853,
+     0.42984588809669844
+    ],
+    "two directions, model": [
+     1.2786590082505491,
+     0.3000236705135045
+    ],
+    "two directions, no model": [
+     144.11216641466467,
+     7.408059595273036
+    ],
+    "two directions if they agree, else forecast": [
+     0.69288419782853,
+     0.42984588809669844
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6798982873007382,
+    "no model": 2.927466375682698
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    48.7,
+    4.1,
+    20.1,
+    7.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     68.41406579574237,
+     625.7372824012001
+    ],
+    "constant speed": [
+     42.93594027122626,
+     271.2477845615827
+    ],
+    "live sensors": [
+     3.4781509426101906,
+     5.3860144170209185
+    ],
+    "no physics, fitted to images": [
+     10.51961378047093,
+     54.20159305386826
+    ],
+    "model fitted to sensors": [
+     2.596823958235416,
+     8.154096384868168
+    ],
+    "model fitted to images and sensors": [
+     1.5748166286900145,
+     1.834682968373669
+    ],
+    "flexible model fitted to images": [
+     1.773444050515058,
+     2.9447548834356696
+    ],
+    "model fitted to images": [
+     1.7995186208911504,
+     2.3677020112156217
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.7572142456844086,
+     15.198624545603291
+    ],
+    "constant speed": [
+     2.7572142456844086,
+     15.198624545603291
+    ],
+    "live sensors": [
+     1.1448495977652302,
+     2.2868619557528143
+    ],
+    "no physics, fitted to images": [
+     2.3710655010544435,
+     9.326231925421885
+    ],
+    "model fitted to sensors": [
+     0.39367034528345435,
+     0.6006303511076123
+    ],
+    "model fitted to images and sensors": [
+     0.26394989694409743,
+     0.39324597608281375
+    ],
+    "flexible model fitted to images": [
+     0.36958677047191857,
+     0.38016746285813563
+    ],
+    "model fitted to images": [
+     0.3411245888173463,
+     0.35845693312533666
+    ]
+   },
+   "pair_start_min": 22.2,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     25.54356031272193,
+     178.96116734181115
+    ],
+    "forecast only": [
+     0.25385142451709597,
+     0.4514607602382143
+    ],
+    "two directions, model": [
+     0.9146925422855435,
+     0.10964998500027402
+    ],
+    "two directions, no model": [
+     0.8192663797586044,
+     0.10524621960133414
+    ],
+    "two directions if they agree, else forecast": [
+     0.25385142451709597,
+     0.4514607602382143
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6841213578467533,
+    "no model": 0.6823886517803817
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    48.4,
+    13.9,
+    28.0,
+    8.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     125.15862146888136,
+     612.8294792277524
+    ],
+    "constant speed": [
+     103.8814395954924,
+     410.87058236867466
+    ],
+    "live sensors": [
+     10.457333758456063,
+     27.022049775851258
+    ],
+    "no physics, fitted to images": [
+     48.50144630780888,
+     216.35253448488902
+    ],
+    "model fitted to sensors": [
+     11.521160666377355,
+     44.57990037678465
+    ],
+    "model fitted to images and sensors": [
+     2.189431860666643,
+     6.158375336325434
+    ],
+    "flexible model fitted to images": [
+     1.9153873394804037,
+     4.485601499933934
+    ],
+    "model fitted to images": [
+     2.428275514711989,
+     7.168653538925037
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     6.23069916249328,
+     21.2459567193475
+    ],
+    "constant speed": [
+     6.23069916249328,
+     21.2459567193475
+    ],
+    "live sensors": [
+     3.2126044324396252,
+     7.921710957045237
+    ],
+    "no physics, fitted to images": [
+     7.123580610410316,
+     31.33598666436681
+    ],
+    "model fitted to sensors": [
+     1.9076782360637765,
+     12.104748282135947
+    ],
+    "model fitted to images and sensors": [
+     0.466076989188346,
+     1.1066743768248692
+    ],
+    "flexible model fitted to images": [
+     0.43988320674455184,
+     0.4580065660521313
+    ],
+    "model fitted to images": [
+     0.6239615708987359,
+     1.5350545559172115
+    ]
+   },
+   "pair_start_min": 26.1,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     44.42580524423484,
+     150.35459159265446
+    ],
+    "forecast only": [
+     2.244046736517841,
+     4.822012898765717
+    ],
+    "two directions, model": [
+     9.035363767670308,
+     3.8747121488646203
+    ],
+    "two directions, no model": [
+     151.82388062076578,
+     13.526683826329172
+    ],
+    "two directions if they agree, else forecast": [
+     2.244046736517841,
+     4.822012898765717
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.9311078838116552,
+    "no model": 4.478774390938881
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    46.6,
+    7.2,
+    31.4,
+    5.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     52.99659101310342,
+     780.5406325338059
+    ],
+    "constant speed": [
+     42.76776412630396,
+     552.008894017651
+    ],
+    "live sensors": [
+     3.0124755055460226,
+     38.39674220173043
+    ],
+    "no physics, fitted to images": [
+     11.868177578462028,
+     169.16461913563953
+    ],
+    "model fitted to sensors": [
+     11.6314942353829,
+     68.29330043652669
+    ],
+    "model fitted to images and sensors": [
+     1.6839117456152406,
+     6.981552350563198
+    ],
+    "flexible model fitted to images": [
+     1.8569781910911833,
+     3.0014233621134108
+    ],
+    "model fitted to images": [
+     1.7970305793424823,
+     2.914131823039163
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.6167079396613553,
+     31.98856604341789
+    ],
+    "constant speed": [
+     2.6167079396613553,
+     31.98856604341789
+    ],
+    "live sensors": [
+     1.1862292930782208,
+     15.070555050749283
+    ],
+    "no physics, fitted to images": [
+     1.9289076602576318,
+     27.77083774525205
+    ],
+    "model fitted to sensors": [
+     2.1473129468642735,
+     10.79301880998159
+    ],
+    "model fitted to images and sensors": [
+     0.4111264232857794,
+     1.7885675777096735
+    ],
+    "flexible model fitted to images": [
+     0.601525502357449,
+     0.38374060016428213
+    ],
+    "model fitted to images": [
+     0.5060879627185395,
+     0.2441864781491739
+    ]
+   },
+   "pair_start_min": 25.2,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     16.23893141580132,
+     80.76551983254923
+    ],
+    "forecast only": [
+     1.0441637404341086,
+     0.9146360925042393
+    ],
+    "two directions, model": [
+     0.7332618867291887,
+     0.06813178666401574
+    ],
+    "two directions, no model": [
+     0.8037032493740762,
+     0.06792381731759536
+    ],
+    "two directions if they agree, else forecast": [
+     1.0441637404341086,
+     0.9146360925042393
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6637473476289463,
+    "no model": 0.6594681017635682
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    48.8,
+    16.6,
+    5.7,
+    8.8,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     216.0360829125927,
+     1562.638966165627
+    ],
+    "constant speed": [
+     244.52424987413488,
+     1954.1758822749869
+    ],
+    "live sensors": [
+     10.034920036143838,
+     131.4252400104415
+    ],
+    "no physics, fitted to images": [
+     50.856772760816035,
+     419.6272316174438
+    ],
+    "model fitted to sensors": [
+     10.595142901000985,
+     31.850063411049483
+    ],
+    "model fitted to images and sensors": [
+     3.469309215061132,
+     12.38362049554911
+    ],
+    "flexible model fitted to images": [
+     3.5188316551254526,
+     16.853641492054646
+    ],
+    "model fitted to images": [
+     2.8979105105454654,
+     13.438749119402436
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     14.751277031280106,
+     131.01667539938677
+    ],
+    "constant speed": [
+     14.751277031280106,
+     131.01667539938677
+    ],
+    "live sensors": [
+     4.404886308859356,
+     63.229946818309756
+    ],
+    "no physics, fitted to images": [
+     9.764910982570333,
+     85.74357723636774
+    ],
+    "model fitted to sensors": [
+     3.354214772517954,
+     4.472118824047623
+    ],
+    "model fitted to images and sensors": [
+     1.097285938780414,
+     2.1950757451419616
+    ],
+    "flexible model fitted to images": [
+     0.8554336851628772,
+     4.205052805452207
+    ],
+    "model fitted to images": [
+     0.5494763192754519,
+     2.376496859367895
+    ]
+   },
+   "pair_start_min": 0.4,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     319.15807551038205,
+     2124.645248629932
+    ],
+    "forecast only": [
+     2.7922821415950487,
+     8.0299964295284
+    ],
+    "two directions, model": [
+     409.0563992570674,
+     6.619285578634198
+    ],
+    "two directions, no model": [
+     315.70899513459176,
+     1937.1268079730103
+    ],
+    "two directions if they agree, else forecast": [
+     2.7922821415950487,
+     8.0299964295284
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 6.801535337094262,
+    "no model": 49.98686156656865
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    44.2,
+    16.5,
+    5.9,
+    7.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     76.76271220279673,
+     773.2686572366551
+    ],
+    "constant speed": [
+     105.11715188827606,
+     958.6481287351813
+    ],
+    "live sensors": [
+     10.363032908893118,
+     88.72557197478652
+    ],
+    "no physics, fitted to images": [
+     7.131081846584907,
+     62.9844516028117
+    ],
+    "model fitted to sensors": [
+     3.639580466027883,
+     28.630396121382667
+    ],
+    "model fitted to images and sensors": [
+     2.7068869630137002,
+     4.948646575393133
+    ],
+    "flexible model fitted to images": [
+     2.7731247788501094,
+     1.891027702634525
+    ],
+    "model fitted to images": [
+     2.8643119895148255,
+     1.8283337795027839
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     7.499723793423477,
+     65.46228411466768
+    ],
+    "constant speed": [
+     7.499723793423477,
+     65.46228411466768
+    ],
+    "live sensors": [
+     4.065625844435136,
+     36.09633328050059
+    ],
+    "no physics, fitted to images": [
+     2.626742720274332,
+     24.350716475406973
+    ],
+    "model fitted to sensors": [
+     0.9499612095220279,
+     8.658094537944633
+    ],
+    "model fitted to images and sensors": [
+     0.6202327202937088,
+     1.8192699234353147
+    ],
+    "flexible model fitted to images": [
+     0.8020344145043122,
+     0.9090551859629381
+    ],
+    "model fitted to images": [
+     0.9535727038634645,
+     0.922504631025496
+    ]
+   },
+   "pair_start_min": 7.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     114.16516827116412,
+     1055.7168148976823
+    ],
+    "forecast only": [
+     2.504868153154987,
+     1.2008387076041742
+    ],
+    "two directions, model": [
+     2.593578902211997,
+     1.0108286419913513
+    ],
+    "two directions, no model": [
+     114.16516827116412,
+     1055.7168148976823
+    ],
+    "two directions if they agree, else forecast": [
+     2.504868153154987,
+     1.2008387076041742
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.1870407273539905,
+    "no model": 49.99876659725647
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    21.7,
+    5.6,
+    46.5,
+    3.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     59.85686368738177,
+     363.06680156472805
+    ],
+    "constant speed": [
+     46.48215551242351,
+     331.53214604316713
+    ],
+    "live sensors": [
+     208.54696932324933,
+     39.720622528523094
+    ],
+    "no physics, fitted to images": [
+     465.077188111421,
+     65.80104075659337
+    ],
+    "model fitted to sensors": [
+     4.068452506214976,
+     15.307837014977833
+    ],
+    "model fitted to images and sensors": [
+     174.16661192631966,
+     39.954651953598585
+    ],
+    "flexible model fitted to images": [
+     296.65059676932356,
+     31.571755921244783
+    ],
+    "model fitted to images": [
+     144.35618121977473,
+     37.68594412048571
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.6537328450779016,
+     19.589811832973
+    ],
+    "constant speed": [
+     2.6537328450779016,
+     19.589811832973
+    ],
+    "live sensors": [
+     41.07263746869262,
+     12.272453504674846
+    ],
+    "no physics, fitted to images": [
+     6.919367625133835,
+     10.449726784139514
+    ],
+    "model fitted to sensors": [
+     0.660453544393849,
+     4.439457026975842
+    ],
+    "model fitted to images and sensors": [
+     10.294287004847268,
+     8.191480620062675
+    ],
+    "flexible model fitted to images": [
+     7.003171031671488,
+     6.705323889332702
+    ],
+    "model fitted to images": [
+     11.169865310804363,
+     8.070987070747346
+    ]
+   },
+   "pair_start_min": 47.6,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     65.11177288342365,
+     463.02176747678504
+    ],
+    "forecast only": [
+     27.529872479211356,
+     20.728244870072878
+    ],
+    "two directions, model": [
+     290.606665740259,
+     18.648435202857865
+    ],
+    "two directions, no model": [
+     495.9972289470527,
+     57.10761546634748
+    ],
+    "two directions if they agree, else forecast": [
+     27.529872479211356,
+     20.728244870072878
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 6.32547287701501,
+    "no model": 7.6053434704224
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    41.7,
+    4.2,
+    26.3,
+    6.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     45.51505815506177,
+     581.9715082401826
+    ],
+    "constant speed": [
+     29.000661104043093,
+     349.23013428654326
+    ],
+    "live sensors": [
+     3606.032138058491,
+     79.50829280202494
+    ],
+    "no physics, fitted to images": [
+     10700.494286302974,
+     190.56189449403252
+    ],
+    "model fitted to sensors": [
+     1.8769878721168531,
+     17.497588288842355
+    ],
+    "model fitted to images and sensors": [
+     1144.3077810503228,
+     44.88686179962625
+    ],
+    "flexible model fitted to images": [
+     1462.0920661121156,
+     107.07266177948006
+    ],
+    "model fitted to images": [
+     1306.663050249796,
+     55.5375560884604
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.8814117558476513,
+     21.75948703122155
+    ],
+    "constant speed": [
+     1.8814117558476513,
+     21.75948703122155
+    ],
+    "live sensors": [
+     37.47574774706988,
+     9.79863432758322
+    ],
+    "no physics, fitted to images": [
+     82.75372532810796,
+     13.908695949830479
+    ],
+    "model fitted to sensors": [
+     0.2973361078873834,
+     3.046669894588532
+    ],
+    "model fitted to images and sensors": [
+     14.252314288717406,
+     5.718598940460832
+    ],
+    "flexible model fitted to images": [
+     17.15088237285054,
+     8.585549001105958
+    ],
+    "model fitted to images": [
+     17.84360898685663,
+     9.37872783740213
+    ]
+   },
+   "pair_start_min": 31.6,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     19.3735932951563,
+     413.7345510294218
+    ],
+    "forecast only": [
+     1030.2654486793228,
+     16.958547546329953
+    ],
+    "two directions, model": [
+     1030.2625380897157,
+     16.96207929856433
+    ],
+    "two directions, no model": [
+     56.71202953040727,
+     18.733052557050364
+    ],
+    "two directions if they agree, else forecast": [
+     1030.2654486793228,
+     16.958547546329953
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": Infinity,
+    "no model": 2.102135358838511
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    37.5,
+    3.0,
+    6.4,
+    3.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     89.05100034504441,
+     294.06527647955284
+    ],
+    "constant speed": [
+     49.225498578192926,
+     152.0781202540318
+    ],
+    "live sensors": [
+     3.78515954647918,
+     8.998895022927199
+    ],
+    "no physics, fitted to images": [
+     20.182185564335093,
+     61.87365225303788
+    ],
+    "model fitted to sensors": [
+     3.618680753545217,
+     2.5590593603954743
+    ],
+    "model fitted to images and sensors": [
+     2.771942606537988,
+     2.9662973178446506
+    ],
+    "flexible model fitted to images": [
+     2.8446522719191796,
+     2.9991294269342985
+    ],
+    "model fitted to images": [
+     3.1721797873228295,
+     3.251988888697137
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.989650139445609,
+     9.091918339585195
+    ],
+    "constant speed": [
+     2.989650139445609,
+     9.091918339585195
+    ],
+    "live sensors": [
+     1.4691213924343676,
+     4.347210201006751
+    ],
+    "no physics, fitted to images": [
+     3.0451794766747007,
+     9.44758254864997
+    ],
+    "model fitted to sensors": [
+     0.32397411242823065,
+     0.40479272357391566
+    ],
+    "model fitted to images and sensors": [
+     0.2651582285994111,
+     0.4016382259277633
+    ],
+    "flexible model fitted to images": [
+     0.28775760382741083,
+     0.5501015792694917
+    ],
+    "model fitted to images": [
+     0.26954125683161323,
+     0.38670187631716707
+    ]
+   },
+   "pair_start_min": 8.8,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     74.27256751707885,
+     280.7678645710917
+    ],
+    "forecast only": [
+     0.9761180415496823,
+     0.6979294611366913
+    ],
+    "two directions, model": [
+     1.2857716800242918,
+     0.24067983273379087
+    ],
+    "two directions, no model": [
+     91.21692275406129,
+     5.611197999368382
+    ],
+    "two directions if they agree, else forecast": [
+     0.9761180415496823,
+     0.6979294611366913
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.722949246937518,
+    "no model": 1.7708622002646834
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    33.2,
+    2.4,
+    9.7,
+    4.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     20.396927279638913,
+     718.338049859478
+    ],
+    "constant speed": [
+     18.097066474205356,
+     467.13749179686414
+    ],
+    "live sensors": [
+     3.644059184835182,
+     38.65130185861005
+    ],
+    "no physics, fitted to images": [
+     6.360885871934532,
+     152.6809758233773
+    ],
+    "model fitted to sensors": [
+     3.6740499271616076,
+     18.106930699279683
+    ],
+    "model fitted to images and sensors": [
+     3.0224667436544523,
+     5.512702849663096
+    ],
+    "flexible model fitted to images": [
+     2.9595941553979475,
+     4.945962386637092
+    ],
+    "model fitted to images": [
+     2.9696880406298805,
+     4.55788428224101
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.2974469834511566,
+     30.966534770756784
+    ],
+    "constant speed": [
+     1.2974469834511566,
+     30.966534770756784
+    ],
+    "live sensors": [
+     0.6863048736051948,
+     14.252997101394493
+    ],
+    "no physics, fitted to images": [
+     0.9964352493222814,
+     29.015335480721014
+    ],
+    "model fitted to sensors": [
+     0.43161962026308975,
+     2.164939302355518
+    ],
+    "model fitted to images and sensors": [
+     0.25260584153571264,
+     0.4478919271608074
+    ],
+    "flexible model fitted to images": [
+     0.21798764676195642,
+     0.5112036105531923
+    ],
+    "model fitted to images": [
+     0.23201203055518757,
+     0.6667620755386222
+    ]
+   },
+   "pair_start_min": 5.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     8.748944490831883,
+     839.2225167464582
+    ],
+    "forecast only": [
+     0.8970457631198779,
+     0.22704371384024563
+    ],
+    "two directions, model": [
+     1.640388258594167,
+     0.24554439385402602
+    ],
+    "two directions, no model": [
+     8.748944490831883,
+     839.2225167464582
+    ],
+    "two directions if they agree, else forecast": [
+     0.8970457631198779,
+     0.22704371384024563
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7534261431684551,
+    "no model": 49.99455244561907
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    40.7,
+    8.9,
+    55.5,
+    3.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     21.098602928086915,
+     509.50031538299726
+    ],
+    "constant speed": [
+     25.283386162923385,
+     373.460611886959
+    ],
+    "live sensors": [
+     3.303057406108195,
+     38.18549367869295
+    ],
+    "no physics, fitted to images": [
+     4.863011938922051,
+     121.52963034623049
+    ],
+    "model fitted to sensors": [
+     5.854046458530772,
+     62.58427324615813
+    ],
+    "model fitted to images and sensors": [
+     1.8674241459176468,
+     5.17392060335763
+    ],
+    "flexible model fitted to images": [
+     1.4227485649436364,
+     1.3732612257724768
+    ],
+    "model fitted to images": [
+     1.707835065858254,
+     3.906640834648942
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.7517675444727667,
+     20.4277749668411
+    ],
+    "constant speed": [
+     1.7517675444727667,
+     20.4277749668411
+    ],
+    "live sensors": [
+     0.8670790143704022,
+     11.20575302213159
+    ],
+    "no physics, fitted to images": [
+     0.5861616759010354,
+     16.166765345709937
+    ],
+    "model fitted to sensors": [
+     0.7365584145849782,
+     12.757277335555537
+    ],
+    "model fitted to images and sensors": [
+     0.28525960905975806,
+     1.1259745993173762
+    ],
+    "flexible model fitted to images": [
+     0.26813488697336646,
+     0.553322622305985
+    ],
+    "model fitted to images": [
+     0.3518408036420713,
+     0.6414350906793382
+    ]
+   },
+   "pair_start_min": 36.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     5.830404896384732,
+     50.31876873379126
+    ],
+    "forecast only": [
+     0.4522695285730603,
+     2.6171326299293782
+    ],
+    "two directions, model": [
+     0.8015478403331402,
+     0.11567609950405501
+    ],
+    "two directions, no model": [
+     0.8338806380607687,
+     0.11713269538505121
+    ],
+    "two directions if they agree, else forecast": [
+     0.4522695285730603,
+     2.6171326299293782
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6842897159967243,
+    "no model": 0.685834885349682
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    32.6,
+    15.2,
+    23.6,
+    6.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     85.4026690532937,
+     356.25831613458655
+    ],
+    "constant speed": [
+     104.05816926738667,
+     314.5496445150942
+    ],
+    "live sensors": [
+     11.132774623074772,
+     38.67449327122021
+    ],
+    "no physics, fitted to images": [
+     34.2248863231563,
+     218.2643003277999
+    ],
+    "model fitted to sensors": [
+     5.242533891321567,
+     8.374810786436676
+    ],
+    "model fitted to images and sensors": [
+     3.5143932767128945,
+     9.790632803680964
+    ],
+    "flexible model fitted to images": [
+     2.5564287301726747,
+     7.6202993252837885
+    ],
+    "model fitted to images": [
+     3.366106504388118,
+     7.276704186010787
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     8.43911064508763,
+     22.098905812476467
+    ],
+    "constant speed": [
+     8.43911064508763,
+     22.098905812476467
+    ],
+    "live sensors": [
+     5.604392096203486,
+     18.75261221788113
+    ],
+    "no physics, fitted to images": [
+     3.8234064286046623,
+     39.47776799334418
+    ],
+    "model fitted to sensors": [
+     1.3577991243355152,
+     2.4993612282523707
+    ],
+    "model fitted to images and sensors": [
+     1.320525183132442,
+     3.038949356748997
+    ],
+    "flexible model fitted to images": [
+     0.7830384824521376,
+     1.6348010922140639
+    ],
+    "model fitted to images": [
+     1.253491999984626,
+     2.197858679347826
+    ]
+   },
+   "pair_start_min": 12.4,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     66.14921898774338,
+     178.1542441516208
+    ],
+    "forecast only": [
+     0.2767775741362686,
+     0.6406814394460102
+    ],
+    "two directions, model": [
+     1.2426789774065417,
+     0.11420761114442307
+    ],
+    "two directions, no model": [
+     1.2113688983522761,
+     0.11476558071909503
+    ],
+    "two directions if they agree, else forecast": [
+     0.2767775741362686,
+     0.6406814394460102
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6834846849880424,
+    "no model": 0.6847368506918856
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    38.6,
+    5.7,
+    17.2,
+    4.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     40.949638182995926,
+     293.99698356956173
+    ],
+    "constant speed": [
+     36.55394113087934,
+     197.8065484218699
+    ],
+    "live sensors": [
+     2.854755735664987,
+     14.836483750894413
+    ],
+    "no physics, fitted to images": [
+     15.130046058607244,
+     110.14475206009087
+    ],
+    "model fitted to sensors": [
+     3.670434193211385,
+     11.215443064129335
+    ],
+    "model fitted to images and sensors": [
+     0.986473568429215,
+     2.6514732218363317
+    ],
+    "flexible model fitted to images": [
+     1.0003543309518452,
+     2.2022610178727384
+    ],
+    "model fitted to images": [
+     1.0824293564354053,
+     3.1696931542268594
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.3407570005224727,
+     11.638490492419384
+    ],
+    "constant speed": [
+     2.3407570005224727,
+     11.638490492419384
+    ],
+    "live sensors": [
+     1.4181957596927248,
+     7.216398908795975
+    ],
+    "no physics, fitted to images": [
+     1.584186884505372,
+     13.154297222916384
+    ],
+    "model fitted to sensors": [
+     0.606693854712785,
+     2.8402816949129224
+    ],
+    "model fitted to images and sensors": [
+     0.29440208952557056,
+     1.2853502973273934
+    ],
+    "flexible model fitted to images": [
+     0.25186822809349957,
+     0.884412367443992
+    ],
+    "model fitted to images": [
+     0.2985991367385302,
+     1.3725274430366263
+    ]
+   },
+   "pair_start_min": 13.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     23.532708187607103,
+     78.66616928491945
+    ],
+    "forecast only": [
+     0.5169825848424375,
+     0.29423313286330893
+    ],
+    "two directions, model": [
+     1.093235678824696,
+     0.12575929019450977
+    ],
+    "two directions, no model": [
+     1.0757102827263618,
+     0.12549227887664427
+    ],
+    "two directions if they agree, else forecast": [
+     0.5169825848424375,
+     0.29423313286330893
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7004291935119171,
+    "no model": 0.7000942169449286
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    54.0,
+    3.9,
+    6.8,
+    3.9,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     131.95142104185913,
+     776.5479650307689
+    ],
+    "constant speed": [
+     63.181804709077646,
+     369.55328297321836
+    ],
+    "live sensors": [
+     4.513539795303372,
+     30.72113126578645
+    ],
+    "no physics, fitted to images": [
+     31.402055240209553,
+     190.6496976043967
+    ],
+    "model fitted to sensors": [
+     5.309831343989348,
+     66.95571667047743
+    ],
+    "model fitted to images and sensors": [
+     1.1418661298953061,
+     3.3895144232691763
+    ],
+    "flexible model fitted to images": [
+     1.0654578932347518,
+     2.4046863233102056
+    ],
+    "model fitted to images": [
+     1.0169018138335781,
+     2.503650485768561
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.54579382924136,
+     21.437215519553526
+    ],
+    "constant speed": [
+     3.54579382924136,
+     21.437215519553526
+    ],
+    "live sensors": [
+     1.6703201587617038,
+     11.253191869847662
+    ],
+    "no physics, fitted to images": [
+     4.075882810289425,
+     25.328635885001674
+    ],
+    "model fitted to sensors": [
+     0.5301895159995267,
+     9.33993972724629
+    ],
+    "model fitted to images and sensors": [
+     0.2663723884168625,
+     1.0707302621976713
+    ],
+    "flexible model fitted to images": [
+     0.20499121251945393,
+     0.3831678886519208
+    ],
+    "model fitted to images": [
+     0.20439034080203022,
+     0.3230532709169246
+    ]
+   },
+   "pair_start_min": 4.9,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     174.3370262744859,
+     1056.74282336404
+    ],
+    "forecast only": [
+     0.7960801492557723,
+     0.07717247768425135
+    ],
+    "two directions, model": [
+     1.6015016460252358,
+     0.20371991242629242
+    ],
+    "two directions, no model": [
+     112.9942941984501,
+     0.5050326440024379
+    ],
+    "two directions if they agree, else forecast": [
+     0.7960801492557723,
+     0.07717247768425135
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7047830338111664,
+    "no model": 3.52590579726006
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    37.5,
+    4.0,
+    5.9,
+    6.8,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     93.26969839382116,
+     342.1707217481865
+    ],
+    "constant speed": [
+     64.10166585721235,
+     198.6176750240809
+    ],
+    "live sensors": [
+     4.071543869806395,
+     9.97307451020069
+    ],
+    "no physics, fitted to images": [
+     39.815478815356606,
+     160.6841523969743
+    ],
+    "model fitted to sensors": [
+     14.448568688589091,
+     9.350617060417528
+    ],
+    "model fitted to images and sensors": [
+     3.8432335181143675,
+     8.500266640419794
+    ],
+    "flexible model fitted to images": [
+     2.4137331020456925,
+     4.558528703530111
+    ],
+    "model fitted to images": [
+     2.8932132421158747,
+     6.463076531177444
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.1786073796112815,
+     11.83682484916967
+    ],
+    "constant speed": [
+     4.1786073796112815,
+     11.83682484916967
+    ],
+    "live sensors": [
+     1.7269547084919263,
+     4.622637461400251
+    ],
+    "no physics, fitted to images": [
+     5.070838540054297,
+     21.43181447556068
+    ],
+    "model fitted to sensors": [
+     2.3727428077834487,
+     2.448073646656019
+    ],
+    "model fitted to images and sensors": [
+     0.5773205734264238,
+     1.5825657167210072
+    ],
+    "flexible model fitted to images": [
+     0.3728367503652796,
+     1.0344403606114068
+    ],
+    "model fitted to images": [
+     0.5468969497576324,
+     1.4424242253032244
+    ]
+   },
+   "pair_start_min": 15.0,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     124.0560349417645,
+     196.18205043037423
+    ],
+    "forecast only": [
+     3.377835103665439,
+     8.729628892111162
+    ],
+    "two directions, model": [
+     5.074150564970658,
+     1.60450150779733
+    ],
+    "two directions, no model": [
+     164.6741037282403,
+     8.53589293941229
+    ],
+    "two directions if they agree, else forecast": [
+     3.377835103665439,
+     8.729628892111162
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.3845786941327394,
+    "no model": 6.002275683774659
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    46.4,
+    4.5,
+    45.5,
+    6.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     44.45022921440017,
+     510.1341930830542
+    ],
+    "constant speed": [
+     30.58647921875756,
+     287.9522246348296
+    ],
+    "live sensors": [
+     1.9521293111535933,
+     18.428800637149813
+    ],
+    "no physics, fitted to images": [
+     15.080926731380726,
+     164.29258313653287
+    ],
+    "model fitted to sensors": [
+     1.7379562656490593,
+     9.417564943991398
+    ],
+    "model fitted to images and sensors": [
+     1.4388379945762377,
+     6.653123204858096
+    ],
+    "flexible model fitted to images": [
+     1.4423960672307061,
+     7.802163902193336
+    ],
+    "model fitted to images": [
+     1.418940941392323,
+     7.191510128633674
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.9339686374032243,
+     18.31563344400364
+    ],
+    "constant speed": [
+     1.9339686374032243,
+     18.31563344400364
+    ],
+    "live sensors": [
+     0.7717924733269104,
+     9.270465209872993
+    ],
+    "no physics, fitted to images": [
+     1.774984522731114,
+     22.676830913579792
+    ],
+    "model fitted to sensors": [
+     0.24741276097398385,
+     0.9667893896432659
+    ],
+    "model fitted to images and sensors": [
+     0.23874584959798242,
+     0.9598023597045562
+    ],
+    "flexible model fitted to images": [
+     0.2665264235536172,
+     1.6276563371241564
+    ],
+    "model fitted to images": [
+     0.2446851427572169,
+     0.6203593706042688
+    ]
+   },
+   "pair_start_min": 49.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     22.14836576080178,
+     208.47972461348496
+    ],
+    "forecast only": [
+     1.4129662850000952,
+     4.828176994048719
+    ],
+    "two directions, model": [
+     1.4019320182961796,
+     1.071882206244602
+    ],
+    "two directions, no model": [
+     411.3542089474465,
+     105.979959339962
+    ],
+    "two directions if they agree, else forecast": [
+     1.4129662850000952,
+     4.828176994048719
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.2863260688680458,
+    "no model": 10.552644762809994
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    38.2,
+    9.1,
+    20.3,
+    6.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     119.65089301414687,
+     1093.4532090447271
+    ],
+    "constant speed": [
+     108.08981282411044,
+     1046.71828332168
+    ],
+    "live sensors": [
+     11.209459774714345,
+     83.50179468176114
+    ],
+    "no physics, fitted to images": [
+     28.171169460623847,
+     269.79242536647854
+    ],
+    "model fitted to sensors": [
+     22.126645801375695,
+     75.13492409598969
+    ],
+    "model fitted to images and sensors": [
+     7.490422615329865,
+     14.148122910296042
+    ],
+    "flexible model fitted to images": [
+     7.01372691630174,
+     10.199658193250752
+    ],
+    "model fitted to images": [
+     7.448416348784007,
+     11.417948226722771
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     6.8984592879261415,
+     64.64444674521195
+    ],
+    "constant speed": [
+     6.8984592879261415,
+     64.64444674521195
+    ],
+    "live sensors": [
+     2.991589696261965,
+     25.67957600377419
+    ],
+    "no physics, fitted to images": [
+     4.967717292146705,
+     46.591564969077766
+    ],
+    "model fitted to sensors": [
+     3.7412973074815046,
+     11.547911595442473
+    ],
+    "model fitted to images and sensors": [
+     1.31917064025915,
+     2.5998807921481215
+    ],
+    "flexible model fitted to images": [
+     0.9299047083053872,
+     2.4467762109541216
+    ],
+    "model fitted to images": [
+     1.2945498338142414,
+     2.173935353750059
+    ]
+   },
+   "pair_start_min": 23.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     131.73669718836035,
+     1382.126405749983
+    ],
+    "forecast only": [
+     4.6060005952878615,
+     6.727642914737887
+    ],
+    "two directions, model": [
+     5.595317415093991,
+     2.0384015376338818
+    ],
+    "two directions, no model": [
+     131.73669718836035,
+     1382.126405749983
+    ],
+    "two directions if they agree, else forecast": [
+     4.6060005952878615,
+     6.727642914737887
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.9366467348109149,
+    "no model": 49.99990448863366
+   }
+  },
+  {
+   "kind": "like our model",
+   "plan": [
+    33.0,
+    2.4,
+    44.7,
+    4.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     56.73079190665075,
+     244.45467762202566
+    ],
+    "constant speed": [
+     18.57764184549006,
+     114.50135608918977
+    ],
+    "live sensors": [
+     3.6484631631730666,
+     4.183931622035034
+    ],
+    "no physics, fitted to images": [
+     4.0382765838594095,
+     14.51068381718561
+    ],
+    "model fitted to sensors": [
+     4.664986283605236,
+     9.550862132212274
+    ],
+    "model fitted to images and sensors": [
+     3.5719347251940254,
+     3.490828969149211
+    ],
+    "flexible model fitted to images": [
+     2.8269989906960897,
+     3.2866358003708265
+    ],
+    "model fitted to images": [
+     3.000611270228752,
+     2.9578150464675326
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.2028682533292065,
+     6.701765156203802
+    ],
+    "constant speed": [
+     1.2028682533292065,
+     6.701765156203802
+    ],
+    "live sensors": [
+     0.7257011157543352,
+     1.6632941902951248
+    ],
+    "no physics, fitted to images": [
+     0.860351504790396,
+     3.398983260832536
+    ],
+    "model fitted to sensors": [
+     0.29426293318632946,
+     1.8751902699612792
+    ],
+    "model fitted to images and sensors": [
+     0.33497269819226744,
+     0.42816815158633686
+    ],
+    "flexible model fitted to images": [
+     0.2163949329887679,
+     0.4345982166870526
+    ],
+    "model fitted to images": [
+     0.20508677537069395,
+     0.3085320728013145
+    ]
+   },
+   "pair_start_min": 16.2,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     43.777991901086104,
+     117.52709585733218
+    ],
+    "forecast only": [
+     1.0391397971073753,
+     1.0909153484490457
+    ],
+    "two directions, model": [
+     1.4710881548771666,
+     0.19414427903001388
+    ],
+    "two directions, no model": [
+     0.9473333485944928,
+     0.19635151262459807
+    ],
+    "two directions if they agree, else forecast": [
+     1.0391397971073753,
+     1.0909153484490457
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7032589919550404,
+    "no model": 0.6933615524635972
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    23.0,
+    6.4,
+    5.8,
+    5.0,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     40.153097472342694,
+     697.4036092973944
+    ],
+    "constant speed": [
+     32.03100053225588,
+     688.9249292897503
+    ],
+    "live sensors": [
+     5.450764243611551,
+     46.62395898852695
+    ],
+    "no physics, fitted to images": [
+     14.536256386364093,
+     228.32981388980036
+    ],
+    "model fitted to sensors": [
+     11.279740194926495,
+     78.09974647842381
+    ],
+    "model fitted to images and sensors": [
+     4.99704826540453,
+     14.17778453443341
+    ],
+    "flexible model fitted to images": [
+     4.612364220211727,
+     20.26307088387877
+    ],
+    "model fitted to images": [
+     3.8964075566214755,
+     15.4413155051812
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.9726226737518744,
+     41.045185341585636
+    ],
+    "constant speed": [
+     1.9726226737518744,
+     41.045185341585636
+    ],
+    "live sensors": [
+     1.3723044681590773,
+     16.094351515740104
+    ],
+    "no physics, fitted to images": [
+     2.482302669843107,
+     42.33108817601808
+    ],
+    "model fitted to sensors": [
+     2.3112045988900936,
+     13.483291998980627
+    ],
+    "model fitted to images and sensors": [
+     1.1949721297996803,
+     3.439010013098816
+    ],
+    "flexible model fitted to images": [
+     0.746083633121888,
+     2.180032073626066
+    ],
+    "model fitted to images": [
+     0.5692672616266021,
+     1.7775571901367035
+    ]
+   },
+   "pair_start_min": 4.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     38.32949533193564,
+     354.2973213820998
+    ],
+    "forecast only": [
+     1.888904306143893,
+     9.752296686253796
+    ],
+    "two directions, model": [
+     4.20718159709,
+     1.9981188929742133
+    ],
+    "two directions, no model": [
+     325.561606419355,
+     9.196596825132175
+    ],
+    "two directions if they agree, else forecast": [
+     1.888904306143893,
+     9.752296686253796
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 2.2577346943096344,
+    "no model": 9.357803858944438
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    58.8,
+    3.9,
+    16.4,
+    8.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     52.86027472351329,
+     457.3664304475396
+    ],
+    "constant speed": [
+     37.762170624832955,
+     360.5666956556675
+    ],
+    "live sensors": [
+     6.376017825808319,
+     36.13178086769642
+    ],
+    "no physics, fitted to images": [
+     12.425845493709197,
+     103.08992722811294
+    ],
+    "model fitted to sensors": [
+     11.062352739512296,
+     98.01865204080049
+    ],
+    "model fitted to images and sensors": [
+     6.2907377907793425,
+     16.285910213016177
+    ],
+    "flexible model fitted to images": [
+     2.804677423334577,
+     5.783734486460878
+    ],
+    "model fitted to images": [
+     2.6002318229713604,
+     4.2297960208603085
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.808825592210105,
+     24.465777697672145
+    ],
+    "constant speed": [
+     2.808825592210105,
+     24.465777697672145
+    ],
+    "live sensors": [
+     1.813790326955065,
+     12.499241906376511
+    ],
+    "no physics, fitted to images": [
+     2.7780391044204995,
+     24.075772802237243
+    ],
+    "model fitted to sensors": [
+     1.3082116789770606,
+     17.62241492887672
+    ],
+    "model fitted to images and sensors": [
+     2.13313499696121,
+     3.366956600742787
+    ],
+    "flexible model fitted to images": [
+     0.4574043655245198,
+     2.3763318554515043
+    ],
+    "model fitted to images": [
+     0.4133376614983473,
+     1.0599968552941288
+    ]
+   },
+   "pair_start_min": 7.9,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     57.02087688579131,
+     456.6083157153077
+    ],
+    "forecast only": [
+     1.3808590302938133,
+     1.603832119446083
+    ],
+    "two directions, model": [
+     4.296566569476689,
+     1.3986277663707
+    ],
+    "two directions, no model": [
+     138.32239312455306,
+     6.048093121465929
+    ],
+    "two directions if they agree, else forecast": [
+     1.3808590302938133,
+     1.603832119446083
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.124056287761282,
+    "no model": 7.8163771875586585
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    22.6,
+    15.4,
+    22.5,
+    6.8,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     40.07420562197685,
+     521.284596645603
+    ],
+    "constant speed": [
+     76.3538430304652,
+     620.1065362062797
+    ],
+    "live sensors": [
+     7.585922123473078,
+     55.92318229370094
+    ],
+    "no physics, fitted to images": [
+     21.14380521042532,
+     192.7769639017408
+    ],
+    "model fitted to sensors": [
+     21.183219627371788,
+     212.59049339056298
+    ],
+    "model fitted to images and sensors": [
+     6.2463993917740686,
+     62.80036709894311
+    ],
+    "flexible model fitted to images": [
+     3.7481915735213702,
+     7.157748452687881
+    ],
+    "model fitted to images": [
+     4.277098453624398,
+     12.267370788340322
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     6.078746061053402,
+     48.69416258665504
+    ],
+    "constant speed": [
+     6.078746061053402,
+     48.69416258665504
+    ],
+    "live sensors": [
+     3.239285107488439,
+     27.006701203037863
+    ],
+    "no physics, fitted to images": [
+     4.888246121109103,
+     44.34462520549424
+    ],
+    "model fitted to sensors": [
+     4.542675894146194,
+     61.54776111879673
+    ],
+    "model fitted to images and sensors": [
+     1.7118920694026307,
+     23.297175192323362
+    ],
+    "flexible model fitted to images": [
+     0.5553439467218515,
+     1.870765767506022
+    ],
+    "model fitted to images": [
+     0.9545082612163239,
+     3.852888986616632
+    ]
+   },
+   "pair_start_min": 10.6,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     6.57575663612997,
+     403.0318563275913
+    ],
+    "forecast only": [
+     0.7660011647616038,
+     1.715754855359703
+    ],
+    "two directions, model": [
+     0.9007150317079576,
+     0.1321904052334361
+    ],
+    "two directions, no model": [
+     0.8910001463588333,
+     0.1312489996332741
+    ],
+    "two directions if they agree, else forecast": [
+     0.7660011647616038,
+     1.715754855359703
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6950260510085499,
+    "no model": 0.6945091326327709
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    20.1,
+    3.3,
+    25.2,
+    9.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     24.17404335139779,
+     332.19588945880366
+    ],
+    "constant speed": [
+     32.88187682307692,
+     402.9856808704721
+    ],
+    "live sensors": [
+     3166.234531754031,
+     412.3443146219931
+    ],
+    "no physics, fitted to images": [
+     5700.282769702041,
+     894.8352764780535
+    ],
+    "model fitted to sensors": [
+     7.9961112275787745,
+     27.986281639426625
+    ],
+    "model fitted to images and sensors": [
+     3544.274016566896,
+     99.95162463480459
+    ],
+    "flexible model fitted to images": [
+     2180.756580177703,
+     243.00402443551937
+    ],
+    "model fitted to images": [
+     2745.421249934722,
+     199.8084821347651
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.8942329438715073,
+     36.637911549005324
+    ],
+    "constant speed": [
+     2.8942329438715073,
+     36.637911549005324
+    ],
+    "live sensors": [
+     173.36736676601376,
+     35.76513974968975
+    ],
+    "no physics, fitted to images": [
+     258.27385568666267,
+     36.1367659940643
+    ],
+    "model fitted to sensors": [
+     2.187128269737551,
+     7.0540658695726774
+    ],
+    "model fitted to images and sensors": [
+     197.4728020624768,
+     13.320714982161132
+    ],
+    "flexible model fitted to images": [
+     92.63985441364524,
+     31.128202649620246
+    ],
+    "model fitted to images": [
+     98.05704657036252,
+     28.55925274323187
+    ]
+   },
+   "pair_start_min": 2.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     18.314032389208823,
+     260.23556759916386
+    ],
+    "forecast only": [
+     4751.719190649531,
+     116.3063242433826
+    ],
+    "two directions, model": [
+     4751.8200938038835,
+     116.31366888177332
+    ],
+    "two directions, no model": [
+     144.76678244187707,
+     11.842363745828479
+    ],
+    "two directions if they agree, else forecast": [
+     4751.719190649531,
+     116.3063242433826
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": Infinity,
+    "no model": 10.734782366470556
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    55.8,
+    2.9,
+    13.4,
+    7.5,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     153.3372147274466,
+     814.0805207333715
+    ],
+    "constant speed": [
+     78.9842633947122,
+     282.1901064001557
+    ],
+    "live sensors": [
+     532.9237201314253,
+     10.31080472312942
+    ],
+    "no physics, fitted to images": [
+     2324.004722528101,
+     563.4660845549586
+    ],
+    "model fitted to sensors": [
+     18.719040961118996,
+     62.71855263386575
+    ],
+    "model fitted to images and sensors": [
+     439.2773467469026,
+     144.70049932521914
+    ],
+    "flexible model fitted to images": [
+     632.8059567799507,
+     161.80590723157482
+    ],
+    "model fitted to images": [
+     311.87852838530773,
+     230.05556907171027
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     5.313145514799199,
+     16.573859528485453
+    ],
+    "constant speed": [
+     5.313145514799199,
+     16.573859528485453
+    ],
+    "live sensors": [
+     50.06331344683032,
+     2.9970586355713213
+    ],
+    "no physics, fitted to images": [
+     17.059432952356072,
+     14.424695239832683
+    ],
+    "model fitted to sensors": [
+     1.942411226772594,
+     4.522837757951674
+    ],
+    "model fitted to images and sensors": [
+     5.911187179500018,
+     5.936079279568008
+    ],
+    "flexible model fitted to images": [
+     5.535043097745948,
+     3.6536314367429727
+    ],
+    "model fitted to images": [
+     6.406949903274752,
+     6.61094526575137
+    ]
+   },
+   "pair_start_min": 9.1,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     172.20398721523034,
+     894.6235562272781
+    ],
+    "forecast only": [
+     5.139735811532124,
+     3.7763036040719262
+    ],
+    "two directions, model": [
+     1.1144917397474159,
+     0.15988691278359407
+    ],
+    "two directions, no model": [
+     172.20398721523034,
+     894.6235562272781
+    ],
+    "two directions if they agree, else forecast": [
+     5.139735811532124,
+     3.7763036040719262
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6686690349083398,
+    "no model": 49.99476347714708
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    30.8,
+    2.5,
+    19.2,
+    6.7,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     65.24534450709277,
+     377.82043342567437
+    ],
+    "constant speed": [
+     37.17867383523655,
+     172.36167461172693
+    ],
+    "live sensors": [
+     3.9463146847582324,
+     6.472179737685445
+    ],
+    "no physics, fitted to images": [
+     19.394543514931637,
+     122.23182907483789
+    ],
+    "model fitted to sensors": [
+     22.361128614496327,
+     217.1035509410932
+    ],
+    "model fitted to images and sensors": [
+     4.480318487647009,
+     10.04570888966528
+    ],
+    "flexible model fitted to images": [
+     2.864974942870982,
+     8.055088970786027
+    ],
+    "model fitted to images": [
+     3.942951129997395,
+     15.783473589762995
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.5027723456507793,
+     9.979764252787804
+    ],
+    "constant speed": [
+     2.5027723456507793,
+     9.979764252787804
+    ],
+    "live sensors": [
+     1.1019155496971231,
+     3.0004767167021233
+    ],
+    "no physics, fitted to images": [
+     2.0119300174097545,
+     14.542488116004026
+    ],
+    "model fitted to sensors": [
+     4.600256742821511,
+     48.719713169106186
+    ],
+    "model fitted to images and sensors": [
+     0.9465451505132808,
+     0.8076197863232975
+    ],
+    "flexible model fitted to images": [
+     0.44929830254082387,
+     0.9263964881450492
+    ],
+    "model fitted to images": [
+     0.5507647850270764,
+     1.783157241824665
+    ]
+   },
+   "pair_start_min": 17.9,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     33.72373201940338,
+     112.88953197919554
+    ],
+    "forecast only": [
+     0.3831624974289902,
+     1.8322273615686122
+    ],
+    "two directions, model": [
+     1.31659526421182,
+     0.11875071129194924
+    ],
+    "two directions, no model": [
+     1.325260927202568,
+     0.12156250503824566
+    ],
+    "two directions if they agree, else forecast": [
+     0.3831624974289902,
+     1.8322273615686122
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7370972459788041,
+    "no model": 0.737523692721755
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    32.7,
+    7.6,
+    10.8,
+    6.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     185.91839135130084,
+     715.9365240530352
+    ],
+    "constant speed": [
+     146.90170462056514,
+     511.0372866038179
+    ],
+    "live sensors": [
+     2469.5207705268626,
+     769.7907039702307
+    ],
+    "no physics, fitted to images": [
+     3636.043784769307,
+     196.29873888880772
+    ],
+    "model fitted to sensors": [
+     18.366006543110494,
+     32.032755043563014
+    ],
+    "model fitted to images and sensors": [
+     1475.1990443178036,
+     49.30938880434113
+    ],
+    "flexible model fitted to images": [
+     849.737247300245,
+     315.0418544536317
+    ],
+    "model fitted to images": [
+     1265.1368977947836,
+     75.02827656399326
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     8.74757890092607,
+     27.68041687484063
+    ],
+    "constant speed": [
+     8.74757890092607,
+     27.68041687484063
+    ],
+    "live sensors": [
+     69.45891474504944,
+     16.061930020125068
+    ],
+    "no physics, fitted to images": [
+     96.46538836022577,
+     14.052668142803634
+    ],
+    "model fitted to sensors": [
+     3.1159074742088015,
+     8.453196142018545
+    ],
+    "model fitted to images and sensors": [
+     45.31582489462136,
+     2.3613594487582192
+    ],
+    "flexible model fitted to images": [
+     34.3228459928552,
+     18.074895792998497
+    ],
+    "model fitted to images": [
+     43.91445531910925,
+     4.897849223003402
+    ]
+   },
+   "pair_start_min": 1.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     284.247693707816,
+     1112.1011775458726
+    ],
+    "forecast only": [
+     1083.3239169001845,
+     2.0295444260038464
+    ],
+    "two directions, model": [
+     1083.3419048585865,
+     2.0509483027517716
+    ],
+    "two directions, no model": [
+     289.2125995386593,
+     785.8186957015512
+    ],
+    "two directions if they agree, else forecast": [
+     1083.3239169001845,
+     2.0295444260038464
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": Infinity,
+    "no model": 49.992168498382505
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    42.8,
+    3.8,
+    20.3,
+    5.0,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     146.57790788284805,
+     331.20236297345775
+    ],
+    "constant speed": [
+     88.6246948144688,
+     183.36462711469594
+    ],
+    "live sensors": [
+     9.336229522770473,
+     15.15937248481013
+    ],
+    "no physics, fitted to images": [
+     20.201993649486845,
+     39.24922808983685
+    ],
+    "model fitted to sensors": [
+     2.502305863711278,
+     15.768681502324512
+    ],
+    "model fitted to images and sensors": [
+     2.0069704971339624,
+     2.599469265509889
+    ],
+    "flexible model fitted to images": [
+     1.8304920631711343,
+     1.7490934921338879
+    ],
+    "model fitted to images": [
+     1.8826107959769456,
+     1.8464819937645525
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     5.50974012994662,
+     11.12397381287455
+    ],
+    "constant speed": [
+     5.50974012994662,
+     11.12397381287455
+    ],
+    "live sensors": [
+     3.420929208978879,
+     5.877801244598775
+    ],
+    "no physics, fitted to images": [
+     4.858721064744019,
+     9.252867928271854
+    ],
+    "model fitted to sensors": [
+     0.385529870561915,
+     2.7261443948183732
+    ],
+    "model fitted to images and sensors": [
+     0.31581100584688704,
+     0.48768786387119795
+    ],
+    "flexible model fitted to images": [
+     0.21498167528741635,
+     0.13087547337539243
+    ],
+    "model fitted to images": [
+     0.24497346890904562,
+     0.2606437146596064
+    ]
+   },
+   "pair_start_min": 7.4,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     124.03701352493323,
+     282.08438195165564
+    ],
+    "forecast only": [
+     0.6925537864154401,
+     0.6858162777499361
+    ],
+    "two directions, model": [
+     1.8561744828413298,
+     0.4183764693044091
+    ],
+    "two directions, no model": [
+     65.01607838035294,
+     3.20434795750125
+    ],
+    "two directions if they agree, else forecast": [
+     0.6925537864154401,
+     0.6858162777499361
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7025178659471949,
+    "no model": 1.7243382994132403
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    20.7,
+    4.3,
+    19.4,
+    5.7,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     92.88797946170959,
+     595.6298863413627
+    ],
+    "constant speed": [
+     76.6002344041031,
+     366.7063473607521
+    ],
+    "live sensors": [
+     1040.9199128176328,
+     930.169069122593
+    ],
+    "no physics, fitted to images": [
+     3393.566429961835,
+     610.8046047373614
+    ],
+    "model fitted to sensors": [
+     29.082622926694995,
+     90.15795165940241
+    ],
+    "model fitted to images and sensors": [
+     709.0183635318539,
+     156.28525862341937
+    ],
+    "flexible model fitted to images": [
+     791.403663994457,
+     153.76418289294645
+    ],
+    "model fitted to images": [
+     887.8999352354856,
+     107.00656488371285
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.9116772643615745,
+     20.49811078423452
+    ],
+    "constant speed": [
+     4.9116772643615745,
+     20.49811078423452
+    ],
+    "live sensors": [
+     53.86559448814833,
+     40.41470765850916
+    ],
+    "no physics, fitted to images": [
+     132.05650477686984,
+     30.49675655547871
+    ],
+    "model fitted to sensors": [
+     3.126782164170124,
+     11.841300904354206
+    ],
+    "model fitted to images and sensors": [
+     37.13290545063381,
+     8.234034157064574
+    ],
+    "flexible model fitted to images": [
+     56.15961983559145,
+     11.95629301112491
+    ],
+    "model fitted to images": [
+     46.43328251250326,
+     6.84816408742393
+    ]
+   },
+   "pair_start_min": 13.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     32.80322211466426,
+     275.3796100521245
+    ],
+    "forecast only": [
+     696.424324229957,
+     29.671687214771747
+    ],
+    "two directions, model": [
+     696.4223988937406,
+     29.67078799892279
+    ],
+    "two directions, no model": [
+     0.6868723449988676,
+     0.15329355199421435
+    ],
+    "two directions if they agree, else forecast": [
+     696.424324229957,
+     29.671687214771747
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": Infinity,
+    "no model": 0.7035729951939236
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    53.4,
+    11.9,
+    17.1,
+    3.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     134.976117339536,
+     352.981896661847
+    ],
+    "constant speed": [
+     88.33938990964549,
+     291.0929692315584
+    ],
+    "live sensors": [
+     6.774689011447811,
+     11.756438887937392
+    ],
+    "no physics, fitted to images": [
+     26.792358074269966,
+     71.65527823109299
+    ],
+    "model fitted to sensors": [
+     20.564446435053405,
+     43.12974868035679
+    ],
+    "model fitted to images and sensors": [
+     2.5308277278078624,
+     6.35775239133469
+    ],
+    "flexible model fitted to images": [
+     2.422651573326059,
+     7.116324512270273
+    ],
+    "model fitted to images": [
+     2.345998917943908,
+     7.142100588283196
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.459705088241518,
+     15.90735431499055
+    ],
+    "constant speed": [
+     4.459705088241518,
+     15.90735431499055
+    ],
+    "live sensors": [
+     1.8648431629806055,
+     4.164683408046497
+    ],
+    "no physics, fitted to images": [
+     3.831035874319821,
+     9.15383144619058
+    ],
+    "model fitted to sensors": [
+     2.45411956644397,
+     7.3697112846675426
+    ],
+    "model fitted to images and sensors": [
+     0.33060815020052964,
+     1.2017299709099856
+    ],
+    "flexible model fitted to images": [
+     0.3906028611649769,
+     1.260828710028093
+    ],
+    "model fitted to images": [
+     0.30739348176196785,
+     1.2180826955222577
+    ]
+   },
+   "pair_start_min": 5.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     92.13338545140617,
+     55.429556921986176
+    ],
+    "forecast only": [
+     1.1242187086885003,
+     8.258720657140932
+    ],
+    "two directions, model": [
+     1.0745029323295463,
+     0.1535687745211771
+    ],
+    "two directions, no model": [
+     1.4533180354384427,
+     0.45937954373551265
+    ],
+    "two directions if they agree, else forecast": [
+     1.1242187086885003,
+     8.258720657140932
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6979403108611951,
+    "no model": 0.7389524845007079
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    43.0,
+    6.2,
+    26.8,
+    3.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     140.06591389945226,
+     731.838193876223
+    ],
+    "constant speed": [
+     82.84075967278969,
+     450.1198574122932
+    ],
+    "live sensors": [
+     5.224925994355555,
+     32.757954166308565
+    ],
+    "no physics, fitted to images": [
+     40.40967226178815,
+     222.68450450918132
+    ],
+    "model fitted to sensors": [
+     8.725420152058533,
+     34.95684624004096
+    ],
+    "model fitted to images and sensors": [
+     6.209292249184269,
+     17.02022740221459
+    ],
+    "flexible model fitted to images": [
+     2.7151489838779232,
+     9.673618434150889
+    ],
+    "model fitted to images": [
+     5.20417872092613,
+     13.729283432703909
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.390137124132494,
+     25.402188353696392
+    ],
+    "constant speed": [
+     4.390137124132494,
+     25.402188353696392
+    ],
+    "live sensors": [
+     1.7627698970845187,
+     14.04469441981689
+    ],
+    "no physics, fitted to images": [
+     4.898896496178715,
+     29.532434931392824
+    ],
+    "model fitted to sensors": [
+     1.3578585286790463,
+     11.34059883749811
+    ],
+    "model fitted to images and sensors": [
+     0.9368059495301867,
+     3.3338212682974575
+    ],
+    "flexible model fitted to images": [
+     0.3889541576602216,
+     1.4682565007247241
+    ],
+    "model fitted to images": [
+     0.8087374059414604,
+     2.8248509655856053
+    ]
+   },
+   "pair_start_min": 0.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     241.54768816831626,
+     1339.365393866907
+    ],
+    "forecast only": [
+     3.9651412955988232,
+     14.69536309468118
+    ],
+    "two directions, model": [
+     80.15956756174239,
+     9.008121877834125
+    ],
+    "two directions, no model": [
+     241.54768816831626,
+     1339.365393866907
+    ],
+    "two directions if they agree, else forecast": [
+     3.9651412955988232,
+     14.69536309468118
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 4.043708293439831,
+    "no model": 49.99959757562205
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    52.2,
+    2.2,
+    32.1,
+    3.5,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     131.36112639664287,
+     365.90920326691776
+    ],
+    "constant speed": [
+     42.398863896372625,
+     133.761240831037
+    ],
+    "live sensors": [
+     5.6643866127638836,
+     11.86320932789068
+    ],
+    "no physics, fitted to images": [
+     19.484962993071868,
+     59.85048735791908
+    ],
+    "model fitted to sensors": [
+     13.772105408287619,
+     16.161232390472463
+    ],
+    "model fitted to images and sensors": [
+     3.929766131912321,
+     5.046474268882362
+    ],
+    "flexible model fitted to images": [
+     3.551298753755328,
+     1.308104489351488
+    ],
+    "model fitted to images": [
+     4.147726349367236,
+     3.613202844284212
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.5068583091476393,
+     8.018052669443192
+    ],
+    "constant speed": [
+     2.5068583091476393,
+     8.018052669443192
+    ],
+    "live sensors": [
+     1.6266385576680515,
+     4.958468294012829
+    ],
+    "no physics, fitted to images": [
+     2.365486807634172,
+     7.580031845923716
+    ],
+    "model fitted to sensors": [
+     1.5345810411614507,
+     2.9768892051771707
+    ],
+    "model fitted to images and sensors": [
+     0.30283888238511086,
+     1.0693228519181015
+    ],
+    "flexible model fitted to images": [
+     0.24592890370587764,
+     0.2347558008289414
+    ],
+    "model fitted to images": [
+     0.2323655257550075,
+     0.38019168748258725
+    ]
+   },
+   "pair_start_min": 53.6,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     109.68768793363027,
+     297.90161685258647
+    ],
+    "forecast only": [
+     1.9120462555843454,
+     4.570708950096311
+    ],
+    "two directions, model": [
+     12.542058767383935,
+     2.889789270060934
+    ],
+    "two directions, no model": [
+     364.30274891939587,
+     29.245220482735892
+    ],
+    "two directions if they agree, else forecast": [
+     1.9120462555843454,
+     4.570708950096311
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.8894126942649275,
+    "no model": 7.889210983716127
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    38.6,
+    3.3,
+    10.8,
+    4.6,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     115.90525659056763,
+     442.715354349036
+    ],
+    "constant speed": [
+     83.67929548542872,
+     263.0576973031084
+    ],
+    "live sensors": [
+     12.987643608025422,
+     20.94489167080746
+    ],
+    "no physics, fitted to images": [
+     28.016823641941194,
+     85.02067452918241
+    ],
+    "model fitted to sensors": [
+     7.738744694481506,
+     56.40999014203219
+    ],
+    "model fitted to images and sensors": [
+     3.191905526285148,
+     5.161640332016442
+    ],
+    "flexible model fitted to images": [
+     2.1277970725335846,
+     3.906012740938294
+    ],
+    "model fitted to images": [
+     1.789383946782699,
+     4.183702909215483
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     5.99762067011328,
+     16.116834824509404
+    ],
+    "constant speed": [
+     5.99762067011328,
+     16.116834824509404
+    ],
+    "live sensors": [
+     4.599820959705855,
+     7.660871863338292
+    ],
+    "no physics, fitted to images": [
+     5.394473275597176,
+     14.400337659550093
+    ],
+    "model fitted to sensors": [
+     1.710407096664652,
+     9.686123735796228
+    ],
+    "model fitted to images and sensors": [
+     1.0629599624005297,
+     0.6566345415670767
+    ],
+    "flexible model fitted to images": [
+     0.7353376769587302,
+     1.2691579427274906
+    ],
+    "model fitted to images": [
+     0.3375111593251499,
+     0.7514489582682966
+    ]
+   },
+   "pair_start_min": 8.9,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     55.742893727231646,
+     250.2763330321159
+    ],
+    "forecast only": [
+     0.6831144723318001,
+     1.2676413364908636
+    ],
+    "two directions, model": [
+     1.2653044862601115,
+     0.8528760064648944
+    ],
+    "two directions, no model": [
+     233.81259499761592,
+     5.591515872975724
+    ],
+    "two directions if they agree, else forecast": [
+     0.6831144723318001,
+     1.2676413364908636
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.1211017213403736,
+    "no model": 5.254253154346599
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    21.5,
+    11.7,
+    24.6,
+    4.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     36.096572738981294,
+     267.0927885495802
+    ],
+    "constant speed": [
+     49.312877443145936,
+     223.2618411172943
+    ],
+    "live sensors": [
+     2.9234298266079692,
+     14.5904245717043
+    ],
+    "no physics, fitted to images": [
+     13.480865099432743,
+     73.84700927297172
+    ],
+    "model fitted to sensors": [
+     43.7299418748991,
+     295.3541538169948
+    ],
+    "model fitted to images and sensors": [
+     4.564375751082066,
+     12.32698056035385
+    ],
+    "flexible model fitted to images": [
+     1.66548570779457,
+     2.6723572787224907
+    ],
+    "model fitted to images": [
+     1.5495920790999325,
+     2.0790566519807236
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.6866600868298973,
+     14.793357850716612
+    ],
+    "constant speed": [
+     3.6866600868298973,
+     14.793357850716612
+    ],
+    "live sensors": [
+     1.223092306316739,
+     6.799134417008806
+    ],
+    "no physics, fitted to images": [
+     2.571071626908838,
+     14.468277815713463
+    ],
+    "model fitted to sensors": [
+     8.69663256163006,
+     102.23237733973995
+    ],
+    "model fitted to images and sensors": [
+     1.5354163023354266,
+     4.831336221726248
+    ],
+    "flexible model fitted to images": [
+     0.3441202713965235,
+     1.8168395400500348
+    ],
+    "model fitted to images": [
+     0.30771866513000534,
+     1.396200768574437
+    ]
+   },
+   "pair_start_min": 14.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     17.371921088414695,
+     58.2531581751162
+    ],
+    "forecast only": [
+     1.006719673944002,
+     0.34912467709253103
+    ],
+    "two directions, model": [
+     1.0261670911832181,
+     0.16178841708702135
+    ],
+    "two directions, no model": [
+     0.956513566679613,
+     0.15872316107730067
+    ],
+    "two directions if they agree, else forecast": [
+     1.006719673944002,
+     0.34912467709253103
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6899339578518754,
+    "no model": 0.6917072052732499
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    32.5,
+    8.7,
+    16.9,
+    3.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     97.8151323334979,
+     327.0540981200514
+    ],
+    "constant speed": [
+     118.61494436304412,
+     333.35244967104256
+    ],
+    "live sensors": [
+     13.340147020221705,
+     33.995782673811426
+    ],
+    "no physics, fitted to images": [
+     8.277363947232669,
+     24.076991458286244
+    ],
+    "model fitted to sensors": [
+     10.879048521771052,
+     22.14857721508517
+    ],
+    "model fitted to images and sensors": [
+     4.012688316006167,
+     9.864711012872174
+    ],
+    "flexible model fitted to images": [
+     1.843992356844943,
+     1.628546780660849
+    ],
+    "model fitted to images": [
+     2.334883985331964,
+     2.1158946159863645
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     7.7200521320044775,
+     20.259097044925518
+    ],
+    "constant speed": [
+     7.7200521320044775,
+     20.259097044925518
+    ],
+    "live sensors": [
+     3.876521335271592,
+     9.642339557363186
+    ],
+    "no physics, fitted to images": [
+     2.121236429295177,
+     5.758495914947558
+    ],
+    "model fitted to sensors": [
+     1.7463166277217603,
+     6.519238842965335
+    ],
+    "model fitted to images and sensors": [
+     1.1348425779849856,
+     2.9582728917386407
+    ],
+    "flexible model fitted to images": [
+     0.33386330959033345,
+     0.4100848319911168
+    ],
+    "model fitted to images": [
+     0.5240284865232409,
+     0.5251341859237751
+    ]
+   },
+   "pair_start_min": 2.1,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     57.048117128245394,
+     223.23809153839753
+    ],
+    "forecast only": [
+     3.28906921839855,
+     3.0888892376679835
+    ],
+    "two directions, model": [
+     3.172916712005606,
+     0.865593511823653
+    ],
+    "two directions, no model": [
+     281.8826772978608,
+     78.06547007028033
+    ],
+    "two directions if they agree, else forecast": [
+     3.28906921839855,
+     3.0888892376679835
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.1316974821442243,
+    "no model": 9.642726434633937
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    45.1,
+    6.4,
+    54.4,
+    8.6,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     173.56066616485353,
+     633.2317509279956
+    ],
+    "constant speed": [
+     57.36202156740929,
+     321.38234718516776
+    ],
+    "live sensors": [
+     3.932420946696105,
+     21.466045427340294
+    ],
+    "no physics, fitted to images": [
+     52.08895251705204,
+     268.97157263009046
+    ],
+    "model fitted to sensors": [
+     12.524561269533493,
+     154.27259425383548
+    ],
+    "model fitted to images and sensors": [
+     11.268574495540527,
+     55.122518038447026
+    ],
+    "flexible model fitted to images": [
+     3.7034846539902113,
+     15.17908674006912
+    ],
+    "model fitted to images": [
+     9.081193758829123,
+     48.09236676100836
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.260313118646277,
+     19.416682855771104
+    ],
+    "constant speed": [
+     3.260313118646277,
+     19.416682855771104
+    ],
+    "live sensors": [
+     1.4866098707371556,
+     8.62057947768939
+    ],
+    "no physics, fitted to images": [
+     5.100813770931597,
+     31.331663022893412
+    ],
+    "model fitted to sensors": [
+     2.780679205654923,
+     32.43854926697045
+    ],
+    "model fitted to images and sensors": [
+     0.9248052945386176,
+     5.632743228181714
+    ],
+    "flexible model fitted to images": [
+     0.5423308825541424,
+     2.399656058500251
+    ],
+    "model fitted to images": [
+     1.1848674599665974,
+     6.753655538806444
+    ]
+   },
+   "pair_start_min": 16.0,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     131.96073207991535,
+     220.39937680092055
+    ],
+    "forecast only": [
+     1.2594751653112148,
+     8.561178247625639
+    ],
+    "two directions, model": [
+     1.2594567889412265,
+     8.560426493349985
+    ],
+    "two directions, no model": [
+     208.36963708969273,
+     2.865658022011848
+    ],
+    "two directions if they agree, else forecast": [
+     1.2594751653112148,
+     8.561178247625639
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": Infinity,
+    "no model": 5.464848421319567
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    28.0,
+    4.6,
+    15.8,
+    5.5,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     133.881999804903,
+     388.67458679909413
+    ],
+    "constant speed": [
+     97.88570531416728,
+     300.3217777145605
+    ],
+    "live sensors": [
+     5.446866741150623,
+     19.898067622626016
+    ],
+    "no physics, fitted to images": [
+     45.559954213053544,
+     143.83359898140333
+    ],
+    "model fitted to sensors": [
+     11.825627464837766,
+     39.11379560034927
+    ],
+    "model fitted to images and sensors": [
+     6.638187048895959,
+     20.575431303062622
+    ],
+    "flexible model fitted to images": [
+     2.8955270051604547,
+     6.31399070415997
+    ],
+    "model fitted to images": [
+     4.725518380158518,
+     9.02347445832473
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     5.8313940404878455,
+     18.968971982283442
+    ],
+    "constant speed": [
+     5.8313940404878455,
+     18.968971982283442
+    ],
+    "live sensors": [
+     2.3039928620286023,
+     8.988325633539535
+    ],
+    "no physics, fitted to images": [
+     5.864655078281791,
+     19.734816016249855
+    ],
+    "model fitted to sensors": [
+     1.827732221787156,
+     7.262853194517341
+    ],
+    "model fitted to images and sensors": [
+     0.8482456255601327,
+     4.315711887066101
+    ],
+    "flexible model fitted to images": [
+     0.43351148876125706,
+     1.6705073165171447
+    ],
+    "model fitted to images": [
+     0.9281590075010323,
+     1.8104228987448125
+    ]
+   },
+   "pair_start_min": 1.0,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     214.0781976943123,
+     644.0078330563774
+    ],
+    "forecast only": [
+     2.34505252974076,
+     4.345749246310187
+    ],
+    "two directions, model": [
+     12.481824370654216,
+     2.610623908783121
+    ],
+    "two directions, no model": [
+     332.6508645945288,
+     10.1302087396655
+    ],
+    "two directions if they agree, else forecast": [
+     2.34505252974076,
+     4.345749246310187
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.8340316881405585,
+    "no model": 8.20592359818933
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    22.6,
+    3.7,
+    22.1,
+    5.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     65.35875310647658,
+     208.2936032460992
+    ],
+    "constant speed": [
+     36.083348673843616,
+     171.1000224768475
+    ],
+    "live sensors": [
+     3.9610404899837146,
+     14.662875704150027
+    ],
+    "no physics, fitted to images": [
+     22.732872775512057,
+     103.0843543216051
+    ],
+    "model fitted to sensors": [
+     7.426049635620725,
+     30.45329056402967
+    ],
+    "model fitted to images and sensors": [
+     6.522102752309993,
+     28.02893215836022
+    ],
+    "flexible model fitted to images": [
+     1.5036174109822962,
+     4.148125713223293
+    ],
+    "model fitted to images": [
+     1.6696059391037021,
+     5.000342795886799
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.2173190303222112,
+     10.714689740637292
+    ],
+    "constant speed": [
+     2.2173190303222112,
+     10.714689740637292
+    ],
+    "live sensors": [
+     1.214079938735477,
+     5.2249195977781495
+    ],
+    "no physics, fitted to images": [
+     3.048450578694231,
+     14.537121878418862
+    ],
+    "model fitted to sensors": [
+     0.7247473617616325,
+     6.27678190660204
+    ],
+    "model fitted to images and sensors": [
+     0.9651421838898514,
+     5.004441504086862
+    ],
+    "flexible model fitted to images": [
+     0.27462380775236206,
+     0.6173470986095412
+    ],
+    "model fitted to images": [
+     0.27905542724506993,
+     0.8844805295586654
+    ]
+   },
+   "pair_start_min": 7.2,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     57.50864499246832,
+     43.21149253461376
+    ],
+    "forecast only": [
+     0.5275467348449836,
+     1.7062377287654562
+    ],
+    "two directions, model": [
+     1.128758125349005,
+     0.29490130971101985
+    ],
+    "two directions, no model": [
+     0.8449876243888945,
+     0.3973112943496693
+    ],
+    "two directions if they agree, else forecast": [
+     0.5275467348449836,
+     1.7062377287654562
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7540126645891125,
+    "no model": 0.7616340333470274
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    20.5,
+    2.7,
+    9.1,
+    4.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     174.40489922630417,
+     454.3514965175197
+    ],
+    "constant speed": [
+     83.13803888642778,
+     258.15820946964004
+    ],
+    "live sensors": [
+     646.8483483916087,
+     2864.4767668338973
+    ],
+    "no physics, fitted to images": [
+     204.87841303046437,
+     202.82971388360525
+    ],
+    "model fitted to sensors": [
+     23.178002812761648,
+     27.00928356805485
+    ],
+    "model fitted to images and sensors": [
+     21.526536046686147,
+     16.978780880641352
+    ],
+    "flexible model fitted to images": [
+     25.86461813468415,
+     20.767659697106748
+    ],
+    "model fitted to images": [
+     36.513804689891586,
+     42.013055369971795
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.51331353127131,
+     14.637924143870329
+    ],
+    "constant speed": [
+     4.51331353127131,
+     14.637924143870329
+    ],
+    "live sensors": [
+     7.599219497058398,
+     33.108839923219826
+    ],
+    "no physics, fitted to images": [
+     4.501821005021369,
+     11.743892672635512
+    ],
+    "model fitted to sensors": [
+     4.02888224052635,
+     2.380049675711808
+    ],
+    "model fitted to images and sensors": [
+     0.5244694992969398,
+     1.4010779889209772
+    ],
+    "flexible model fitted to images": [
+     0.5378421894023464,
+     0.8717318495717802
+    ],
+    "model fitted to images": [
+     1.0439521248521777,
+     2.8284387617705193
+    ]
+   },
+   "pair_start_min": 8.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     192.7244794722617,
+     365.14386315288266
+    ],
+    "forecast only": [
+     8.453557558604615,
+     2.269676840639336
+    ],
+    "two directions, model": [
+     3.2745398771357292,
+     1.4070263975298605
+    ],
+    "two directions, no model": [
+     365.3475287727568,
+     3.4986649614468948
+    ],
+    "two directions if they agree, else forecast": [
+     8.453557558604615,
+     2.269676840639336
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7462812363425385,
+    "no model": 5.957661523298051
+   }
+  },
+  {
+   "kind": "wired at random",
+   "plan": [
+    27.6,
+    2.2,
+    7.7,
+    3.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     53.20977380221141,
+     660.7209163999995
+    ],
+    "constant speed": [
+     31.278761566745946,
+     368.00531384053363
+    ],
+    "live sensors": [
+     3.0231580856813176,
+     17.491681171682767
+    ],
+    "no physics, fitted to images": [
+     8.181780539056179,
+     88.86295594721807
+    ],
+    "model fitted to sensors": [
+     3.06264689943751,
+     60.60139715497219
+    ],
+    "model fitted to images and sensors": [
+     2.415782042997856,
+     7.896119872824812
+    ],
+    "flexible model fitted to images": [
+     1.9475266171789962,
+     4.204996960998253
+    ],
+    "model fitted to images": [
+     2.144793991658081,
+     5.14690362348755
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.022632513461541,
+     21.06420640844596
+    ],
+    "constant speed": [
+     2.022632513461541,
+     21.06420640844596
+    ],
+    "live sensors": [
+     1.0997682549624934,
+     8.366390549558387
+    ],
+    "no physics, fitted to images": [
+     1.6952145019138165,
+     17.76972832642052
+    ],
+    "model fitted to sensors": [
+     0.4292394168687518,
+     11.169808124835585
+    ],
+    "model fitted to images and sensors": [
+     0.31660158866106,
+     1.7534819560747386
+    ],
+    "flexible model fitted to images": [
+     0.29298406983149383,
+     0.7268081587706015
+    ],
+    "model fitted to images": [
+     0.3297768142272463,
+     1.1591727151711266
+    ]
+   },
+   "pair_start_min": 13.0,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     49.49323828791005,
+     295.34997757980176
+    ],
+    "forecast only": [
+     1.1718378516719659,
+     1.612433204512787
+    ],
+    "two directions, model": [
+     1.212732885470824,
+     0.3693495001950702
+    ],
+    "two directions, no model": [
+     202.4184251704248,
+     10.047419777968722
+    ],
+    "two directions if they agree, else forecast": [
+     1.1718378516719659,
+     1.612433204512787
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7955805976457261,
+    "no model": 8.494697964304242
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    48.3,
+    4.9,
+    9.4,
+    6.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     80.4980331538067,
+     747.5814151174443
+    ],
+    "constant speed": [
+     50.35671298415151,
+     409.1181439225222
+    ],
+    "live sensors": [
+     3.107565243536475,
+     26.96470231557771
+    ],
+    "no physics, fitted to images": [
+     19.001984068307717,
+     170.60100100783302
+    ],
+    "model fitted to sensors": [
+     3.6045052178944434,
+     31.440597916630914
+    ],
+    "model fitted to images and sensors": [
+     1.2700537498928712,
+     3.458944554203514
+    ],
+    "flexible model fitted to images": [
+     1.135933049115176,
+     1.3293195751958329
+    ],
+    "model fitted to images": [
+     1.1915911820303164,
+     1.2792590522521898
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.027917412705043,
+     24.74708038791085
+    ],
+    "constant speed": [
+     3.027917412705043,
+     24.74708038791085
+    ],
+    "live sensors": [
+     1.0074703221808794,
+     9.229326942564843
+    ],
+    "no physics, fitted to images": [
+     2.9674847459113702,
+     26.44201198773782
+    ],
+    "model fitted to sensors": [
+     0.4691039649823035,
+     6.133365764567765
+    ],
+    "model fitted to images and sensors": [
+     0.260437275517793,
+     0.817252519213234
+    ],
+    "flexible model fitted to images": [
+     0.26401086117989236,
+     0.3101245441346394
+    ],
+    "model fitted to images": [
+     0.30199597217391266,
+     0.21267529656539505
+    ]
+   },
+   "pair_start_min": 1.6,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     103.4641142709068,
+     1065.3488051726358
+    ],
+    "forecast only": [
+     0.8027681888274958,
+     0.4487106737787244
+    ],
+    "two directions, model": [
+     1.1360446668482496,
+     0.13982677077674843
+    ],
+    "two directions, no model": [
+     103.1735883536046,
+     692.7595944962566
+    ],
+    "two directions if they agree, else forecast": [
+     0.8027681888274958,
+     0.4487106737787244
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7091955240924323,
+    "no model": 49.99067872034646
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    24.8,
+    13.8,
+    56.0,
+    3.9,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     37.616715503935644,
+     223.4148033184115
+    ],
+    "constant speed": [
+     53.77086020323712,
+     202.27328667861596
+    ],
+    "live sensors": [
+     5.702295196352942,
+     17.774567759072262
+    ],
+    "no physics, fitted to images": [
+     5.031934530804201,
+     14.95906449660113
+    ],
+    "model fitted to sensors": [
+     3.379895092763999,
+     2.7909400853480846
+    ],
+    "model fitted to images and sensors": [
+     3.995965289701469,
+     3.9399170211337213
+    ],
+    "flexible model fitted to images": [
+     3.933819851640171,
+     2.8188366257503206
+    ],
+    "model fitted to images": [
+     4.141212242944147,
+     3.966495708120259
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.7034694573489455,
+     13.30440724998742
+    ],
+    "constant speed": [
+     3.7034694573489455,
+     13.30440724998742
+    ],
+    "live sensors": [
+     2.2416765152628364,
+     8.213692048457972
+    ],
+    "no physics, fitted to images": [
+     1.4148075650193008,
+     5.309541652199896
+    ],
+    "model fitted to sensors": [
+     0.37978711185224817,
+     0.5405044903430422
+    ],
+    "model fitted to images and sensors": [
+     0.831740407861874,
+     1.1668257109536657
+    ],
+    "flexible model fitted to images": [
+     0.935951226728852,
+     0.9129588846508347
+    ],
+    "model fitted to images": [
+     0.8710190847386184,
+     1.2201870236378027
+    ]
+   },
+   "pair_start_min": 7.1,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     5.834390214278687,
+     125.30619748959005
+    ],
+    "forecast only": [
+     0.8550259753206705,
+     0.8210184278658481
+    ],
+    "two directions, model": [
+     1.0488949978521849,
+     0.09043427757703949
+    ],
+    "two directions, no model": [
+     1.075738657736197,
+     0.09162332935723128
+    ],
+    "two directions if they agree, else forecast": [
+     0.8550259753206705,
+     0.8210184278658481
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6821373886774645,
+    "no model": 0.6828812291486314
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    29.8,
+    8.5,
+    49.7,
+    3.9,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     56.96685438341825,
+     367.7408873646769
+    ],
+    "constant speed": [
+     64.07069663700271,
+     186.4151018203169
+    ],
+    "live sensors": [
+     7.168122478431542,
+     10.812680968205147
+    ],
+    "no physics, fitted to images": [
+     25.070797267151082,
+     112.79767866393334
+    ],
+    "model fitted to sensors": [
+     6.380874770970471,
+     24.851300975453253
+    ],
+    "model fitted to images and sensors": [
+     6.97587490567206,
+     8.47968484273653
+    ],
+    "flexible model fitted to images": [
+     5.318091708761275,
+     5.396357651048231
+    ],
+    "model fitted to images": [
+     6.120951138888758,
+     10.461380619742428
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.053204492088243,
+     8.841504109096961
+    ],
+    "constant speed": [
+     4.053204492088243,
+     8.841504109096961
+    ],
+    "live sensors": [
+     1.4558915033697646,
+     2.7224624366911003
+    ],
+    "no physics, fitted to images": [
+     3.888438092316735,
+     17.39249411197842
+    ],
+    "model fitted to sensors": [
+     0.72831670165172,
+     5.622455103390966
+    ],
+    "model fitted to images and sensors": [
+     1.328252733876598,
+     1.343869378204102
+    ],
+    "flexible model fitted to images": [
+     0.5602673144898498,
+     0.6904588267157326
+    ],
+    "model fitted to images": [
+     0.8908336436289251,
+     1.6383932143720903
+    ]
+   },
+   "pair_start_min": 43.8,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     1.018866143688985,
+     7.137652533631161
+    ],
+    "forecast only": [
+     0.6684600736488846,
+     2.5602892084745763
+    ],
+    "two directions, model": [
+     0.6975798947443707,
+     0.09586152154791847
+    ],
+    "two directions, no model": [
+     0.6929125981747137,
+     0.09656479880339872
+    ],
+    "two directions if they agree, else forecast": [
+     0.6684600736488846,
+     2.5602892084745763
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7362431842518996,
+    "no model": 0.729804084746022
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    39.3,
+    6.0,
+    53.6,
+    3.7,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     34.91713341002883,
+     274.16035512858065
+    ],
+    "constant speed": [
+     36.16028445385155,
+     159.18984763124598
+    ],
+    "live sensors": [
+     2.9864770286722373,
+     14.33378246292142
+    ],
+    "no physics, fitted to images": [
+     9.401725084420061,
+     56.181086932835456
+    ],
+    "model fitted to sensors": [
+     1.8432531063593671,
+     6.071097837276597
+    ],
+    "model fitted to images and sensors": [
+     1.2941193017810884,
+     2.0851517614761694
+    ],
+    "flexible model fitted to images": [
+     1.2976667488952909,
+     1.5169402513036196
+    ],
+    "model fitted to images": [
+     1.2040369309381416,
+     0.8401840998958271
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.2918702539525087,
+     8.726284932162521
+    ],
+    "constant speed": [
+     2.2918702539525087,
+     8.726284932162521
+    ],
+    "live sensors": [
+     1.2333910933340058,
+     5.8010835084460695
+    ],
+    "no physics, fitted to images": [
+     1.2958687886476954,
+     7.713849726398765
+    ],
+    "model fitted to sensors": [
+     0.387527988792292,
+     0.664018384676333
+    ],
+    "model fitted to images and sensors": [
+     0.36400182838703377,
+     0.3066139032929097
+    ],
+    "flexible model fitted to images": [
+     0.2703730547010853,
+     0.2860154553340043
+    ],
+    "model fitted to images": [
+     0.38173475879785385,
+     0.11682148023573478
+    ]
+   },
+   "pair_start_min": 16.6,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     13.919791770721071,
+     64.58860185902357
+    ],
+    "forecast only": [
+     0.5050913490181972,
+     0.3489517846674525
+    ],
+    "two directions, model": [
+     0.7875240158305192,
+     0.12223460477423029
+    ],
+    "two directions, no model": [
+     0.7164818304940841,
+     0.12293222074262321
+    ],
+    "two directions if they agree, else forecast": [
+     0.5050913490181972,
+     0.3489517846674525
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6625175903167662,
+    "no model": 0.6577024142735941
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    22.1,
+    10.7,
+    15.4,
+    7.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     32.219789212560094,
+     169.86297266610075
+    ],
+    "constant speed": [
+     47.15644022144367,
+     223.9180763808633
+    ],
+    "live sensors": [
+     4.636593469502202,
+     16.9302356536715
+    ],
+    "no physics, fitted to images": [
+     27.48080379237539,
+     134.6015793485108
+    ],
+    "model fitted to sensors": [
+     2.4811888837888,
+     5.8573165565225835
+    ],
+    "model fitted to images and sensors": [
+     2.1320267836121607,
+     3.782889123001871
+    ],
+    "flexible model fitted to images": [
+     2.170898769075635,
+     4.303868243343183
+    ],
+    "model fitted to images": [
+     2.077576301297826,
+     3.6583018321935175
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.5020568567213632,
+     16.483599374165546
+    ],
+    "constant speed": [
+     3.5020568567213632,
+     16.483599374165546
+    ],
+    "live sensors": [
+     1.6892489580019787,
+     7.165642848640833
+    ],
+    "no physics, fitted to images": [
+     5.109231153703803,
+     24.87972024251319
+    ],
+    "model fitted to sensors": [
+     0.35528702551998953,
+     0.9931976352368521
+    ],
+    "model fitted to images and sensors": [
+     0.391211044870842,
+     0.6467290664740438
+    ],
+    "flexible model fitted to images": [
+     0.3536283767457113,
+     0.7036592415106658
+    ],
+    "model fitted to images": [
+     0.3089649772636613,
+     0.4715814349485976
+    ]
+   },
+   "pair_start_min": 0.4,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     41.653815521543365,
+     233.50586531252523
+    ],
+    "forecast only": [
+     1.5969375967882362,
+     1.6776696926361543
+    ],
+    "two directions, model": [
+     3.277994660477389,
+     0.8183754375392776
+    ],
+    "two directions, no model": [
+     361.29427051162435,
+     51.95542732342989
+    ],
+    "two directions if they agree, else forecast": [
+     1.5969375967882362,
+     1.6776696926361543
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.0811237114573995,
+    "no model": 10.258112731704223
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    21.2,
+    12.8,
+    17.7,
+    8.9,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     39.67730667528268,
+     191.50094910537214
+    ],
+    "constant speed": [
+     50.592478385678554,
+     253.2473820815392
+    ],
+    "live sensors": [
+     6.300687336388331,
+     31.926679597942194
+    ],
+    "no physics, fitted to images": [
+     22.274480876478155,
+     111.6280615511484
+    ],
+    "model fitted to sensors": [
+     2.644487102834381,
+     6.680100328089363
+    ],
+    "model fitted to images and sensors": [
+     2.8397916893417365,
+     6.555831014228793
+    ],
+    "flexible model fitted to images": [
+     2.4208083314691216,
+     4.2879891812040025
+    ],
+    "model fitted to images": [
+     2.398877506346211,
+     4.195974363699517
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     3.758695691448547,
+     19.415635616912876
+    ],
+    "constant speed": [
+     3.758695691448547,
+     19.415635616912876
+    ],
+    "live sensors": [
+     2.9096649381074284,
+     15.623662408622979
+    ],
+    "no physics, fitted to images": [
+     4.425162970647595,
+     23.155403091665065
+    ],
+    "model fitted to sensors": [
+     0.36435197492321414,
+     2.5480918179925096
+    ],
+    "model fitted to images and sensors": [
+     0.9217224553552943,
+     3.2707025469604427
+    ],
+    "flexible model fitted to images": [
+     0.8524421905200955,
+     2.121733201443235
+    ],
+    "model fitted to images": [
+     0.8187582700963831,
+     2.146911034747931
+    ]
+   },
+   "pair_start_min": 15.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     37.81112959348633,
+     178.9580188780604
+    ],
+    "forecast only": [
+     1.5412919578820936,
+     1.3780020273419658
+    ],
+    "two directions, model": [
+     1.0146793870883468,
+     0.5005371701283005
+    ],
+    "two directions, no model": [
+     99.17808706771916,
+     11.464787342841115
+    ],
+    "two directions if they agree, else forecast": [
+     1.5412919578820936,
+     1.3780020273419658
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.825649178355637,
+    "no model": 3.2784378241037806
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    38.6,
+    6.1,
+    56.9,
+    6.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     124.44470032162246,
+     458.48494514010935
+    ],
+    "constant speed": [
+     81.5218225334133,
+     293.70469779276067
+    ],
+    "live sensors": [
+     6.5135093368292445,
+     30.233921219360507
+    ],
+    "no physics, fitted to images": [
+     18.766553794216023,
+     72.70482185161694
+    ],
+    "model fitted to sensors": [
+     7.048691071898327,
+     21.023399046728116
+    ],
+    "model fitted to images and sensors": [
+     3.4852185920260896,
+     9.7902734661755
+    ],
+    "flexible model fitted to images": [
+     2.652279327894002,
+     3.1240495987908075
+    ],
+    "model fitted to images": [
+     2.9532569140134988,
+     5.428282401077582
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.7420026557501345,
+     17.839053408507354
+    ],
+    "constant speed": [
+     4.7420026557501345,
+     17.839053408507354
+    ],
+    "live sensors": [
+     2.1267620797097746,
+     10.359813366014738
+    ],
+    "no physics, fitted to images": [
+     3.53219428547175,
+     15.139967804622517
+    ],
+    "model fitted to sensors": [
+     1.4935817964986238,
+     4.66314426914719
+    ],
+    "model fitted to images and sensors": [
+     0.6750438033690414,
+     2.4835620610433824
+    ],
+    "flexible model fitted to images": [
+     0.31999901600267444,
+     0.6451683121753861
+    ],
+    "model fitted to images": [
+     0.43153879939578377,
+     1.3623375352534368
+    ]
+   },
+   "pair_start_min": 38.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     14.416019917740092,
+     62.302446320472534
+    ],
+    "forecast only": [
+     0.5226676632265205,
+     1.7781517137549776
+    ],
+    "two directions, model": [
+     2.716474838792746,
+     1.7241199543676629
+    ],
+    "two directions, no model": [
+     0.9374105320495233,
+     0.1210567704829136
+    ],
+    "two directions if they agree, else forecast": [
+     0.5226676632265205,
+     1.7781517137549776
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6992435374634284,
+    "no model": 0.7046603738950701
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    42.7,
+    5.8,
+    47.5,
+    7.5,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     48.025987817877855,
+     228.92313602397238
+    ],
+    "constant speed": [
+     39.83430200591997,
+     128.4135083168119
+    ],
+    "live sensors": [
+     3.589597499211053,
+     8.188788325534555
+    ],
+    "no physics, fitted to images": [
+     27.11496140100862,
+     107.01001843203288
+    ],
+    "model fitted to sensors": [
+     2.7858946246261613,
+     3.378292101606153
+    ],
+    "model fitted to images and sensors": [
+     1.7822075882759132,
+     1.9437120571693265
+    ],
+    "flexible model fitted to images": [
+     1.9498770521797195,
+     3.9667433407543795
+    ],
+    "model fitted to images": [
+     2.4954313424040286,
+     3.9914552029179315
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.453789490424283,
+     7.084691452177706
+    ],
+    "constant speed": [
+     2.453789490424283,
+     7.084691452177706
+    ],
+    "live sensors": [
+     1.4091517688445878,
+     3.568436400953165
+    ],
+    "no physics, fitted to images": [
+     3.349445563810014,
+     12.554924709555138
+    ],
+    "model fitted to sensors": [
+     0.38842967977417253,
+     1.2313250481354319
+    ],
+    "model fitted to images and sensors": [
+     0.31979648460420484,
+     0.26714355388939015
+    ],
+    "flexible model fitted to images": [
+     0.41919446151160794,
+     0.9420111982739603
+    ],
+    "model fitted to images": [
+     0.3202551396523663,
+     0.9150452346497707
+    ]
+   },
+   "pair_start_min": 11.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     4.2711637350621725,
+     86.26539871983623
+    ],
+    "forecast only": [
+     1.3448829228734482,
+     2.490387293564035
+    ],
+    "two directions, model": [
+     0.6705063151822456,
+     0.12896242447207995
+    ],
+    "two directions, no model": [
+     0.6026591196099796,
+     0.13060314131031472
+    ],
+    "two directions if they agree, else forecast": [
+     1.3448829228734482,
+     2.490387293564035
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6939050578227915,
+    "no model": 0.7091419938184768
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    30.0,
+    7.7,
+    6.7,
+    7.5,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     54.69698665958789,
+     534.7975692541605
+    ],
+    "constant speed": [
+     70.37298485853917,
+     514.5834661762652
+    ],
+    "live sensors": [
+     9.44396125812369,
+     64.13422006136355
+    ],
+    "no physics, fitted to images": [
+     23.312909482601082,
+     218.93365655081686
+    ],
+    "model fitted to sensors": [
+     9.015573760062054,
+     26.21436819636098
+    ],
+    "model fitted to images and sensors": [
+     3.460431061553611,
+     25.70123896029638
+    ],
+    "flexible model fitted to images": [
+     1.8498247453777907,
+     9.820129505881033
+    ],
+    "model fitted to images": [
+     1.7795220017028333,
+     9.883515215882907
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.830426224998253,
+     31.88694998997574
+    ],
+    "constant speed": [
+     4.830426224998253,
+     31.88694998997574
+    ],
+    "live sensors": [
+     2.953474273227523,
+     20.544341517005027
+    ],
+    "no physics, fitted to images": [
+     4.292721411650649,
+     37.69688393812557
+    ],
+    "model fitted to sensors": [
+     1.5940342558798999,
+     5.810873716635699
+    ],
+    "model fitted to images and sensors": [
+     0.588968330592209,
+     3.7048550348041855
+    ],
+    "flexible model fitted to images": [
+     0.3341223213609735,
+     1.134244867450662
+    ],
+    "model fitted to images": [
+     0.28772943042885274,
+     1.1876065465853156
+    ]
+   },
+   "pair_start_min": 1.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     39.512642736085084,
+     669.4128727140178
+    ],
+    "forecast only": [
+     0.716801345494742,
+     3.035365777015713
+    ],
+    "two directions, model": [
+     5.0377019268857,
+     2.0926835162211566
+    ],
+    "two directions, no model": [
+     244.5126252830055,
+     123.79956432718984
+    ],
+    "two directions if they agree, else forecast": [
+     0.716801345494742,
+     3.035365777015713
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 2.1215585381674145,
+    "no model": 9.03204540922398
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    28.6,
+    3.8,
+    13.1,
+    3.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     56.8487945334628,
+     387.2856119115855
+    ],
+    "constant speed": [
+     38.34171670732648,
+     262.27261316568166
+    ],
+    "live sensors": [
+     3.2592630634789566,
+     18.468244486157843
+    ],
+    "no physics, fitted to images": [
+     17.480666608023398,
+     118.06946328944537
+    ],
+    "model fitted to sensors": [
+     2.7663227570157773,
+     4.237823713919591
+    ],
+    "model fitted to images and sensors": [
+     2.0258789237021757,
+     6.664033461897077
+    ],
+    "flexible model fitted to images": [
+     1.966483181144871,
+     6.1874036713965985
+    ],
+    "model fitted to images": [
+     1.9603554308995834,
+     6.110928654763243
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.3000635115740646,
+     15.802253062906365
+    ],
+    "constant speed": [
+     2.3000635115740646,
+     15.802253062906365
+    ],
+    "live sensors": [
+     1.0668797442853177,
+     6.976850389862279
+    ],
+    "no physics, fitted to images": [
+     2.2876589667919314,
+     15.488275270345877
+    ],
+    "model fitted to sensors": [
+     0.40744429368018686,
+     0.9555184098513245
+    ],
+    "model fitted to images and sensors": [
+     0.22840239656802994,
+     0.5813243406740635
+    ],
+    "flexible model fitted to images": [
+     0.23689801335072191,
+     0.593004862301033
+    ],
+    "model fitted to images": [
+     0.23396605110971913,
+     0.5117376731470192
+    ]
+   },
+   "pair_start_min": 16.7,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     32.08110588817785,
+     241.78997596024763
+    ],
+    "forecast only": [
+     0.9640174870044375,
+     6.931822364522386
+    ],
+    "two directions, model": [
+     1.201419328274103,
+     0.3716415486868824
+    ],
+    "two directions, no model": [
+     21.055268272979212,
+     3.5612385905848583
+    ],
+    "two directions if they agree, else forecast": [
+     0.9640174870044375,
+     6.931822364522386
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7504304940042555,
+    "no model": 1.3305723580813547
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    27.1,
+    2.9,
+    27.9,
+    4.7,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     42.00609820877498,
+     287.60955730661135
+    ],
+    "constant speed": [
+     29.992271717668178,
+     137.47034853160122
+    ],
+    "live sensors": [
+     2.429869582285156,
+     11.362070832127749
+    ],
+    "no physics, fitted to images": [
+     10.416161510723592,
+     62.58298735074303
+    ],
+    "model fitted to sensors": [
+     12.547958909301443,
+     24.72285192561858
+    ],
+    "model fitted to images and sensors": [
+     1.1894760112699856,
+     3.187168214241841
+    ],
+    "flexible model fitted to images": [
+     1.432918458568019,
+     4.223411818495128
+    ],
+    "model fitted to images": [
+     2.371232596896685,
+     9.876755575501289
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     2.066712775788952,
+     8.743330015810162
+    ],
+    "constant speed": [
+     2.066712775788952,
+     8.743330015810162
+    ],
+    "live sensors": [
+     0.9634933052074736,
+     4.539719364548432
+    ],
+    "no physics, fitted to images": [
+     1.3229100870118609,
+     9.207336882073193
+    ],
+    "model fitted to sensors": [
+     1.9067111311772054,
+     3.7993660584536615
+    ],
+    "model fitted to images and sensors": [
+     0.2364965386815351,
+     0.23327594861183598
+    ],
+    "flexible model fitted to images": [
+     0.3477304100952409,
+     0.8935232548133574
+    ],
+    "model fitted to images": [
+     0.47282836792613764,
+     1.5628874952266907
+    ]
+   },
+   "pair_start_min": 13.0,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     32.53549581900273,
+     169.52242200087437
+    ],
+    "forecast only": [
+     1.084262930499924,
+     0.9458468139116814
+    ],
+    "two directions, model": [
+     0.8466905040999005,
+     0.17630059746140228
+    ],
+    "two directions, no model": [
+     0.8427408556600225,
+     0.17607981694781438
+    ],
+    "two directions if they agree, else forecast": [
+     1.084262930499924,
+     0.9458468139116814
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7001064909521222,
+    "no model": 0.7002449352534859
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    29.4,
+    10.7,
+    6.2,
+    5.3,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     42.39988630916605,
+     499.30704909915255
+    ],
+    "constant speed": [
+     74.42365976813875,
+     573.767839780037
+    ],
+    "live sensors": [
+     6.480782606349434,
+     63.06257624828631
+    ],
+    "no physics, fitted to images": [
+     12.8925416054739,
+     141.27723526126726
+    ],
+    "model fitted to sensors": [
+     11.216642976282008,
+     10.340399548649895
+    ],
+    "model fitted to images and sensors": [
+     1.4742635586570267,
+     6.099869476988216
+    ],
+    "flexible model fitted to images": [
+     1.6914598148663071,
+     7.054312168694982
+    ],
+    "model fitted to images": [
+     1.646889053861342,
+     7.853774773632663
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     5.792911889891762,
+     37.740542394329935
+    ],
+    "constant speed": [
+     5.792911889891762,
+     37.740542394329935
+    ],
+    "live sensors": [
+     2.848401811906651,
+     24.290372158903757
+    ],
+    "no physics, fitted to images": [
+     2.656265413943412,
+     28.723071026799065
+    ],
+    "model fitted to sensors": [
+     2.944750205362542,
+     1.7777776572545514
+    ],
+    "model fitted to images and sensors": [
+     0.3821371372089571,
+     1.6240904208115656
+    ],
+    "flexible model fitted to images": [
+     0.41707988762298726,
+     2.0827872456469034
+    ],
+    "model fitted to images": [
+     0.4222731627699905,
+     1.5134664526336428
+    ]
+   },
+   "pair_start_min": 6.4,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     57.34995620154597,
+     460.4448160780733
+    ],
+    "forecast only": [
+     2.336790498854851,
+     12.556348032053464
+    ],
+    "two directions, model": [
+     2.4375851479248554,
+     0.818346934335138
+    ],
+    "two directions, no model": [
+     528.7319573219298,
+     73.10667685843141
+    ],
+    "two directions if they agree, else forecast": [
+     2.336790498854851,
+     12.556348032053464
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.9425631440940602,
+    "no model": 8.427024823493632
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    34.8,
+    5.2,
+    47.0,
+    4.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     68.1745284519788,
+     212.7054047859841
+    ],
+    "constant speed": [
+     63.9735536156901,
+     105.40835841019066
+    ],
+    "live sensors": [
+     4.195357062746562,
+     5.043204280140839
+    ],
+    "no physics, fitted to images": [
+     19.699876438936602,
+     38.357493779803306
+    ],
+    "model fitted to sensors": [
+     4.488399929984781,
+     2.0960159886156373
+    ],
+    "model fitted to images and sensors": [
+     1.7806474137935118,
+     1.9720661779107034
+    ],
+    "flexible model fitted to images": [
+     1.3864443262672128,
+     1.5370616263935033
+    ],
+    "model fitted to images": [
+     2.090591107445699,
+     2.739419529322373
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.132062191191888,
+     6.045896377278194
+    ],
+    "constant speed": [
+     4.132062191191888,
+     6.045896377278194
+    ],
+    "live sensors": [
+     1.6282892778918068,
+     2.016099875303234
+    ],
+    "no physics, fitted to images": [
+     2.8056673699059975,
+     5.249684872503932
+    ],
+    "model fitted to sensors": [
+     0.7613186924314084,
+     0.30727485520869335
+    ],
+    "model fitted to images and sensors": [
+     0.5039098164960459,
+     0.5189398824830583
+    ],
+    "flexible model fitted to images": [
+     0.32301923187093623,
+     0.3195848790791486
+    ],
+    "model fitted to images": [
+     0.6231426843744376,
+     0.8028440713178543
+    ]
+   },
+   "pair_start_min": 31.8,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     13.506093551350295,
+     61.27756377896929
+    ],
+    "forecast only": [
+     0.2906951812385428,
+     1.5809968225660023
+    ],
+    "two directions, model": [
+     0.6727613115452308,
+     0.13620108286821578
+    ],
+    "two directions, no model": [
+     0.6339505330454381,
+     0.13528972671547812
+    ],
+    "two directions if they agree, else forecast": [
+     0.2906951812385428,
+     1.5809968225660023
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.6931344600810339,
+    "no model": 0.6941573225984627
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    49.1,
+    12.8,
+    10.5,
+    3.9,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     48.54509625849063,
+     522.7075216984861
+    ],
+    "constant speed": [
+     71.66337099922796,
+     423.5170994057814
+    ],
+    "live sensors": [
+     8.613897754079845,
+     50.660832389952404
+    ],
+    "no physics, fitted to images": [
+     15.630851103392123,
+     138.5771607341581
+    ],
+    "model fitted to sensors": [
+     5.28257968480114,
+     22.143931979068835
+    ],
+    "model fitted to images and sensors": [
+     4.704353777420324,
+     10.220541645014208
+    ],
+    "flexible model fitted to images": [
+     5.055677679233407,
+     9.739807898253003
+    ],
+    "model fitted to images": [
+     5.154067043533382,
+     10.67126862692505
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.698507744377238,
+     23.38901210563811
+    ],
+    "constant speed": [
+     4.698507744377238,
+     23.38901210563811
+    ],
+    "live sensors": [
+     2.1494649908624153,
+     13.842757014291308
+    ],
+    "no physics, fitted to images": [
+     2.196579126785389,
+     22.25824740782426
+    ],
+    "model fitted to sensors": [
+     0.6557639969843507,
+     4.907829259349525
+    ],
+    "model fitted to images and sensors": [
+     0.6993175138589948,
+     0.9920049677080683
+    ],
+    "flexible model fitted to images": [
+     0.7433574451988142,
+     0.8322048748102433
+    ],
+    "model fitted to images": [
+     0.8265961564140267,
+     1.336575444296366
+    ]
+   },
+   "pair_start_min": 7.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     29.87027096467504,
+     311.0928757327844
+    ],
+    "forecast only": [
+     3.2667177865092634,
+     6.283912631271519
+    ],
+    "two directions, model": [
+     1.1582699996812569,
+     0.49470492955008827
+    ],
+    "two directions, no model": [
+     149.52603253419113,
+     5.249497467182599
+    ],
+    "two directions if they agree, else forecast": [
+     3.2667177865092634,
+     6.283912631271519
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.76629781004371,
+    "no model": 5.526372080912284
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    34.7,
+    19.4,
+    10.8,
+    8.5,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     113.91429673570929,
+     400.5823407045313
+    ],
+    "constant speed": [
+     163.4040237258403,
+     465.97039420410977
+    ],
+    "live sensors": [
+     12.856807526576866,
+     32.33579118374015
+    ],
+    "no physics, fitted to images": [
+     48.61229729632035,
+     151.96944432261898
+    ],
+    "model fitted to sensors": [
+     9.927027026308936,
+     27.805348378780096
+    ],
+    "model fitted to images and sensors": [
+     3.6806013423483757,
+     10.759318894390757
+    ],
+    "flexible model fitted to images": [
+     2.7758346090229096,
+     4.760957571425385
+    ],
+    "model fitted to images": [
+     2.843402926978964,
+     3.073553528510201
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     11.829102704056954,
+     31.961157054192476
+    ],
+    "constant speed": [
+     11.829102704056954,
+     31.961157054192476
+    ],
+    "live sensors": [
+     7.637855224526224,
+     19.80086754764924
+    ],
+    "no physics, fitted to images": [
+     10.08632739346901,
+     30.42333431756078
+    ],
+    "model fitted to sensors": [
+     3.0207271353398606,
+     12.81272210659132
+    ],
+    "model fitted to images and sensors": [
+     0.7384925272354791,
+     2.142560605717256
+    ],
+    "flexible model fitted to images": [
+     0.8926077159356489,
+     1.6843372666163505
+    ],
+    "model fitted to images": [
+     0.7554226294099193,
+     0.6480656992315308
+    ]
+   },
+   "pair_start_min": 1.4,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     59.143551734274354,
+     344.5192633934052
+    ],
+    "forecast only": [
+     3.7679573645199755,
+     3.0742632744559404
+    ],
+    "two directions, model": [
+     1.6563175521349476,
+     0.6301664170174616
+    ],
+    "two directions, no model": [
+     91.67768602322965,
+     42.72770344955839
+    ],
+    "two directions if they agree, else forecast": [
+     3.7679573645199755,
+     3.0742632744559404
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.90918340257016,
+    "no model": 5.370157897573741
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    20.4,
+    13.1,
+    7.7,
+    4.6,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     47.92379091390355,
+     369.41272856278135
+    ],
+    "constant speed": [
+     88.32677747881746,
+     532.7891573795197
+    ],
+    "live sensors": [
+     9.34553067647472,
+     54.67631859397015
+    ],
+    "no physics, fitted to images": [
+     17.109231302358126,
+     113.79679900233987
+    ],
+    "model fitted to sensors": [
+     5.483419293313702,
+     23.529189370669023
+    ],
+    "model fitted to images and sensors": [
+     2.8700962017130656,
+     6.325792382385803
+    ],
+    "flexible model fitted to images": [
+     2.3220151999237824,
+     6.052061362012534
+    ],
+    "model fitted to images": [
+     2.326121213680194,
+     5.766594120447556
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     6.836847090690903,
+     38.64982119132443
+    ],
+    "constant speed": [
+     6.836847090690903,
+     38.64982119132443
+    ],
+    "live sensors": [
+     4.432336669018671,
+     25.734960217255338
+    ],
+    "no physics, fitted to images": [
+     4.430005760235208,
+     28.596788343160302
+    ],
+    "model fitted to sensors": [
+     1.5976541009757297,
+     4.51003071770572
+    ],
+    "model fitted to images and sensors": [
+     0.7605883360080469,
+     1.0752094166478938
+    ],
+    "flexible model fitted to images": [
+     0.31930976904285446,
+     1.0174537829227186
+    ],
+    "model fitted to images": [
+     0.33741872322385774,
+     1.2689917900192436
+    ]
+   },
+   "pair_start_min": 4.1,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     38.883679115033566,
+     237.37921287292502
+    ],
+    "forecast only": [
+     1.6720620271770896,
+     3.507821713502273
+    ],
+    "two directions, model": [
+     5.32608607510072,
+     1.1545380699322438
+    ],
+    "two directions, no model": [
+     370.2375684432861,
+     7.288399520980479
+    ],
+    "two directions if they agree, else forecast": [
+     1.6720620271770896,
+     3.507821713502273
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.0983066875142868,
+    "no model": 7.548961488599549
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    22.3,
+    2.1,
+    8.8,
+    6.1,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     48.94759579148015,
+     259.77839701184865
+    ],
+    "constant speed": [
+     31.02213423779452,
+     126.14897867914084
+    ],
+    "live sensors": [
+     3.1881121791162106,
+     10.007161015963039
+    ],
+    "no physics, fitted to images": [
+     39.833184291154566,
+     186.87183201299788
+    ],
+    "model fitted to sensors": [
+     4.845699699542009,
+     20.678605991532038
+    ],
+    "model fitted to images and sensors": [
+     1.691527598597366,
+     5.674520301554571
+    ],
+    "flexible model fitted to images": [
+     2.394184080722016,
+     9.519446185281712
+    ],
+    "model fitted to images": [
+     5.2323089217117555,
+     21.424550416847236
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.9854460608285311,
+     7.463543271737938
+    ],
+    "constant speed": [
+     1.9854460608285311,
+     7.463543271737938
+    ],
+    "live sensors": [
+     1.427254302872183,
+     5.20960859575507
+    ],
+    "no physics, fitted to images": [
+     6.220747970270711,
+     28.637766497536337
+    ],
+    "model fitted to sensors": [
+     0.5723046425545423,
+     2.3224370258524214
+    ],
+    "model fitted to images and sensors": [
+     0.23352043090515898,
+     0.455804754859594
+    ],
+    "flexible model fitted to images": [
+     0.4591228358690257,
+     1.5279688657491253
+    ],
+    "model fitted to images": [
+     1.129194369882422,
+     4.089736816670885
+    ]
+   },
+   "pair_start_min": 5.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     37.701083741685814,
+     345.90478490639435
+    ],
+    "forecast only": [
+     0.6277168612601132,
+     1.6096966525385326
+    ],
+    "two directions, model": [
+     2.3630654909326787,
+     0.8092118813344226
+    ],
+    "two directions, no model": [
+     8.606533924174387,
+     2.8638979112187632
+    ],
+    "two directions if they agree, else forecast": [
+     0.6277168612601132,
+     1.6096966525385326
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 1.017719307507104,
+    "no model": 2.706201578720323
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    53.4,
+    19.5,
+    13.2,
+    8.8,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     151.04294166777046,
+     903.4132770530732
+    ],
+    "constant speed": [
+     199.4916806562643,
+     1189.6448821655513
+    ],
+    "live sensors": [
+     26.304134789229074,
+     145.53258116856406
+    ],
+    "no physics, fitted to images": [
+     27.035789353837206,
+     160.03259667103225
+    ],
+    "model fitted to sensors": [
+     11.165324903311985,
+     26.662734672779536
+    ],
+    "model fitted to images and sensors": [
+     3.536268239273532,
+     11.177557225052485
+    ],
+    "flexible model fitted to images": [
+     6.383736073002282,
+     40.44918425213655
+    ],
+    "model fitted to images": [
+     2.652999690525897,
+     7.176588869175263
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     14.00227237580677,
+     82.32437346884616
+    ],
+    "constant speed": [
+     14.00227237580677,
+     82.32437346884616
+    ],
+    "live sensors": [
+     8.279176581783357,
+     46.97898284309234
+    ],
+    "no physics, fitted to images": [
+     6.40145432924235,
+     37.46372431764488
+    ],
+    "model fitted to sensors": [
+     2.698913118084644,
+     7.420655208819169
+    ],
+    "model fitted to images and sensors": [
+     1.2712594442148382,
+     2.985001490412133
+    ],
+    "flexible model fitted to images": [
+     3.3372977533053856,
+     20.44089374635671
+    ],
+    "model fitted to images": [
+     0.8603133288702365,
+     1.9886695215151604
+    ]
+   },
+   "pair_start_min": 5.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     1.959309996913855,
+     163.20614451362766
+    ],
+    "forecast only": [
+     0.6309382612725486,
+     0.7646905194840312
+    ],
+    "two directions, model": [
+     0.6658261108946114,
+     0.15439243967535743
+    ],
+    "two directions, no model": [
+     0.619075944134193,
+     0.184656919742555
+    ],
+    "two directions if they agree, else forecast": [
+     0.6309382612725486,
+     0.7646905194840312
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7047376157547296,
+    "no model": 0.6896553859753118
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    54.8,
+    4.7,
+    5.0,
+    3.4,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     52.29997635054458,
+     448.72071489336656
+    ],
+    "constant speed": [
+     27.462320523499425,
+     214.5837827071179
+    ],
+    "live sensors": [
+     3.386408188056807,
+     12.941085231298148
+    ],
+    "no physics, fitted to images": [
+     7.597884763642479,
+     55.65730594320973
+    ],
+    "model fitted to sensors": [
+     3.55522131987405,
+     6.745471821307157
+    ],
+    "model fitted to images and sensors": [
+     2.6464837568342077,
+     3.805380183485399
+    ],
+    "flexible model fitted to images": [
+     2.532634364961128,
+     3.3285152884484264
+    ],
+    "model fitted to images": [
+     2.576583049641526,
+     3.463684405499683
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     1.548394178691603,
+     12.003097454378507
+    ],
+    "constant speed": [
+     1.548394178691603,
+     12.003097454378507
+    ],
+    "live sensors": [
+     0.800081723788425,
+     5.503246536272458
+    ],
+    "no physics, fitted to images": [
+     1.2128475612569278,
+     8.896493995323569
+    ],
+    "model fitted to sensors": [
+     0.2602663997191341,
+     0.6014122939622407
+    ],
+    "model fitted to images and sensors": [
+     0.2583957412886191,
+     0.19615609455930028
+    ],
+    "flexible model fitted to images": [
+     0.24109591102150318,
+     0.3905382833942277
+    ],
+    "model fitted to images": [
+     0.2486961214843938,
+     0.35231894190324553
+    ]
+   },
+   "pair_start_min": 5.5,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     67.3749456136324,
+     628.3080968654615
+    ],
+    "forecast only": [
+     1.144434905837133,
+     1.1045247142639056
+    ],
+    "two directions, model": [
+     1.4372397524603768,
+     0.6311677182467083
+    ],
+    "two directions, no model": [
+     275.7686876345606,
+     25.58908600433781
+    ],
+    "two directions if they agree, else forecast": [
+     1.144434905837133,
+     1.1045247142639056
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.9630287567576926,
+    "no model": 8.887644362182739
+   }
+  },
+  {
+   "kind": "heat spreads gradually",
+   "plan": [
+    52.7,
+    4.5,
+    7.6,
+    7.2,
+    60.0
+   ],
+   "sideways_height_nm": {
+    "no correction": [
+     103.55616364221738,
+     428.4162448774136
+    ],
+    "constant speed": [
+     64.22047849164059,
+     227.37758487593413
+    ],
+    "live sensors": [
+     4.453461065347459,
+     9.444527788475055
+    ],
+    "no physics, fitted to images": [
+     21.22438775667946,
+     73.76454299102488
+    ],
+    "model fitted to sensors": [
+     10.710196930012634,
+     24.006979426100926
+    ],
+    "model fitted to images and sensors": [
+     2.7288313699099986,
+     3.871564193075815
+    ],
+    "flexible model fitted to images": [
+     2.85113490826312,
+     3.588752929048932
+    ],
+    "model fitted to images": [
+     2.8725079198238928,
+     2.728613398882343
+    ]
+   },
+   "levelled_sideways_height_nm": {
+    "no correction": [
+     4.085326500781452,
+     13.335149199088757
+    ],
+    "constant speed": [
+     4.085326500781452,
+     13.335149199088757
+    ],
+    "live sensors": [
+     1.644473210181293,
+     3.7768129386598406
+    ],
+    "no physics, fitted to images": [
+     3.721011401515087,
+     11.806240442875405
+    ],
+    "model fitted to sensors": [
+     1.0625793187648416,
+     2.5965569695925694
+    ],
+    "model fitted to images and sensors": [
+     0.2679256507789321,
+     0.46422961302908555
+    ],
+    "flexible model fitted to images": [
+     0.40423269460435957,
+     0.7134315849130982
+    ],
+    "model fitted to images": [
+     0.383805542658631,
+     0.8240286810212867
+    ]
+   },
+   "pair_start_min": 0.3,
+   "pair_sideways_height_nm": {
+    "no correction": [
+     126.79945233898862,
+     481.97732456774287
+    ],
+    "forecast only": [
+     1.67817832918804,
+     1.7811639854626948
+    ],
+    "two directions, model": [
+     1.0521931672846234,
+     0.5430266359551875
+    ],
+    "two directions, no model": [
+     142.9175867531079,
+     0.8656811698119502
+    ],
+    "two directions if they agree, else forecast": [
+     1.67817832918804,
+     1.7811639854626948
+    ]
+   },
+   "pair_agreement_nm": {
+    "model": 0.7132085138719563,
+    "no model": 4.6660116247298005
+   }
+  }
+ ]
+}

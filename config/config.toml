@@ -1,0 +1,291 @@
+# Every number the twin uses lives here. Units: W, K, J, s, m unless the name says otherwise.
+
+[run]
+version = "1.0.0"
+seed = 20261215
+time_step_s = 1.0
+ambient_C = 25.0
+
+[controller]              # stage heater: proportional-integral, heats only, so cooling is passive
+proportional_W_per_K = 2.0
+integral_W_per_K_s = 0.05
+max_power_W = 15.0
+
+# ---------------------------------------------------------------- heating programmes
+[programmes.setup]        # the ONLY programme used to fit the model
+rise_K = 40.0
+heating_rate_K_per_min = 4.0
+hold_min = 30.0
+cooling_rate_K_per_min = 4.0
+rest_min = 60.0
+
+[programmes.held_out]     # never seen during fitting: faster ramp, higher plateau, shorter hold
+rise_K = 55.0
+heating_rate_K_per_min = 10.0
+hold_min = 15.0
+cooling_rate_K_per_min = 6.0
+rest_min = 60.0
+
+# ---------------------------------------------------------------- the twin: six lumped bodies
+[twin.heat_capacity_J_per_K]
+stage = 11.5              # 30 g copper heater plate
+sample = 2.5              # 5 g steel puck and silicon chip
+holder = 30.0             # 60 g steel
+scanner = 45.0            # 100 g piezo stack and housing
+tip_mount = 8.0           # cantilever holder and optical-lever block
+frame = 1000.0            # 1.1 kg aluminium frame
+
+[twin.conductance_W_per_K]
+"stage-sample" = 0.50
+"stage-holder" = 0.040
+"holder-scanner" = 0.050
+"scanner-frame" = 0.060
+"sample-tip_mount" = 0.010   # through the air gap
+"tip_mount-frame" = 0.040
+"stage-ambient" = 0.050
+"holder-ambient" = 0.030
+"frame-ambient" = 0.80
+
+# Sample displacement relative to the tip, nm per K of warming of each body.
+# Each is expansion coefficient x effective length (1e-6/K x 1 mm = 1 nm/K).
+# z > 0: the surface moves towards the tip. A warmer tip mount lowers the tip, a warmer frame lifts it.
+[twin.drift_nm_per_K]
+stage = [6.0, -3.0, 34.0]        # copper, 17e-6/K, 2 mm thick
+sample = [1.0, 0.5, 8.0]
+holder = [24.0, -10.0, 64.0]     # steel, 16e-6/K, 4 mm; 1.5 mm off the thermal centre in x
+scanner = [8.0, 12.0, 80.0]      # 4e-6/K, 20 mm
+tip_mount = [-30.0, 14.0, 46.0]  # steel, 16e-6/K
+frame = [5.0, -8.0, -230.0]      # aluminium, 23e-6/K, 10 mm uncompensated
+
+# ---------------------------------------------------------------- four thermometers on the holder
+[sensors]
+names = ["S1 holder top", "S2 holder upper side", "S3 holder middle", "S4 holder base"]  # all on the sample holder
+sample_every_s = 10.0
+lag_s = 8.0
+noise_K = 0.05
+resolution_K = 0.01
+[sensors.mixture]         # what each thermometer really feels
+"S1 holder top" = { stage = 0.35, holder = 0.65 }         # next to the heated stage
+"S2 holder upper side" = { stage = 0.10, holder = 0.90 }
+"S3 holder middle" = { holder = 0.95 }            # 5 % ambient air
+"S4 holder base" = { holder = 0.70, scanner = 0.30 }
+
+[cantilever]              # bimetal bending read by the optical lever
+bending_nm_per_K = 5.0
+
+# ---------------------------------------------------------------- stand-in for a real instrument
+# Built differently from the twin on purpose: an extra body, a non-linear heat loss and other values.
+# The twin sees only its thermometers and its tracked feature positions.
+[instrument]
+quadratic_loss_W_per_K2 = 4.0e-4            # stage loses extra heat when hot
+track_every_s = 60.0
+track_noise_nm = [2.0, 2.0, 1.0]
+[instrument.extra_body]                     # clamp between holder and frame
+heat_capacity_J_per_K = 60.0
+"holder-clamp" = 0.030
+"clamp-frame" = 0.020
+drift_nm_per_K = [9.0, -6.0, 20.0]
+[instrument.parameter_spread]               # log-normal scatter around the twin's textbook values
+heat_capacity = 0.15
+conductance = 0.30
+drift = 0.25
+
+[calibration]
+model_error_K = 0.5                         # the twin is simpler than any instrument: do not chase smaller misfits
+conductance_prior = 0.40                    # log-scale width allowed around the textbook value
+drift_prior_fraction = 0.50
+drift_prior_floor_nm_per_K = 3.0
+image_error_nm = [0.5, 0.5, 2.0]             # how closely the heat links must follow the drift seen in the images (x, y, z)
+trust_nm = 0.5                              # two scan directions must agree this well before their own match is used
+
+[calibration.flexible]                     # optional extras (calibrate with flexible=True); by default they do nothing
+extra_resistance_prior = 0.5               # hidden body on each link: extra resistance, in units of the link's own resistance
+hidden_capacity_prior_J_per_K = 5.0        # hidden body on each link: its heat capacity
+extra_link_prior_W_per_K = 0.005           # weak hidden connection (convection, radiation) between parts not yet linked
+smallest_resistance = 0.001                # "no extra resistance": the hidden body sits on the link with 0.1 % of its resistance
+smallest_capacity_J_per_K = 0.001          # "no heat capacity": negligible next to the smallest part (2.5 J/K)
+
+# ---------------------------------------------------------------- imaging
+[scan]
+pixels = 256
+size_nm = 2000.0
+line_rate_Hz = 1.0        # trace on the first half of each line period
+height_noise_nm = 0.2
+[scan.start_min]          # minutes after heating starts, for the held-out programme
+"during heating" = 1.0
+"start of hold" = 5.5
+"end of hold" = 16.0
+"during cooling" = 22.0
+
+[sweep]                   # how long to wait after the plateau is reached
+heating_rates_K_per_min = [2.0, 4.0, 10.0, 20.0]
+hold_min = 180.0
+drift_limit_nm_per_scan = 8.0               # about one pixel
+
+# ---------------------------------------------------------------- where the nm/K values in [twin.drift_nm_per_K] come from
+# nm per K = expansion coefficient (1e-6 per K) x effective length (mm). Checked by tests/test_twin.py.
+# length_mm = [x, y, z]. z: thickness that expands between tip and sample. x, y: distance from the point that does not
+# move to the line under the tip; zero for a perfectly centred part. All are plausible assumptions, not measurements.
+[twin.expansion]
+stage = { material = "copper", per_MK = 17.0, length_mm = [0.35, -0.18, 2.0] }
+sample = { material = "steel puck", per_MK = 16.0, length_mm = [0.06, 0.03, 0.5] }
+holder = { material = "steel", per_MK = 16.0, length_mm = [1.5, -0.62, 4.0] }
+scanner = { material = "piezo stack", per_MK = 4.0, length_mm = [2.0, 3.0, 20.0] }
+tip_mount = { material = "steel", per_MK = 16.0, length_mm = [-1.9, 0.87, 2.9] }
+frame = { material = "aluminium", per_MK = 23.0, length_mm = [0.22, -0.35, -10.0] }
+
+# ---------------------------------------------------------------- the pipeline: which steps run, in which order
+# `uv run python -m scripts.pipeline` runs every step with run = true, in the order of `order`.
+# The blind tests whose numbers are quoted are locked (run = false); turn one on only to re-run it on purpose.
+# `uv run python -m scripts.pipeline --only exam figures-of-parts`, `--skip video`, `--list` and `--quick` are also there.
+# To add a step: write a script (or a function in one), add a [pipeline.steps.<name>] block, and put the name in `order`.
+# "{python}" stands for the Python of the uv environment. A step that is off is listed but not run.
+[pipeline]
+order = ["tests", "study", "model-picture", "parts", "model-check", "drift-speed", "fit-from-images", "exam", "exam-fresh", "exam-hard", "exam-sensors", "exam-sensors-hard", "exam-flexible", "exam-flexible-hard", "exam-line-offsets", "exam-line-offsets-hard", "exam-summary", "submission", "report-figures", "video-numbers", "video"]
+
+[pipeline.steps.tests]
+run = true
+about = "unit tests of the twin (12 tests)"
+command = ["{python}", "-m", "pytest", "-q"]
+makes = []
+minutes = 0.2
+
+[pipeline.steps.study]
+run = true
+about = "fit one stand-in microscope, then every figure the challenge asks for: thermal response, scans, plans, cycles"
+command = ["{python}", "-m", "scripts.run"]
+makes = ["reports/numbers.json", "reports/1_thermal_response.png", "reports/2_scans.png", "reports/3_height_profile.png", "reports/4_waiting_time.png", "reports/5_repeated_cycles.png", "reports/6_sensitivity.png", "reports/9_heating_plans.png", "reports/10_repaired_images.png"]
+minutes = 1.2
+
+[pipeline.steps.model-picture]
+run = true
+about = "a drawing of the model and one example traced from heating programme to image"
+command = ["{python}", "-m", "scripts.explain_model"]
+makes = ["reports/0_model.png", "reports/0_model_network.png"]
+minutes = 0.3
+
+[pipeline.steps.parts]
+run = true
+about = "pictures that explain the model: the six parts and what each contributes"
+command = ["{python}", "-m", "scripts.explain_parts"]
+makes = ["reports/14_parts.png"]
+minutes = 0.5
+
+[pipeline.steps.model-check]
+run = true
+about = "48 model structures fitted and compared (older check, fitted to sensors)"
+command = ["{python}", "-m", "scripts.compare_models"]
+makes = ["reports/model_comparison.json", "reports/7_model_comparison.png", "reports/8_many_fits_same_drift.png"]
+minutes = 3
+
+[pipeline.steps.drift-speed]
+run = true
+about = "is the drift speed constant during one scan?"
+command = ["{python}", "-m", "scripts.drift_speed"]
+makes = ["reports/drift_speed.json", "reports/12_drift_speed.png"]
+minutes = 0.5
+
+[pipeline.steps.fit-from-images]
+run = true
+about = "the method on one microscope: calibrate from images, save the twin, correct two new scans"
+command = ["{python}", "-m", "scripts.machine", "demo"]
+makes = ["reports/machine_demo/machine.json", "reports/13_machine_from_images.png"]
+minutes = 0.2
+
+[pipeline.steps.exam]
+run = true
+about = "blind exam: 60 hidden microscopes, predictions locked with SHA-256 before marking"
+command = ["{python}", "-m", "scripts.fair_test", "--seed", "20261218"]
+makes = ["reports/fair_test/seed_20261218/marks.json", "reports/fair_test/seed_20261218/11_fair_test.png"]
+minutes = 2.5
+
+[pipeline.steps.exam-fresh]
+run = false  # locked headline result: re-running replaces it, and the current code gives somewhat different numbers
+about = "the same blind test on a fresh seed, never used while building the method"
+command = ["{python}", "-m", "scripts.fair_test", "--seed", "20261220"]
+makes = ["reports/fair_test/seed_20261220/marks.json"]
+minutes = 2.5
+
+[pipeline.steps.exam-hard]
+run = false  # locked headline result, as exam-fresh
+about = "the harder blind test: biased microscopes, creep, random walk, room swing, noisier images (fresh seed)"
+command = ["{python}", "-m", "scripts.fair_test", "--hard", "--seed", "20261221"]
+makes = ["reports/fair_test/hard_seed_20261221/marks.json"]
+minutes = 3
+
+[pipeline.steps.exam-sensors]
+run = false  # locked result quoted in README and report; re-running replaces it
+about = "two more fresh blind tests that add the twin fitted to images and measured thermometers"
+command = ["{python}", "-m", "scripts.fair_test", "--seed", "20261222"]
+makes = ["reports/fair_test/seed_20261222/marks.json"]
+minutes = 3
+
+[pipeline.steps.exam-sensors-hard]
+run = false  # locked result quoted in README and report; re-running replaces it
+about = "the same, harder microscopes"
+command = ["{python}", "-m", "scripts.fair_test", "--hard", "--seed", "20261223"]
+makes = ["reports/fair_test/hard_seed_20261223/marks.json"]
+minutes = 3.5
+
+[pipeline.steps.exam-flexible]
+run = false  # locked result quoted in README and report; re-running replaces it
+about = "two more fresh blind tests that add the flexible twin (hidden bodies on the links, weak hidden connections)"
+command = ["{python}", "-m", "scripts.fair_test", "--seed", "20261224"]
+makes = ["reports/fair_test/seed_20261224/marks.json"]
+minutes = 4
+
+[pipeline.steps.exam-flexible-hard]
+run = false  # locked result quoted in README and report; re-running replaces it
+about = "the same, harder microscopes"
+command = ["{python}", "-m", "scripts.fair_test", "--hard", "--seed", "20261225"]
+makes = ["reports/fair_test/hard_seed_20261225/marks.json"]
+minutes = 4.5
+
+[pipeline.steps.exam-line-offsets]
+run = false  # locked result quoted in README and report; re-running replaces it
+about = "fresh blind test after the fix for line offsets (one height offset per scan line in the strip matching)"
+command = ["{python}", "-m", "scripts.fair_test", "--seed", "20261226"]
+makes = ["reports/fair_test/seed_20261226/marks.json"]
+minutes = 4
+
+[pipeline.steps.exam-line-offsets-hard]
+run = false  # locked result quoted in README and report; re-running replaces it
+about = "the same, harder microscopes"
+command = ["{python}", "-m", "scripts.fair_test", "--hard", "--seed", "20261227"]
+makes = ["reports/fair_test/hard_seed_20261227/marks.json"]
+minutes = 4.5
+
+[pipeline.steps.exam-summary]
+run = true
+about = "medians of every blind test with 95 % bootstrap intervals"
+command = ["{python}", "-m", "scripts.exam_summary"]
+makes = ["reports/exam_summary.json", "reports/exam_summary.md"]
+minutes = 0.1
+
+[pipeline.steps.submission]
+run = true
+about = "the blind-exam predictions and scores as CSV files in reports/submissions/"
+command = ["{python}", "-m", "scripts.submission"]
+makes = ["reports/submissions/blind_test_predictions.csv", "reports/submissions/blind_test_scores.csv"]
+minutes = 0.1
+
+[pipeline.steps.report-figures]
+run = true
+about = "the two figures of the 2-page report (docs/Thermal_Drift_Twin_Report.tex; build the PDF with: cd docs && tectonic Thermal_Drift_Twin_Report.tex)"
+command = ["{python}", "-m", "scripts.report_figures"]
+makes = ["docs/figures/report_fig1_calibration.png", "docs/figures/report_fig2_results.png"]
+minutes = 0.5
+
+[pipeline.steps.video-numbers]
+run = true
+about = "check that every number quoted in the video, README and docs/Thermal_Drift_Twin_Report.pdf still follows from the results"
+command = ["{python}", "-m", "scripts.reproduce"]
+makes = []
+minutes = 0.1
+
+[pipeline.steps.video]
+run = false
+about = "the 2-minute video with Manim (own pixi environment: pixi run --manifest-path scripts/video/pixi.toml video)"
+command = ["pixi", "run", "--manifest-path", "scripts/video/pixi.toml", "video"]
+makes = ["reports/video/drift_video.mp4"]
+minutes = 8

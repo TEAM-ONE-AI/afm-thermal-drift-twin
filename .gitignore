@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+scripts/video/.pixi/
+reports/machine_demo/
+reports/notebook/
+reports/pipeline_record.json
+reports/fair_test/*/images/
+*.egg-info/
+reports/video/voice/*.wav

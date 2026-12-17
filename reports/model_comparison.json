@@ -1,0 +1,1872 @@
+{
+ "instruments": {
+  "related": 8,
+  "foreign": 8
+ },
+ "unseen_programmes": {
+  "hot and fast": [
+   [
+    55,
+    10,
+    15,
+    6,
+    60
+   ]
+  ],
+  "gentle": [
+   [
+    20,
+    2,
+    60,
+    2,
+    60
+   ]
+  ],
+  "short spike": [
+   [
+    40,
+    20,
+    5,
+    10,
+    60
+   ]
+  ],
+  "two pulses": [
+   [
+    30,
+    6,
+    10,
+    6,
+    10
+   ],
+   [
+    50,
+    6,
+    20,
+    6,
+    60
+   ]
+  ]
+ },
+ "uncorrected_sideways_height_nm": {
+  "related": [
+   73.24743642248305,
+   423.37140692169885
+  ],
+  "foreign": [
+   86.03241795311243,
+   520.5908058452394
+  ]
+ },
+ "constant_speed_sideways_height_nm": {
+  "related": [
+   60.93778003526997,
+   342.1422618611135
+  ],
+  "foreign": [
+   60.844621204889044,
+   419.6539493243136
+  ]
+ },
+ "related": {
+  "Full twin (6 bodies)": {
+   "sideways_nm": 2.380716222910683,
+   "height_nm": 9.341998616992178,
+   "height_ratio": 1.0,
+   "sideways_ratio": 1.0,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 17.55243606114405
+  },
+  "Nothing fitted": {
+   "sideways_nm": 25.295981807071506,
+   "height_nm": 63.11925505186885,
+   "height_ratio": 5.270451127963643,
+   "sideways_ratio": 11.306863547812792,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 116.17906421648256
+  },
+  "Links fitted, nm/K not": {
+   "sideways_nm": 74.14912805469461,
+   "height_nm": 91.92803883473178,
+   "height_ratio": 9.31894273151652,
+   "sideways_ratio": 28.772845519088847,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 65.03893230095731
+  },
+  "nm/K fitted, links not": {
+   "sideways_nm": 4.9705864787424705,
+   "height_nm": 10.705518119969412,
+   "height_ratio": 1.1430166119613605,
+   "sideways_ratio": 1.9805297269613529,
+   "beats_full_height": 2,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 16.47060162134424
+  },
+  "No pull to textbook values": {
+   "sideways_nm": 2.417115364245042,
+   "height_nm": 14.728684227130074,
+   "height_ratio": 1.3510861542144097,
+   "sideways_ratio": 0.9296773920386628,
+   "beats_full_height": 0,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 127.33692583498063
+  },
+  "Only sensor S2": {
+   "sideways_nm": 1.506803906687662,
+   "height_nm": 7.209723269993933,
+   "height_ratio": 0.7015891312347239,
+   "sideways_ratio": 0.6233715347695976,
+   "beats_full_height": 6,
+   "beats_full_sideways": 7,
+   "cooling_forecast": 19.804661402506568
+  },
+  "Only sensor S1": {
+   "sideways_nm": 1.8233132005379278,
+   "height_nm": 6.204777236622815,
+   "height_ratio": 0.49157229053460855,
+   "sideways_ratio": 0.7788696796114163,
+   "beats_full_height": 7,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 19.23205434363889
+  },
+  "Perfect stage, no controller": {
+   "sideways_nm": 11.146285562626222,
+   "height_nm": 61.64885816885826,
+   "height_ratio": 5.4450041447909925,
+   "sideways_ratio": 4.517091004605171,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 65.46440387461891
+  },
+  "Extra: heat loss growing with T\u00b2": {
+   "sideways_nm": 2.3786167965483025,
+   "height_nm": 9.336768088647986,
+   "height_ratio": 0.9973500558159288,
+   "sideways_ratio": 1.00069653377738,
+   "beats_full_height": 5,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 17.543444603312928
+  },
+  "3 bodies (stage, holder, frame)": {
+   "sideways_nm": 6.870675119825487,
+   "height_nm": 32.78893108516385,
+   "height_ratio": 3.3919576802019327,
+   "sideways_ratio": 2.919047434053072,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 88.35904807546362
+  },
+  "2 bodies (stage, holder)": {
+   "sideways_nm": 20.677488171554536,
+   "height_nm": 62.77880310369508,
+   "height_ratio": 5.840358038978405,
+   "sideways_ratio": 8.624032255822888,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 74.28548545380139
+  },
+  "No sample": {
+   "sideways_nm": 2.4348020170490194,
+   "height_nm": 9.204655463314147,
+   "height_ratio": 0.978410384830368,
+   "sideways_ratio": 0.9776215836394081,
+   "beats_full_height": 4,
+   "beats_full_sideways": 4,
+   "cooling_forecast": 21.66114790105475
+  },
+  "No holder": {
+   "sideways_nm": 4.078812792135145,
+   "height_nm": 17.7840446026745,
+   "height_ratio": 1.7154232612978293,
+   "sideways_ratio": 1.640649204961474,
+   "beats_full_height": 0,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 94.8488275313488
+  },
+  "No scanner": {
+   "sideways_nm": 4.970278425262402,
+   "height_nm": 27.275110381472327,
+   "height_ratio": 2.8686704686786264,
+   "sideways_ratio": 2.2461935283097922,
+   "beats_full_height": 0,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 109.19818685751306
+  },
+  "No tip mount": {
+   "sideways_nm": 2.2934393457179176,
+   "height_nm": 9.632283386421463,
+   "height_ratio": 1.0182424901279101,
+   "sideways_ratio": 0.8878070084085653,
+   "beats_full_height": 5,
+   "beats_full_sideways": 7,
+   "cooling_forecast": 15.00062381375859
+  },
+  "No frame": {
+   "sideways_nm": 3.6803885976262336,
+   "height_nm": 20.080055773943993,
+   "height_ratio": 1.7787552533113453,
+   "sideways_ratio": 1.5662822650407575,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 25.748715176087607
+  },
+  "No stage to sample link": {
+   "sideways_nm": 3.604406346176525,
+   "height_nm": 18.51621178421942,
+   "height_ratio": 1.6598706306931903,
+   "sideways_ratio": 1.5576213492157875,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 13.406414132046987
+  },
+  "No stage to holder link": {
+   "sideways_nm": 16.87369808805785,
+   "height_nm": 123.62638011448472,
+   "height_ratio": 11.189254879449413,
+   "sideways_ratio": 7.39316461880826,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 184.05801214071414
+  },
+  "No holder to scanner link": {
+   "sideways_nm": 5.9400468792492,
+   "height_nm": 25.58991257666588,
+   "height_ratio": 2.4065560399254955,
+   "sideways_ratio": 2.528048674435172,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 126.45964529108042
+  },
+  "No scanner to frame link": {
+   "sideways_nm": 3.4473172876340756,
+   "height_nm": 16.307558015598747,
+   "height_ratio": 1.5135625795809249,
+   "sideways_ratio": 1.5646594469087556,
+   "beats_full_height": 1,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 21.659295912326833
+  },
+  "No sample to tip mount link": {
+   "sideways_nm": 3.768057828035329,
+   "height_nm": 20.265452730123624,
+   "height_ratio": 1.773688634905602,
+   "sideways_ratio": 1.6218071215806067,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 17.951125317835277
+  },
+  "No tip mount to frame link": {
+   "sideways_nm": 2.6454641880453473,
+   "height_nm": 11.130539030057975,
+   "height_ratio": 0.9658963636873018,
+   "sideways_ratio": 1.0753390032058892,
+   "beats_full_height": 4,
+   "beats_full_sideways": 4,
+   "cooling_forecast": 52.2809776347657
+  },
+  "No stage to ambient link": {
+   "sideways_nm": 2.1486944497897316,
+   "height_nm": 12.586157254392472,
+   "height_ratio": 1.1266751656192107,
+   "sideways_ratio": 0.9380484379698576,
+   "beats_full_height": 3,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 133.751947627338
+  },
+  "No holder to ambient link": {
+   "sideways_nm": 3.6183379684365766,
+   "height_nm": 13.876117064378846,
+   "height_ratio": 1.3080837732136028,
+   "sideways_ratio": 1.4488012870782443,
+   "beats_full_height": 3,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 62.06050673757972
+  },
+  "No frame to ambient link": {
+   "sideways_nm": 3.2923240740545143,
+   "height_nm": 15.794576208079667,
+   "height_ratio": 1.410054963551113,
+   "sideways_ratio": 1.4545802606260163,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 22.386405818930967
+  },
+  "Wrong wiring 1": {
+   "sideways_nm": 8.4834403507794,
+   "height_nm": 50.89171629725304,
+   "height_ratio": 4.100322333839329,
+   "sideways_ratio": 3.3460107268328745,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 249.83841927125368
+  },
+  "Wrong wiring 2": {
+   "sideways_nm": 50.18153763389651,
+   "height_nm": 199.27566863335107,
+   "height_ratio": 19.111881706895588,
+   "sideways_ratio": 20.547932012907417,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 151.70956975173868
+  },
+  "Wrong wiring 3": {
+   "sideways_nm": 3.755235880862387,
+   "height_nm": 16.457343578847112,
+   "height_ratio": 1.445060167889279,
+   "sideways_ratio": 1.591402296105405,
+   "beats_full_height": 1,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 18.666629083915748
+  },
+  "Wrong wiring 4": {
+   "sideways_nm": 3.0544485946985,
+   "height_nm": 13.21813039192501,
+   "height_ratio": 1.2225247550039775,
+   "sideways_ratio": 1.264098141796547,
+   "beats_full_height": 3,
+   "beats_full_sideways": 2,
+   "cooling_forecast": 13.915846553436772
+  },
+  "Wrong wiring 5": {
+   "sideways_nm": 18.16348096620122,
+   "height_nm": 123.1655540179371,
+   "height_ratio": 10.426565801117926,
+   "sideways_ratio": 7.6167202767183175,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 218.728071248231
+  },
+  "Wrong wiring 6": {
+   "sideways_nm": 6.06719870244522,
+   "height_nm": 16.71730400807891,
+   "height_ratio": 1.5444416200568538,
+   "sideways_ratio": 2.4097384439532465,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 104.45884047154844
+  },
+  "Wrong wiring 7": {
+   "sideways_nm": 2.6383740606986983,
+   "height_nm": 11.259237073815097,
+   "height_ratio": 1.1693070725589705,
+   "sideways_ratio": 1.3370920035721796,
+   "beats_full_height": 5,
+   "beats_full_sideways": 2,
+   "cooling_forecast": 155.87367608843272
+  },
+  "Wrong wiring 8": {
+   "sideways_nm": 7.466059339306899,
+   "height_nm": 25.201200652731387,
+   "height_ratio": 2.378846652789304,
+   "sideways_ratio": 2.857636465145889,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 103.9499890793017
+  },
+  "Wrong wiring 9": {
+   "sideways_nm": 29.805208095974695,
+   "height_nm": 173.42841516647076,
+   "height_ratio": 15.54957389793716,
+   "sideways_ratio": 12.600768324594126,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 84.05924714515217
+  },
+  "Wrong wiring 10": {
+   "sideways_nm": 17.885412628457388,
+   "height_nm": 118.73631984944727,
+   "height_ratio": 10.086894379529822,
+   "sideways_ratio": 7.515061566998989,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 206.08448799955548
+  },
+  "Wrong wiring 11": {
+   "sideways_nm": 5.270243604857088,
+   "height_nm": 28.484645330935884,
+   "height_ratio": 2.5373361575414735,
+   "sideways_ratio": 2.1490458868185662,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 173.52625391276968
+  },
+  "Wrong wiring 12": {
+   "sideways_nm": 18.05817293076482,
+   "height_nm": 117.89227539385386,
+   "height_ratio": 10.01165236278782,
+   "sideways_ratio": 7.638111794147458,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 196.52806610588857
+  },
+  "Wrong wiring 13": {
+   "sideways_nm": 4.804948116127415,
+   "height_nm": 23.917015197111812,
+   "height_ratio": 2.2256775173023478,
+   "sideways_ratio": 1.9194921430011045,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 119.03543749696163
+  },
+  "Wrong wiring 14": {
+   "sideways_nm": 1.8290653317113401,
+   "height_nm": 9.160374428854368,
+   "height_ratio": 0.8436359513266252,
+   "sideways_ratio": 0.7981678182651427,
+   "beats_full_height": 5,
+   "beats_full_sideways": 6,
+   "cooling_forecast": 58.48789737386613
+  },
+  "Wrong wiring 15": {
+   "sideways_nm": 4.580700399555241,
+   "height_nm": 23.876673958757355,
+   "height_ratio": 2.297880333717501,
+   "sideways_ratio": 1.8913327447278372,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 153.63288418742044
+  },
+  "Wrong wiring 16": {
+   "sideways_nm": 2.8604776121953215,
+   "height_nm": 7.612062423172974,
+   "height_ratio": 0.8137642944877874,
+   "sideways_ratio": 1.1330130532348672,
+   "beats_full_height": 6,
+   "beats_full_sideways": 2,
+   "cooling_forecast": 67.99336327574338
+  },
+  "Wrong wiring 17": {
+   "sideways_nm": 51.2269556607807,
+   "height_nm": 276.2545437991788,
+   "height_ratio": 21.890523106025533,
+   "sideways_ratio": 19.481771497262976,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 45.50210030900014
+  },
+  "Wrong wiring 18": {
+   "sideways_nm": 15.063653934102467,
+   "height_nm": 97.10173405177525,
+   "height_ratio": 8.848777070940065,
+   "sideways_ratio": 6.767921535472214,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 171.31836681404164
+  },
+  "Wrong wiring 19": {
+   "sideways_nm": 3.559336198686376,
+   "height_nm": 11.192510596018995,
+   "height_ratio": 1.073463888006321,
+   "sideways_ratio": 1.3813708572864167,
+   "beats_full_height": 2,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 54.846292010650835
+  },
+  "Wrong wiring 20": {
+   "sideways_nm": 2.2037545330198287,
+   "height_nm": 7.876940202704867,
+   "height_ratio": 0.7016671625770278,
+   "sideways_ratio": 0.9526771437223361,
+   "beats_full_height": 5,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 79.7679919136846
+  },
+  "No physics: delayed setpoint": {
+   "sideways_nm": 10.805298616767967,
+   "height_nm": 64.6148287719506,
+   "height_ratio": 5.6810608641271285,
+   "sideways_ratio": 4.688048050839503,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 61.676071236801434
+  },
+  "No physics: curved (Gaussian process)": {
+   "sideways_nm": 16.537346799002226,
+   "height_nm": 142.71379002468228,
+   "height_ratio": 12.608156740032618,
+   "sideways_ratio": 8.03054336302923,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 256.34694612155846
+  },
+  "No physics: live sensors": {
+   "sideways_nm": 4.243746318000711,
+   "height_nm": 18.561807905404788,
+   "height_ratio": 1.6128935812881913,
+   "sideways_ratio": 1.698122801166422,
+   "beats_full_height": 2,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 85.3460059872503
+  }
+ },
+ "foreign": {
+  "Full twin (6 bodies)": {
+   "sideways_nm": 13.114583206353714,
+   "height_nm": 42.00684338101935,
+   "height_ratio": 1.0,
+   "sideways_ratio": 1.0,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 203.60295040700692
+  },
+  "Nothing fitted": {
+   "sideways_nm": 65.8948407448219,
+   "height_nm": 206.17729511718647,
+   "height_ratio": 5.76895673567956,
+   "sideways_ratio": 7.24504449069663,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 327.8112173321402
+  },
+  "Links fitted, nm/K not": {
+   "sideways_nm": 80.67871928738151,
+   "height_nm": 213.23015848250878,
+   "height_ratio": 5.560295601608729,
+   "sideways_ratio": 7.572696713978037,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 318.96940435321676
+  },
+  "nm/K fitted, links not": {
+   "sideways_nm": 23.233975044905705,
+   "height_nm": 82.55858649621818,
+   "height_ratio": 2.26838221197663,
+   "sideways_ratio": 2.1839404810575997,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 241.31430095609008
+  },
+  "No pull to textbook values": {
+   "sideways_nm": 11.683013563088377,
+   "height_nm": 45.60446844403232,
+   "height_ratio": 1.0771156989502757,
+   "sideways_ratio": 0.9344198180821934,
+   "beats_full_height": 5,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 197.157334860913
+  },
+  "Only sensor S2": {
+   "sideways_nm": 11.872514550332394,
+   "height_nm": 51.55646404197999,
+   "height_ratio": 1.1024129148161845,
+   "sideways_ratio": 1.0988998256087608,
+   "beats_full_height": 4,
+   "beats_full_sideways": 4,
+   "cooling_forecast": 206.02977244307496
+  },
+  "Only sensor S1": {
+   "sideways_nm": 9.159072714969797,
+   "height_nm": 33.58065200788744,
+   "height_ratio": 0.7736291434980382,
+   "sideways_ratio": 0.9187848853473435,
+   "beats_full_height": 7,
+   "beats_full_sideways": 6,
+   "cooling_forecast": 205.14809160355827
+  },
+  "Perfect stage, no controller": {
+   "sideways_nm": 26.7085600710099,
+   "height_nm": 144.30435507372187,
+   "height_ratio": 3.292135830550835,
+   "sideways_ratio": 2.276671369503967,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 297.44319832583255
+  },
+  "Extra: heat loss growing with T\u00b2": {
+   "sideways_nm": 9.834367848501135,
+   "height_nm": 39.68423075157088,
+   "height_ratio": 0.7960878186294134,
+   "sideways_ratio": 0.9705661891151184,
+   "beats_full_height": 7,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 203.50364022571233
+  },
+  "3 bodies (stage, holder, frame)": {
+   "sideways_nm": 23.179445264954367,
+   "height_nm": 103.84443011022137,
+   "height_ratio": 2.379507671730187,
+   "sideways_ratio": 2.338733610215386,
+   "beats_full_height": 0,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 195.16125034300592
+  },
+  "2 bodies (stage, holder)": {
+   "sideways_nm": 36.14560694728131,
+   "height_nm": 136.46408845933436,
+   "height_ratio": 3.4025516058465097,
+   "sideways_ratio": 3.9928329388369166,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 309.11627703569445
+  },
+  "No sample": {
+   "sideways_nm": 11.84556676780819,
+   "height_nm": 43.08663135206575,
+   "height_ratio": 0.8486910754898661,
+   "sideways_ratio": 1.0009741408024846,
+   "beats_full_height": 6,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 213.4761755829619
+  },
+  "No holder": {
+   "sideways_nm": 8.528595428846172,
+   "height_nm": 33.182732551886374,
+   "height_ratio": 0.8636915369082993,
+   "sideways_ratio": 0.8608458895118457,
+   "beats_full_height": 4,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 194.4924964954351
+  },
+  "No scanner": {
+   "sideways_nm": 23.188268393213455,
+   "height_nm": 89.10802960979915,
+   "height_ratio": 2.0259747016436918,
+   "sideways_ratio": 1.9317216795251715,
+   "beats_full_height": 1,
+   "beats_full_sideways": 2,
+   "cooling_forecast": 211.45681398798473
+  },
+  "No tip mount": {
+   "sideways_nm": 14.997569227426958,
+   "height_nm": 64.09383512920394,
+   "height_ratio": 1.404837549989241,
+   "sideways_ratio": 1.3014537501899757,
+   "beats_full_height": 2,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 215.54914910689618
+  },
+  "No frame": {
+   "sideways_nm": 12.001822164223093,
+   "height_nm": 60.85222606761816,
+   "height_ratio": 1.3303059329924014,
+   "sideways_ratio": 1.050544864466067,
+   "beats_full_height": 2,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 251.65922975588256
+  },
+  "No stage to sample link": {
+   "sideways_nm": 17.07076990788964,
+   "height_nm": 56.860086126075,
+   "height_ratio": 1.3050861444709725,
+   "sideways_ratio": 1.4071893459513467,
+   "beats_full_height": 3,
+   "beats_full_sideways": 2,
+   "cooling_forecast": 234.36550865632995
+  },
+  "No stage to holder link": {
+   "sideways_nm": 44.43468424548897,
+   "height_nm": 136.5149647294129,
+   "height_ratio": 4.168020710840292,
+   "sideways_ratio": 4.5169814090601,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 121.48320682140113
+  },
+  "No holder to scanner link": {
+   "sideways_nm": 22.195907442860396,
+   "height_nm": 109.77390186712287,
+   "height_ratio": 2.263159443012292,
+   "sideways_ratio": 2.0208059451832394,
+   "beats_full_height": 1,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 214.7082109552244
+  },
+  "No scanner to frame link": {
+   "sideways_nm": 7.076624026273912,
+   "height_nm": 41.84419886451871,
+   "height_ratio": 0.9613348272816576,
+   "sideways_ratio": 0.7874513165885945,
+   "beats_full_height": 3,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 224.70439730649124
+  },
+  "No sample to tip mount link": {
+   "sideways_nm": 16.40073415949187,
+   "height_nm": 59.29977156892481,
+   "height_ratio": 1.4467107892072144,
+   "sideways_ratio": 1.5226476182579998,
+   "beats_full_height": 2,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 216.7673284176115
+  },
+  "No tip mount to frame link": {
+   "sideways_nm": 9.81234035604548,
+   "height_nm": 44.37969568201613,
+   "height_ratio": 1.0829095594510836,
+   "sideways_ratio": 0.8350068975361172,
+   "beats_full_height": 3,
+   "beats_full_sideways": 6,
+   "cooling_forecast": 164.57216001615578
+  },
+  "No stage to ambient link": {
+   "sideways_nm": 10.805581568903378,
+   "height_nm": 48.43842157656422,
+   "height_ratio": 1.0788118031004237,
+   "sideways_ratio": 1.0034605183384673,
+   "beats_full_height": 5,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 194.1831739613234
+  },
+  "No holder to ambient link": {
+   "sideways_nm": 8.067940950012316,
+   "height_nm": 33.11812810824057,
+   "height_ratio": 0.7637968223243399,
+   "sideways_ratio": 0.8549647681751102,
+   "beats_full_height": 6,
+   "beats_full_sideways": 4,
+   "cooling_forecast": 83.12617236156488
+  },
+  "No frame to ambient link": {
+   "sideways_nm": 8.865665619156012,
+   "height_nm": 39.71781274931295,
+   "height_ratio": 0.954305521446351,
+   "sideways_ratio": 0.9532948117332075,
+   "beats_full_height": 3,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 187.98619883163252
+  },
+  "Wrong wiring 1": {
+   "sideways_nm": 10.831895247518364,
+   "height_nm": 54.14375399834822,
+   "height_ratio": 1.356109555651104,
+   "sideways_ratio": 1.1699070324689385,
+   "beats_full_height": 3,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 227.5755135712531
+  },
+  "Wrong wiring 2": {
+   "sideways_nm": 58.89642799737129,
+   "height_nm": 300.2706338078966,
+   "height_ratio": 6.944058615390501,
+   "sideways_ratio": 5.38953942509338,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 279.2486550289865
+  },
+  "Wrong wiring 3": {
+   "sideways_nm": 21.14981619879392,
+   "height_nm": 71.49956286600278,
+   "height_ratio": 1.6741484377125877,
+   "sideways_ratio": 1.7195549509485815,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 272.2274000793002
+  },
+  "Wrong wiring 4": {
+   "sideways_nm": 11.02688009703379,
+   "height_nm": 43.92234542428257,
+   "height_ratio": 1.133647809180952,
+   "sideways_ratio": 1.0868745467887473,
+   "beats_full_height": 2,
+   "beats_full_sideways": 3,
+   "cooling_forecast": 167.08675180918726
+  },
+  "Wrong wiring 5": {
+   "sideways_nm": 41.7942292914298,
+   "height_nm": 144.80122338747614,
+   "height_ratio": 3.65326878929137,
+   "sideways_ratio": 4.31013847106793,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 177.21315811409815
+  },
+  "Wrong wiring 6": {
+   "sideways_nm": 12.823219217669573,
+   "height_nm": 54.73187946241393,
+   "height_ratio": 1.366158127548433,
+   "sideways_ratio": 1.2945955356025605,
+   "beats_full_height": 2,
+   "beats_full_sideways": 2,
+   "cooling_forecast": 120.52042994107511
+  },
+  "Wrong wiring 7": {
+   "sideways_nm": 11.011315836138278,
+   "height_nm": 40.10457793671835,
+   "height_ratio": 0.8844719211715056,
+   "sideways_ratio": 0.9105464434915388,
+   "beats_full_height": 4,
+   "beats_full_sideways": 6,
+   "cooling_forecast": 141.51265447953838
+  },
+  "Wrong wiring 8": {
+   "sideways_nm": 9.61709233656308,
+   "height_nm": 51.546431649569584,
+   "height_ratio": 1.2682207700263017,
+   "sideways_ratio": 1.0827424923111426,
+   "beats_full_height": 2,
+   "beats_full_sideways": 4,
+   "cooling_forecast": 281.3145682952535
+  },
+  "Wrong wiring 9": {
+   "sideways_nm": 64.27075677750335,
+   "height_nm": 299.7080327482307,
+   "height_ratio": 7.243281480813523,
+   "sideways_ratio": 6.720008348843439,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 255.84098008328905
+  },
+  "Wrong wiring 10": {
+   "sideways_nm": 41.99762407648076,
+   "height_nm": 142.7781344074988,
+   "height_ratio": 3.678663842305996,
+   "sideways_ratio": 4.274653054135284,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 110.3989518653674
+  },
+  "Wrong wiring 11": {
+   "sideways_nm": 11.636388170588946,
+   "height_nm": 60.2192149215414,
+   "height_ratio": 1.2849788459074218,
+   "sideways_ratio": 1.0115828179863144,
+   "beats_full_height": 2,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 287.8205504236243
+  },
+  "Wrong wiring 12": {
+   "sideways_nm": 42.11333912938653,
+   "height_nm": 143.5968883045469,
+   "height_ratio": 3.7047004308836393,
+   "sideways_ratio": 4.307723536304249,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 102.89844533166728
+  },
+  "Wrong wiring 13": {
+   "sideways_nm": 12.103653671294516,
+   "height_nm": 51.321915545153985,
+   "height_ratio": 0.9740135438313644,
+   "sideways_ratio": 0.9683247473856099,
+   "beats_full_height": 4,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 179.95941413531398
+  },
+  "Wrong wiring 14": {
+   "sideways_nm": 10.40614475129246,
+   "height_nm": 46.072659893179676,
+   "height_ratio": 0.9225657482359418,
+   "sideways_ratio": 0.9388958381866745,
+   "beats_full_height": 3,
+   "beats_full_sideways": 6,
+   "cooling_forecast": 170.12772948135282
+  },
+  "Wrong wiring 15": {
+   "sideways_nm": 10.91177256022098,
+   "height_nm": 59.837825797254766,
+   "height_ratio": 1.2782276418015652,
+   "sideways_ratio": 0.9593121336687612,
+   "beats_full_height": 2,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 272.0311503225575
+  },
+  "Wrong wiring 16": {
+   "sideways_nm": 9.192665371598114,
+   "height_nm": 37.02750473760808,
+   "height_ratio": 0.6950757682991614,
+   "sideways_ratio": 0.7804850653327363,
+   "beats_full_height": 4,
+   "beats_full_sideways": 6,
+   "cooling_forecast": 146.45831987588684
+  },
+  "Wrong wiring 17": {
+   "sideways_nm": 44.15301509742193,
+   "height_nm": 203.69226523022832,
+   "height_ratio": 4.637500274913665,
+   "sideways_ratio": 4.979277231006864,
+   "beats_full_height": 2,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 205.65790240761095
+  },
+  "Wrong wiring 18": {
+   "sideways_nm": 41.47226311628094,
+   "height_nm": 129.81873486918172,
+   "height_ratio": 3.8393681868774046,
+   "sideways_ratio": 4.09260543438022,
+   "beats_full_height": 1,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 171.57630300782404
+  },
+  "Wrong wiring 19": {
+   "sideways_nm": 11.984589938835246,
+   "height_nm": 48.48089348773293,
+   "height_ratio": 1.1953913982234423,
+   "sideways_ratio": 1.0837505006372556,
+   "beats_full_height": 3,
+   "beats_full_sideways": 5,
+   "cooling_forecast": 142.70707133865477
+  },
+  "Wrong wiring 20": {
+   "sideways_nm": 13.427012752866993,
+   "height_nm": 34.409107120364055,
+   "height_ratio": 0.7402862425175578,
+   "sideways_ratio": 1.0209391872055846,
+   "beats_full_height": 7,
+   "beats_full_sideways": 4,
+   "cooling_forecast": 165.95629978532583
+  },
+  "No physics: delayed setpoint": {
+   "sideways_nm": 23.190692668458368,
+   "height_nm": 162.3046726878324,
+   "height_ratio": 3.7813124827200233,
+   "sideways_ratio": 2.239273998025912,
+   "beats_full_height": 0,
+   "beats_full_sideways": 1,
+   "cooling_forecast": 294.57911595977873
+  },
+  "No physics: curved (Gaussian process)": {
+   "sideways_nm": 25.83993749414836,
+   "height_nm": 171.31573634157968,
+   "height_ratio": 4.151319414007611,
+   "sideways_ratio": 2.7251249488462608,
+   "beats_full_height": 0,
+   "beats_full_sideways": 0,
+   "cooling_forecast": 502.6173304595816
+  },
+  "No physics: live sensors": {
+   "sideways_nm": 3.814958033397777,
+   "height_nm": 19.136593534404604,
+   "height_ratio": 0.3987559153407197,
+   "sideways_ratio": 0.3657410712833731,
+   "beats_full_height": 7,
+   "beats_full_sideways": 7,
+   "cooling_forecast": 128.808003115665
+  }
+ },
+ "restarts": [
+  {
+   "peak_K": {
+    "stage": 55.54,
+    "sample": 49.75,
+    "holder": 19.72,
+    "scanner": 5.92,
+    "tip_mount": 24.32,
+    "frame": 2.73
+   },
+   "links": {
+    "stage-sample": 0.3409,
+    "stage-holder": 0.0515,
+    "holder-scanner": 0.1111,
+    "scanner-frame": 0.4193,
+    "sample-tip_mount": 0.0704,
+    "tip_mount-frame": 0.0809,
+    "stage-ambient": 0.047,
+    "holder-ambient": 0.0107,
+    "frame-ambient": 0.5762
+   },
+   "scan_error_nm": [
+    4.802780375073793,
+    24.888118612133162
+   ],
+   "fit_error_in_noise_units": 8.724452231094814,
+   "peak_drift_nm": [
+    360.2,
+    273.6,
+    3129.4
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.54,
+    "sample": 49.97,
+    "holder": 19.73,
+    "scanner": 6.0,
+    "tip_mount": 14.33,
+    "frame": 2.97
+   },
+   "links": {
+    "stage-sample": 0.4359,
+    "stage-holder": 0.051,
+    "holder-scanner": 0.1011,
+    "scanner-frame": 0.4004,
+    "sample-tip_mount": 0.0634,
+    "tip_mount-frame": 0.1902,
+    "stage-ambient": 0.0394,
+    "holder-ambient": 0.0169,
+    "frame-ambient": 0.5947
+   },
+   "scan_error_nm": [
+    4.415248630435128,
+    24.596116929549343
+   ],
+   "fit_error_in_noise_units": 8.37289592971971,
+   "peak_drift_nm": [
+    359.8,
+    273.8,
+    3113.4
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.66,
+    "sample": 55.32,
+    "holder": 19.84,
+    "scanner": 6.53,
+    "tip_mount": 29.26,
+    "frame": 0.25
+   },
+   "links": {
+    "stage-sample": 0.827,
+    "stage-holder": 0.0474,
+    "holder-scanner": 0.0224,
+    "scanner-frame": 0.0218,
+    "sample-tip_mount": 0.0055,
+    "tip_mount-frame": 0.0006,
+    "stage-ambient": 0.0486,
+    "holder-ambient": 0.0654,
+    "frame-ambient": 0.1508
+   },
+   "scan_error_nm": [
+    3.374255943518305,
+    16.4511177809925
+   ],
+   "fit_error_in_noise_units": 6.421286057120924,
+   "peak_drift_nm": [
+    358.3,
+    276.2,
+    3094.3
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.56,
+    "sample": 52.44,
+    "holder": 19.73,
+    "scanner": 5.87,
+    "tip_mount": 22.94,
+    "frame": 2.92
+   },
+   "links": {
+    "stage-sample": 0.7581,
+    "stage-holder": 0.0514,
+    "holder-scanner": 0.1061,
+    "scanner-frame": 0.4329,
+    "sample-tip_mount": 0.0716,
+    "tip_mount-frame": 0.102,
+    "stage-ambient": 0.0452,
+    "holder-ambient": 0.0135,
+    "frame-ambient": 0.5923
+   },
+   "scan_error_nm": [
+    4.8720273813018435,
+    22.822556280649206
+   ],
+   "fit_error_in_noise_units": 8.611460344748759,
+   "peak_drift_nm": [
+    359.7,
+    273.6,
+    3112.5
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.55,
+    "sample": 50.3,
+    "holder": 19.74,
+    "scanner": 5.92,
+    "tip_mount": 12.16,
+    "frame": 2.98
+   },
+   "links": {
+    "stage-sample": 0.4667,
+    "stage-holder": 0.0508,
+    "holder-scanner": 0.099,
+    "scanner-frame": 0.4071,
+    "sample-tip_mount": 0.0602,
+    "tip_mount-frame": 0.2373,
+    "stage-ambient": 0.0379,
+    "holder-ambient": 0.0177,
+    "frame-ambient": 0.5929
+   },
+   "scan_error_nm": [
+    4.67888771353199,
+    24.75460644276802
+   ],
+   "fit_error_in_noise_units": 8.591781626911352,
+   "peak_drift_nm": [
+    359.6,
+    274.3,
+    3113.5
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.59,
+    "sample": 52.94,
+    "holder": 19.72,
+    "scanner": 5.96,
+    "tip_mount": 11.19,
+    "frame": 2.65
+   },
+   "links": {
+    "stage-sample": 0.6663,
+    "stage-holder": 0.0517,
+    "holder-scanner": 0.118,
+    "scanner-frame": 0.4333,
+    "sample-tip_mount": 0.0397,
+    "tip_mount-frame": 0.1822,
+    "stage-ambient": 0.0425,
+    "holder-ambient": 0.0064,
+    "frame-ambient": 0.5911
+   },
+   "scan_error_nm": [
+    4.91697817456552,
+    23.02300346411897
+   ],
+   "fit_error_in_noise_units": 8.691501807016067,
+   "peak_drift_nm": [
+    359.8,
+    273.9,
+    3110.3
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.56,
+    "sample": 50.38,
+    "holder": 19.72,
+    "scanner": 5.99,
+    "tip_mount": 17.93,
+    "frame": 2.41
+   },
+   "links": {
+    "stage-sample": 0.2701,
+    "stage-holder": 0.0517,
+    "holder-scanner": 0.1214,
+    "scanner-frame": 0.4096,
+    "sample-tip_mount": 0.0385,
+    "tip_mount-frame": 0.0776,
+    "stage-ambient": 0.0457,
+    "holder-ambient": 0.0043,
+    "frame-ambient": 0.5574
+   },
+   "scan_error_nm": [
+    4.8374652813642225,
+    25.686623559851235
+   ],
+   "fit_error_in_noise_units": 9.010805522377671,
+   "peak_drift_nm": [
+    360.8,
+    273.6,
+    3121.2
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.6,
+    "sample": 54.91,
+    "holder": 19.72,
+    "scanner": 6.01,
+    "tip_mount": 18.05,
+    "frame": 2.74
+   },
+   "links": {
+    "stage-sample": 2.8995,
+    "stage-holder": 0.0514,
+    "holder-scanner": 0.112,
+    "scanner-frame": 0.4131,
+    "sample-tip_mount": 0.05,
+    "tip_mount-frame": 0.1147,
+    "stage-ambient": 0.0461,
+    "holder-ambient": 0.0102,
+    "frame-ambient": 0.5815
+   },
+   "scan_error_nm": [
+    4.9548077565820625,
+    23.77124840027195
+   ],
+   "fit_error_in_noise_units": 8.790719511395302,
+   "peak_drift_nm": [
+    360.1,
+    273.6,
+    3111.9
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.58,
+    "sample": 53.0,
+    "holder": 19.72,
+    "scanner": 5.93,
+    "tip_mount": 22.34,
+    "frame": 2.77
+   },
+   "links": {
+    "stage-sample": 0.8163,
+    "stage-holder": 0.0516,
+    "holder-scanner": 0.1103,
+    "scanner-frame": 0.4195,
+    "sample-tip_mount": 0.0609,
+    "tip_mount-frame": 0.0921,
+    "stage-ambient": 0.0453,
+    "holder-ambient": 0.0113,
+    "frame-ambient": 0.5819
+   },
+   "scan_error_nm": [
+    4.945061092619382,
+    26.904111675018047
+   ],
+   "fit_error_in_noise_units": 9.363161322865748,
+   "peak_drift_nm": [
+    360.0,
+    273.7,
+    3118.0
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.56,
+    "sample": 52.22,
+    "holder": 19.71,
+    "scanner": 5.95,
+    "tip_mount": 22.89,
+    "frame": 2.71
+   },
+   "links": {
+    "stage-sample": 0.5813,
+    "stage-holder": 0.0519,
+    "holder-scanner": 0.1192,
+    "scanner-frame": 0.442,
+    "sample-tip_mount": 0.0578,
+    "tip_mount-frame": 0.0815,
+    "stage-ambient": 0.0492,
+    "holder-ambient": 0.0059,
+    "frame-ambient": 0.5946
+   },
+   "scan_error_nm": [
+    4.588043768889411,
+    23.161850642318825
+   ],
+   "fit_error_in_noise_units": 8.457612044047366,
+   "peak_drift_nm": [
+    359.8,
+    273.4,
+    3115.0
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.59,
+    "sample": 54.65,
+    "holder": 19.73,
+    "scanner": 6.01,
+    "tip_mount": 27.85,
+    "frame": 2.82
+   },
+   "links": {
+    "stage-sample": 2.4522,
+    "stage-holder": 0.0514,
+    "holder-scanner": 0.1048,
+    "scanner-frame": 0.3916,
+    "sample-tip_mount": 0.0746,
+    "tip_mount-frame": 0.0768,
+    "stage-ambient": 0.048,
+    "holder-ambient": 0.0153,
+    "frame-ambient": 0.5651
+   },
+   "scan_error_nm": [
+    5.098393374302019,
+    26.69368547790495
+   ],
+   "fit_error_in_noise_units": 9.388037550010898,
+   "peak_drift_nm": [
+    360.3,
+    273.7,
+    3109.4
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.52,
+    "sample": 49.93,
+    "holder": 19.71,
+    "scanner": 5.9,
+    "tip_mount": 29.69,
+    "frame": 2.93
+   },
+   "links": {
+    "stage-sample": 0.4044,
+    "stage-holder": 0.0518,
+    "holder-scanner": 0.112,
+    "scanner-frame": 0.4527,
+    "sample-tip_mount": 0.1013,
+    "tip_mount-frame": 0.0751,
+    "stage-ambient": 0.0534,
+    "holder-ambient": 0.0103,
+    "frame-ambient": 0.5982
+   },
+   "scan_error_nm": [
+    4.600034177399186,
+    24.492301991829603
+   ],
+   "fit_error_in_noise_units": 8.750250935024821,
+   "peak_drift_nm": [
+    359.6,
+    273.4,
+    3111.4
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.55,
+    "sample": 50.79,
+    "holder": 19.75,
+    "scanner": 5.96,
+    "tip_mount": 19.29,
+    "frame": 3.09
+   },
+   "links": {
+    "stage-sample": 0.5762,
+    "stage-holder": 0.0505,
+    "holder-scanner": 0.0905,
+    "scanner-frame": 0.3759,
+    "sample-tip_mount": 0.0799,
+    "tip_mount-frame": 0.1501,
+    "stage-ambient": 0.0369,
+    "holder-ambient": 0.0233,
+    "frame-ambient": 0.5847
+   },
+   "scan_error_nm": [
+    4.792274982329931,
+    23.7452167331182
+   ],
+   "fit_error_in_noise_units": 8.301895727822215,
+   "peak_drift_nm": [
+    360.1,
+    273.9,
+    3115.2
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.56,
+    "sample": 53.35,
+    "holder": 19.7,
+    "scanner": 5.9,
+    "tip_mount": 31.37,
+    "frame": 2.82
+   },
+   "links": {
+    "stage-sample": 1.0102,
+    "stage-holder": 0.0521,
+    "holder-scanner": 0.118,
+    "scanner-frame": 0.4605,
+    "sample-tip_mount": 0.0835,
+    "tip_mount-frame": 0.0626,
+    "stage-ambient": 0.0584,
+    "holder-ambient": 0.0068,
+    "frame-ambient": 0.588
+   },
+   "scan_error_nm": [
+    4.77434828316195,
+    23.322985862514194
+   ],
+   "fit_error_in_noise_units": 8.571565386053583,
+   "peak_drift_nm": [
+    359.8,
+    273.4,
+    3109.9
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.53,
+    "sample": 48.97,
+    "holder": 19.72,
+    "scanner": 5.98,
+    "tip_mount": 22.36,
+    "frame": 2.77
+   },
+   "links": {
+    "stage-sample": 0.304,
+    "stage-holder": 0.0516,
+    "holder-scanner": 0.1127,
+    "scanner-frame": 0.4211,
+    "sample-tip_mount": 0.0688,
+    "tip_mount-frame": 0.091,
+    "stage-ambient": 0.0474,
+    "holder-ambient": 0.0101,
+    "frame-ambient": 0.5844
+   },
+   "scan_error_nm": [
+    4.685772812181912,
+    25.425352491229837
+   ],
+   "fit_error_in_noise_units": 8.777499831210157,
+   "peak_drift_nm": [
+    360.0,
+    273.5,
+    3127.8
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.62,
+    "sample": 54.37,
+    "holder": 19.75,
+    "scanner": 6.98,
+    "tip_mount": 1.4,
+    "frame": 0.08
+   },
+   "links": {
+    "stage-sample": 0.1018,
+    "stage-holder": 0.0476,
+    "holder-scanner": 0.0218,
+    "scanner-frame": 0.0146,
+    "sample-tip_mount": 0.0015,
+    "tip_mount-frame": 0.0593,
+    "stage-ambient": 0.0364,
+    "holder-ambient": 0.0671,
+    "frame-ambient": 1.6023
+   },
+   "scan_error_nm": [
+    6.2863279743637825,
+    22.840119551290446
+   ],
+   "fit_error_in_noise_units": 7.70587858959268,
+   "peak_drift_nm": [
+    356.8,
+    274.2,
+    3087.5
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.54,
+    "sample": 49.48,
+    "holder": 19.72,
+    "scanner": 5.97,
+    "tip_mount": 22.32,
+    "frame": 2.62
+   },
+   "links": {
+    "stage-sample": 0.2921,
+    "stage-holder": 0.0516,
+    "holder-scanner": 0.1137,
+    "scanner-frame": 0.4079,
+    "sample-tip_mount": 0.0593,
+    "tip_mount-frame": 0.0795,
+    "stage-ambient": 0.0466,
+    "holder-ambient": 0.0092,
+    "frame-ambient": 0.5666
+   },
+   "scan_error_nm": [
+    4.859496171865771,
+    24.815420562146063
+   ],
+   "fit_error_in_noise_units": 8.771800449757798,
+   "peak_drift_nm": [
+    360.5,
+    273.6,
+    3126.7
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.67,
+    "sample": 55.4,
+    "holder": 19.85,
+    "scanner": 6.48,
+    "tip_mount": 29.62,
+    "frame": 0.2
+   },
+   "links": {
+    "stage-sample": 1.0565,
+    "stage-holder": 0.0473,
+    "holder-scanner": 0.0219,
+    "scanner-frame": 0.0211,
+    "sample-tip_mount": 0.0055,
+    "tip_mount-frame": 0.0005,
+    "stage-ambient": 0.0493,
+    "holder-ambient": 0.0655,
+    "frame-ambient": 0.2771
+   },
+   "scan_error_nm": [
+    3.4233195351126766,
+    16.105699649452532
+   ],
+   "fit_error_in_noise_units": 6.29354420689791,
+   "peak_drift_nm": [
+    358.2,
+    276.2,
+    3095.2
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.6,
+    "sample": 55.15,
+    "holder": 19.71,
+    "scanner": 5.88,
+    "tip_mount": 19.84,
+    "frame": 2.75
+   },
+   "links": {
+    "stage-sample": 4.3406,
+    "stage-holder": 0.0519,
+    "holder-scanner": 0.1174,
+    "scanner-frame": 0.4542,
+    "sample-tip_mount": 0.0512,
+    "tip_mount-frame": 0.101,
+    "stage-ambient": 0.0457,
+    "holder-ambient": 0.0067,
+    "frame-ambient": 0.6026
+   },
+   "scan_error_nm": [
+    4.695449635455533,
+    26.609470693587827
+   ],
+   "fit_error_in_noise_units": 9.079266192511055,
+   "peak_drift_nm": [
+    359.7,
+    273.5,
+    3107.8
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.57,
+    "sample": 52.17,
+    "holder": 19.72,
+    "scanner": 5.95,
+    "tip_mount": 17.38,
+    "frame": 2.73
+   },
+   "links": {
+    "stage-sample": 0.5767,
+    "stage-holder": 0.0516,
+    "holder-scanner": 0.1141,
+    "scanner-frame": 0.4286,
+    "sample-tip_mount": 0.0514,
+    "tip_mount-frame": 0.1171,
+    "stage-ambient": 0.0461,
+    "holder-ambient": 0.0087,
+    "frame-ambient": 0.5856
+   },
+   "scan_error_nm": [
+    4.931929109834816,
+    27.77943453233567
+   ],
+   "fit_error_in_noise_units": 9.473808953628849,
+   "peak_drift_nm": [
+    359.9,
+    273.7,
+    3124.2
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.6,
+    "sample": 54.65,
+    "holder": 19.73,
+    "scanner": 6.1,
+    "tip_mount": 23.46,
+    "frame": 2.59
+   },
+   "links": {
+    "stage-sample": 1.9744,
+    "stage-holder": 0.0512,
+    "holder-scanner": 0.1081,
+    "scanner-frame": 0.3667,
+    "sample-tip_mount": 0.0527,
+    "tip_mount-frame": 0.0756,
+    "stage-ambient": 0.0476,
+    "holder-ambient": 0.0131,
+    "frame-ambient": 0.5394
+   },
+   "scan_error_nm": [
+    5.500272033399076,
+    30.57399653964523
+   ],
+   "fit_error_in_noise_units": 9.991318327886015,
+   "peak_drift_nm": [
+    361.0,
+    273.8,
+    3109.5
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.58,
+    "sample": 52.76,
+    "holder": 19.74,
+    "scanner": 6.02,
+    "tip_mount": 16.22,
+    "frame": 2.94
+   },
+   "links": {
+    "stage-sample": 0.8653,
+    "stage-holder": 0.0507,
+    "holder-scanner": 0.0966,
+    "scanner-frame": 0.3751,
+    "sample-tip_mount": 0.062,
+    "tip_mount-frame": 0.1631,
+    "stage-ambient": 0.0382,
+    "holder-ambient": 0.0197,
+    "frame-ambient": 0.5786
+   },
+   "scan_error_nm": [
+    5.032621548947927,
+    24.18066750539909
+   ],
+   "fit_error_in_noise_units": 8.282833310623417,
+   "peak_drift_nm": [
+    360.1,
+    274.0,
+    3114.5
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.57,
+    "sample": 52.75,
+    "holder": 19.75,
+    "scanner": 5.93,
+    "tip_mount": 23.64,
+    "frame": 2.98
+   },
+   "links": {
+    "stage-sample": 0.9142,
+    "stage-holder": 0.0508,
+    "holder-scanner": 0.0958,
+    "scanner-frame": 0.3882,
+    "sample-tip_mount": 0.0793,
+    "tip_mount-frame": 0.1081,
+    "stage-ambient": 0.0407,
+    "holder-ambient": 0.02,
+    "frame-ambient": 0.5794
+   },
+   "scan_error_nm": [
+    4.836709692825965,
+    23.762487955448417
+   ],
+   "fit_error_in_noise_units": 9.088771196955426,
+   "peak_drift_nm": [
+    360.1,
+    273.8,
+    3115.2
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.57,
+    "sample": 51.99,
+    "holder": 19.74,
+    "scanner": 6.01,
+    "tip_mount": 15.92,
+    "frame": 2.79
+   },
+   "links": {
+    "stage-sample": 0.5992,
+    "stage-holder": 0.051,
+    "holder-scanner": 0.1028,
+    "scanner-frame": 0.3833,
+    "sample-tip_mount": 0.055,
+    "tip_mount-frame": 0.1445,
+    "stage-ambient": 0.0405,
+    "holder-ambient": 0.0158,
+    "frame-ambient": 0.5699
+   },
+   "scan_error_nm": [
+    5.0256985233662945,
+    30.11623305866317
+   ],
+   "fit_error_in_noise_units": 10.158553624999744,
+   "peak_drift_nm": [
+    360.2,
+    273.9,
+    3136.6
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.57,
+    "sample": 52.41,
+    "holder": 19.73,
+    "scanner": 5.97,
+    "tip_mount": 25.45,
+    "frame": 2.65
+   },
+   "links": {
+    "stage-sample": 0.6207,
+    "stage-holder": 0.0514,
+    "holder-scanner": 0.1103,
+    "scanner-frame": 0.3985,
+    "sample-tip_mount": 0.0619,
+    "tip_mount-frame": 0.0712,
+    "stage-ambient": 0.0483,
+    "holder-ambient": 0.0113,
+    "frame-ambient": 0.5561
+   },
+   "scan_error_nm": [
+    5.1840829627457525,
+    21.620422538760668
+   ],
+   "fit_error_in_noise_units": 8.473583943580378,
+   "peak_drift_nm": [
+    360.6,
+    273.7,
+    3115.4
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.58,
+    "sample": 53.72,
+    "holder": 19.72,
+    "scanner": 5.94,
+    "tip_mount": 27.08,
+    "frame": 2.76
+   },
+   "links": {
+    "stage-sample": 1.1641,
+    "stage-holder": 0.0515,
+    "holder-scanner": 0.1094,
+    "scanner-frame": 0.4137,
+    "sample-tip_mount": 0.0695,
+    "tip_mount-frame": 0.0736,
+    "stage-ambient": 0.0501,
+    "holder-ambient": 0.0118,
+    "frame-ambient": 0.568
+   },
+   "scan_error_nm": [
+    5.0966125376417315,
+    21.764121024924336
+   ],
+   "fit_error_in_noise_units": 8.540474500907301,
+   "peak_drift_nm": [
+    360.3,
+    273.6,
+    3111.9
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.55,
+    "sample": 51.05,
+    "holder": 19.74,
+    "scanner": 6.0,
+    "tip_mount": 9.93,
+    "frame": 3.0
+   },
+   "links": {
+    "stage-sample": 0.5505,
+    "stage-holder": 0.0508,
+    "holder-scanner": 0.0986,
+    "scanner-frame": 0.3963,
+    "sample-tip_mount": 0.0571,
+    "tip_mount-frame": 0.3166,
+    "stage-ambient": 0.0378,
+    "holder-ambient": 0.0183,
+    "frame-ambient": 0.5939
+   },
+   "scan_error_nm": [
+    4.672416790854331,
+    25.968775705910353
+   ],
+   "fit_error_in_noise_units": 8.632387998686355,
+   "peak_drift_nm": [
+    359.7,
+    274.0,
+    3114.0
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.59,
+    "sample": 54.66,
+    "holder": 19.71,
+    "scanner": 5.91,
+    "tip_mount": 23.02,
+    "frame": 2.79
+   },
+   "links": {
+    "stage-sample": 2.264,
+    "stage-holder": 0.0518,
+    "holder-scanner": 0.1152,
+    "scanner-frame": 0.4454,
+    "sample-tip_mount": 0.0589,
+    "tip_mount-frame": 0.0884,
+    "stage-ambient": 0.0485,
+    "holder-ambient": 0.0082,
+    "frame-ambient": 0.5953
+   },
+   "scan_error_nm": [
+    4.724473788956103,
+    26.725886667333327
+   ],
+   "fit_error_in_noise_units": 9.13581370511033,
+   "peak_drift_nm": [
+    359.8,
+    273.5,
+    3108.1
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.56,
+    "sample": 53.17,
+    "holder": 19.87,
+    "scanner": 6.38,
+    "tip_mount": 30.64,
+    "frame": 0.06
+   },
+   "links": {
+    "stage-sample": 0.0871,
+    "stage-holder": 0.0471,
+    "holder-scanner": 0.0207,
+    "scanner-frame": 0.019,
+    "sample-tip_mount": 0.0063,
+    "tip_mount-frame": 0.0006,
+    "stage-ambient": 0.0509,
+    "holder-ambient": 0.0658,
+    "frame-ambient": 1.8021
+   },
+   "scan_error_nm": [
+    4.372066889101188,
+    15.781325138243181
+   ],
+   "fit_error_in_noise_units": 6.418853579643037,
+   "peak_drift_nm": [
+    358.0,
+    275.0,
+    3096.9
+   ]
+  },
+  {
+   "peak_K": {
+    "stage": 55.67,
+    "sample": 55.46,
+    "holder": 19.86,
+    "scanner": 6.4,
+    "tip_mount": 29.66,
+    "frame": 0.08
+   },
+   "links": {
+    "stage-sample": 1.3305,
+    "stage-holder": 0.0473,
+    "holder-scanner": 0.021,
+    "scanner-frame": 0.0195,
+    "sample-tip_mount": 0.0056,
+    "tip_mount-frame": 0.0005,
+    "stage-ambient": 0.0486,
+    "holder-ambient": 0.0659,
+    "frame-ambient": 1.2636
+   },
+   "scan_error_nm": [
+    3.7752692386939324,
+    16.2422922017032
+   ],
+   "fit_error_in_noise_units": 6.438121266587113,
+   "peak_drift_nm": [
+    358.1,
+    276.2,
+    3098.6
+   ]
+  }
+ ],
+ "seconds": 238
+}

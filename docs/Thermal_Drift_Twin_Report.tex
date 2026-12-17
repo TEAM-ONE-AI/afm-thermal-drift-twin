@@ -1,0 +1,167 @@
+% Thermal drift twin for AFM: 2-page report for MIC Hackathon 3, challenge 2.10 (Team One).
+% Build:   cd docs && tectonic Thermal_Drift_Twin_Report.tex          (or xelatex / lualatex; the fonts are in brand/fonts)
+% Figures: uv run python -m scripts.report_figures
+% Numbers: every number here is checked against the results by `uv run python -m scripts.reproduce`.
+\documentclass[9pt]{extarticle}
+\usepackage[letterpaper,top=0.5in,bottom=0.5in,left=0.6in,right=0.6in]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{calc}
+\usepackage[hidelinks]{hyperref}
+
+% ------------------------------------------------------------ Team One tokens (Paper theme)
+\definecolor{paper}{HTML}{F4F2EC}
+\definecolor{ink}{HTML}{0E110F}
+\definecolor{inkmuted}{HTML}{565C58}
+\definecolor{rule}{HTML}{D6D2C7}
+\definecolor{green}{HTML}{1F5A3D}
+\definecolor{greentint}{HTML}{DDE7DF}
+\pagecolor{paper}
+\color{ink}
+
+\setmathfont{latinmodern-math.otf}
+\defaultfontfeatures{Path=brand/fonts/}
+\setmainfont{geist-latin-400-normal.ttf}[BoldFont=geist-latin-600-normal.ttf]
+\newfontfamily\serif{newsreader-latin-400-normal.ttf}[ItalicFont=newsreader-latin-400-italic.ttf]
+\newcommand{\serifit}{\serif\itshape}
+\newfontfamily\mono{geist-mono-latin-400-normal.ttf}
+\newfontfamily\monomed{geist-mono-latin-500-normal.ttf}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.6pt}
+\setlength{\columnsep}{0.26in}
+\pagestyle{empty}
+
+% the brand corner: a line stepping down and right
+\newcommand{\cornermark}{\textcolor{green}{\rule{0.7pt}{0.62em}\kern-0.7pt\rule{0.5em}{0.7pt}}}
+% section label (mono, green number, muted word) + serif heading
+\newcommand{\sect}[3]{%
+  \par\vspace{5pt}%
+  {\fontsize{7}{8}\monomed\cornermark\hspace{4pt}\textcolor{green}{#1}\hspace{3pt}\textcolor{inkmuted}{— \MakeUppercase{#2}}}\par
+  \vspace{1pt}{\fontsize{12.5}{14}\serif #3}\par\vspace{1pt}}
+% key result: green corner along the full left and bottom edges, green-tint field
+\newcommand{\keyresult}[1]{%
+  \par\noindent\begingroup\setlength{\fboxsep}{0pt}%
+  \sbox0{\colorbox{greentint}{\parbox{\linewidth-1.4pt}{\vspace{6pt}\hspace*{8pt}%
+    \parbox{\linewidth-16pt}{#1}\vspace{6pt}}}}%
+  \textcolor{green}{\rule[-\dp0]{1.4pt}{\ht0+\dp0}}\usebox0\par\nointerlineskip
+  \noindent\textcolor{green}{\rule{\linewidth}{1.4pt}}\endgroup\par}
+\newcommand{\figcap}[2]{{\fontsize{7.3}{9}\selectfont{\mono FIG.~#1}\hspace{5pt}\textcolor{inkmuted}{#2}\par}}
+\newcommand{\vect}[1]{\symbf{#1}}
+
+\begin{document}
+\fontsize{8.3}{10.2}\selectfont
+
+% ============================================================ header
+\noindent
+\begin{minipage}[b]{0.86\textwidth}
+  {\fontsize{7}{8}\monomed\textcolor{inkmuted}{MIC HACKATHON 3 · CHALLENGE 2.10 · TEAM ONE}}\par\vspace{5pt}
+  {\fontsize{19}{21}\serif When heat bends the image: a digital twin\\[1pt] of thermal drift in atomic force microscopy}\par\vspace{5pt}
+  {\fontsize{10}{12.5}\serifit Heat makes the sample creep under the tip. We model how heat moves through the microscope, fit the model from ordinary scans, and predict the creep of the next heating run before it starts.}\par\vspace{4pt}
+  {\fontsize{7.3}{9}\mono\textcolor{inkmuted}{Team: Anders Källberg, Eduard Duta-Costache, John Tember}}\par\vspace{1pt}
+  {\fontsize{7.3}{9}\mono\href{https://github.com/TEAM-ONE-AI/afm-thermal-drift-twin}{\textcolor{green}{github.com/TEAM-ONE-AI/afm-thermal-drift-twin}}}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.11\textwidth}\raggedleft
+  \includegraphics[width=0.62in]{brand/team-one-logo.png}
+\end{minipage}\par
+\vspace{6pt}{\color{rule}\rule{\textwidth}{0.5pt}}\par\vspace{6pt}
+
+\keyresult{%
+{\fontsize{7}{8}\monomed\textcolor{inkmuted}{SUMMARY}}\par\vspace{2pt}
+When an AFM stage is heated, the parts of the microscope warm and expand at different speeds, and the sample creeps under the tip by hundreds of nanometres. Because an image is recorded line by line over minutes, this creep (drift) bends and tilts the image. We built a small model of the microscope that turns a heating plan into drift, and we fit it from ordinary scans, without extra sensors. Its forecast has three uses: plan the heating before a run, steer the tip during a scan, and repair the image after it. There is no real data in this challenge, so we tested it on simulated microscopes that the model had never seen. For a new heating plan it predicted the drift during one 4-minute scan to within a median of 2.6~nm in height and 0.55~nm sideways, about 100 times better than assuming the drift keeps its recent speed (353 and 58~nm).}
+
+\vspace{4pt}
+\begin{multicols}{2}
+
+% ============================================================ 01
+\sect{01}{Problem}{Why heating bends the image}
+An AFM scans one line per second, so a 256-line image takes over four minutes. If the sample moves during that time, each line is recorded at a slightly different place. A steady sideways movement shears the image, a changing one bends it, and a vertical movement adds a slope.
+
+Heating the stage causes exactly this movement. The stage, sample, holder, scanner, tip mount and frame all warm and expand, but at different speeds, so the sample keeps moving even after the stage has reached its target temperature. The challenge asks for a model (a ``digital twin'') that takes a heating plan and predicts the temperatures, four thermometer readings on the holder, the drift in $x$, $y$, $z$, and the image a scan would record.
+
+% ============================================================ 02
+\sect{02}{Model}{Six parts that store and pass on heat}
+The twin treats the microscope as six parts. Each part stores heat, and nine paths carry heat between parts or to the room (FIG.~0). A controller heats the stage along the plan; cooling happens by itself.
+\par\vspace{2pt}{\centering\includegraphics[width=0.85\linewidth]{figures/report_model_network.png}\par}
+{\fontsize{7}{8.6}\selectfont{\mono FIG.~0}\hspace{4pt}\textcolor{inkmuted}{The heat model: which parts pass heat to which.}\par}\vspace{2pt}
+When a part warms by $\Delta T_i$, it pushes the sample by a fixed amount $\vect{c}_i$ per kelvin, in $x$, $y$ and $z$. The drift is the sum of these pushes:
+\[ \vect{d}(t) = \sum_{i=1}^{6} \vect{c}_i\, \Delta T_i(t). \]
+Slow parts such as the frame keep warming after the stage has stopped, so the drift continues during the hold. The twin also predicts what four thermometers on the holder would read.
+
+Some values are taken as known: how much heat each part can store, how the thermometers respond, the controller, and a cantilever bending of 5~nm per kelvin of tip-mount warming (reported, not used). The other 27 numbers are fitted for each microscope: the 9 heat paths and the 18 pushes (six parts, three directions).
+
+% ============================================================ 03
+\sect{03}{Calibration}{Fitting the model from ordinary scans}
+To fit one microscope, we take one image while everything is cold and still: the reference. Then we heat the stage once (40~K at 4~K/min, 30~min hold, cooling) and keep scanning, 25 images in all (FIG.~1).
+
+We cut each image into strips of 16 lines and slide each strip over the reference until it lines up. How far it had to slide is how far the sample had moved at that moment. Each scan line also gets its own small height offset, as real AFM lines do. This gives a measured drift curve. We then adjust the 27 numbers until the model's drift matches this curve, keeping each number near its handbook value. No thermometers are needed.
+
+\textbf{Three ways to fit.} The same twin can be fitted to (1) the drift read from the scans, as above, our default; (2) the four holder thermometers plus one tracked surface spot, instead of the scans; or (3) the scans and the thermometers at once. Thermometers inform the heat paths; the pushes need a measured movement. Scans alone fit best (TABLE~1; both at once: 3.5 against 2.1~nm on a further test).
+
+% ============================================================ 04
+\sect{04}{Test}{Predicting drift on microscopes it has never seen}
+There is no real data, so we simulate the microscopes. A hidden simulator plays the instrument: it has its own secret values, and two out of three are built differently from our model (heat that spreads gradually through each part, or eight parts joined at random with slow creep). It moves a real AFM image of copper particles, and we record simulated scans with noise.
+
+For each of 60 hidden microscopes we (1) make its calibration scans, (2) fit the twin to them, (3) ask the twin for the drift under a new, random heating plan and lock that prediction with a checksum, and (4) only then compare it with the hidden microscope's true drift. We compare drift, not parameters, because the hidden microscopes often have no matching parameters.
+
+The score is how many nanometres of drift a method gets wrong during one 256~s scan:
+\[ s_z = \sqrt{\tfrac{1}{N}\textstyle\sum_k \big(e_z(t_k+\tau) - e_z(t_k)\big)^2}, \]
+with $e$ the predicted minus the true drift, $\tau = 256$~s, and scans started every minute ($s_{xy}$ likewise sideways). We ran a fresh test and a harder one, in which the microscopes differ more from our textbook values, have creep, random wobble and a swinging room temperature, and give noisier images.
+\vspace{3pt}
+{\centering\fontsize{7.4}{9.2}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{\mono fresh} & \multicolumn{2}{c}{\mono harder} \\
+{\mono Method} & {\mono $s_z$} & {\mono $s_{xy}$} & {\mono $b_z$} & {\mono $s_z$} & {\mono $s_{xy}$} \\
+\midrule
+\emph{Baselines:} No correction & 422 & 67 & 22 & 426 & 77 \\
+Constant speed (last 2 min) & 353 & 58 & 22 & 287 & 72 \\
+Live thermometers$^{*}$ & 19 & 3.7 & 7.8 & 22 & 6.4 \\
+No heat physics, same images & 90 & 13 & 17 & 114 & 23 \\
+\emph{Ours:} twin, thermometers + spot & 15 & 3.8 & 3.2 & 20 & 6.7 \\
+\textcolor{green}{Ours: twin, images} & \textcolor{green}{2.6} & \textcolor{green}{0.55} & \textcolor{green}{0.59} & \textcolor{green}{7.4} & \textcolor{green}{2.5} \\
+\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+{\fontsize{7.3}{9}\selectfont{\mono TABLE 1}\hspace{5pt}\textcolor{inkmuted}{Median of 60 microscopes, nm. $b_z$: $s_z$ after removing a line in time. 95\,\% bootstrap interval for ours, fresh $s_z$: 2.0–3.7. $^{*}$Drift predicted from the four thermometer readings during the scan, so it cannot forecast. No heat physics: a generic fit, the heating plan smoothed over eight time scales (20~s to 2~h) and weighted, fitted to the same image drift as ours.}\par}
+\vspace{3pt}
+
+% ============================================================ 05
+\sect{05}{Results}{What we found}
+\textbf{The forecast is about 100 times better than the simple guess} (TABLE~1, FIG.~2). It beats it on all 60 microscopes. On the harder microscopes it is 7.4~nm in height and 2.5~nm sideways.
+
+\textbf{The physics does the work.} A model without heat physics, fitted to exactly the same image data, gets 90~nm wrong.
+
+\textbf{Where it failed, and the fix.} On the harder tests the prediction failed on 4 to 7 of 60 microscopes: the strip matching mistook the random height offsets of the scan lines for movement and lost track. One offset per line fixed this (TABLE~1 predates the fix): fixed, a new fresh test gave 2.0 and 0.60~nm, and a new harder one 6.4 and 2.4~nm, with 0 of 60 failed.
+
+\textbf{What the twin gives you: three uses of one forecast.}
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\item \textbf{Before the run, plan the heating.} Heating 40~K fast and scanning at once lets the sample rise 840~nm during the scan; ten times slower, 268~nm; fast, then waiting 41~min, 19~nm (FIG.~2d).
+\item \textbf{During the scan, steer the tip} by the forecast drift, so it stays over the spot it should image.
+\item \textbf{After the scan, repair the image} by moving each pixel back to where the tip really was.
+\end{enumerate}
+With steering or repair there is no need to wait: heating fast and scanning at once leaves 23~nm instead of 864~nm.
+
+% ============================================================ 06
+\sect{06}{Limits}{What this does not show}
+Everything is simulated, and we wrote both the model and the test microscopes. Real microscopes add effects we did not simulate, such as tip shape, feedback errors and piezo creep. Next we need a real instrument and error bars on the forecast.
+
+{\fontsize{7}{8}\monomed\textcolor{inkmuted}{REFERENCES}}\par
+{\fontsize{6.8}{8.4}\selectfont\textcolor{inkmuted}{[1] D. Alikin, Thermal drift digital twin, challenge 2.10, MIC Hackathon 3 (2026), and references therein. [2] Mosse et al., Ultramicroscopy (2026), doi:10.1016/j.ultramic.2026.114416: predictive drift compensation in STEM. Surface: AFM image of copper nanoparticles by Dr Anatoly, Wikimedia Commons, CC BY 4.0, adapted.}\par}
+
+\end{multicols}
+
+\vspace{1pt}
+{\centering\includegraphics[width=0.88\textwidth]{figures/report_fig1_calibration.png}\par}\par\vspace{2pt}
+\figcap{1}{The calibration run of one microscope (40~K at 4~K/min, 30~min hold). (a) The six parts and (b) the four holder thermometers, readings (dots) and fitted twin (lines). (c) Reference image and (d) a scan 34~min into heating. (e to g) The drift read from strips of 16 lines (dots) lies on the hidden truth (grey); the twin fitted to it (green) follows both. Shaded: heater on.}
+\vspace{3pt}
+{\centering\includegraphics[width=0.85\textwidth]{figures/report_fig2_results.png}\par}\par\vspace{2pt}
+\figcap{2}{The fresh locked test (seed 20261220). (a) A median hidden microscope: forecast (green) on true $z$ drift (ochre). (b, c) Drift missed in one scan, all 60 microscopes, log scale, bars are medians. (d) $z$ drift in one scan after heating fast, slowly, and fast with a 41~min hold.}
+
+\end{document}

@@ -1,0 +1,550 @@
+{
+  "prediction": {
+    "setup": {
+      "peak_drift_nm": [
+        533.5,
+        57.9,
+        4022.1
+      ],
+      "rms_error_nm_textbook": [
+        44.8,
+        29.9,
+        270.8
+      ],
+      "rms_error_nm_fitted": [
+        0.2,
+        0.2,
+        1.2
+      ]
+    },
+    "held_out": {
+      "peak_drift_nm": [
+        638.4,
+        61.2,
+        5237.8
+      ],
+      "rms_error_nm_textbook": [
+        41.7,
+        38.1,
+        293.3
+      ],
+      "rms_error_nm_fitted": [
+        0.3,
+        0.5,
+        3.2
+      ]
+    }
+  },
+  "peak_temperature_rise_held_out_K": {
+    "instrument": {
+      "stage": 55.7,
+      "sample": 53.7,
+      "holder": 20.1,
+      "scanner": 7.3,
+      "tip_mount": 13.0,
+      "frame": 0.8,
+      "clamp": 7.3
+    },
+    "twin": {
+      "stage": 55.6,
+      "sample": 54.2,
+      "holder": 20.3,
+      "scanner": 10.9,
+      "tip_mount": 5.3,
+      "frame": 1.1
+    }
+  },
+  "held_out_error_as_share_of_peak": {
+    "instruments": 10,
+    "median_xyz": [
+      0.0006,
+      0.0024,
+      0.0005
+    ],
+    "worst_xyz": [
+      0.0012,
+      0.0082,
+      0.0007
+    ]
+  },
+  "other_instruments_held_out": [
+    {
+      "peak_drift_nm": [
+        365.3,
+        164.2,
+        3437.7
+      ],
+      "rms_error_nm_textbook": [
+        108.9,
+        18.5,
+        544.3
+      ],
+      "rms_error_nm_fitted": [
+        0.3,
+        0.1,
+        1.6
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        627.4,
+        102.0,
+        4660.5
+      ],
+      "rms_error_nm_textbook": [
+        17.6,
+        19.3,
+        157.1
+      ],
+      "rms_error_nm_fitted": [
+        0.4,
+        0.3,
+        1.5
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        328.4,
+        199.0,
+        5471.9
+      ],
+      "rms_error_nm_textbook": [
+        128.2,
+        36.3,
+        379.4
+      ],
+      "rms_error_nm_fitted": [
+        0.4,
+        0.2,
+        3.7
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        502.4,
+        121.5,
+        4185.7
+      ],
+      "rms_error_nm_textbook": [
+        53.8,
+        25.6,
+        220.9
+      ],
+      "rms_error_nm_fitted": [
+        0.4,
+        0.5,
+        2.5
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        583.8,
+        146.7,
+        5662.8
+      ],
+      "rms_error_nm_textbook": [
+        46.7,
+        19.5,
+        534.7
+      ],
+      "rms_error_nm_fitted": [
+        0.4,
+        0.3,
+        2.1
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        805.3,
+        227.2,
+        3178.6
+      ],
+      "rms_error_nm_textbook": [
+        96.3,
+        63.0,
+        658.3
+      ],
+      "rms_error_nm_fitted": [
+        0.4,
+        0.2,
+        2.2
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        829.9,
+        293.3,
+        4106.9
+      ],
+      "rms_error_nm_textbook": [
+        108.1,
+        92.7,
+        251.1
+      ],
+      "rms_error_nm_fitted": [
+        0.5,
+        0.3,
+        2.5
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        653.9,
+        132.0,
+        4989.0
+      ],
+      "rms_error_nm_textbook": [
+        69.6,
+        15.4,
+        324.5
+      ],
+      "rms_error_nm_fitted": [
+        0.3,
+        0.4,
+        1.6
+      ]
+    },
+    {
+      "peak_drift_nm": [
+        902.8,
+        144.5,
+        5020.8
+      ],
+      "rms_error_nm_textbook": [
+        137.0,
+        32.8,
+        196.8
+      ],
+      "rms_error_nm_fitted": [
+        0.5,
+        0.4,
+        1.7
+      ]
+    }
+  ],
+  "scans": {
+    "during heating": {
+      "drift_over_scan_nm": [
+        289.0,
+        -26.8,
+        3066.8
+      ],
+      "rms_position_error_nm": {
+        "uncorrected": [
+          162.1,
+          16.1,
+          1721.4
+        ],
+        "constant_velocity": [
+          84.9,
+          1.4,
+          1094.4
+        ],
+        "twin": [
+          0.3,
+          1.9,
+          7.3
+        ]
+      },
+      "repaired_afterwards": {
+        "levelled_image_error_nm": 0.22,
+        "share_of_wanted_area_measured": 0.925
+      },
+      "levelled_image_error_nm": {
+        "uncorrected": 10.63,
+        "twin": 0.31
+      }
+    },
+    "start of hold": {
+      "drift_over_scan_nm": [
+        101.9,
+        0.9,
+        805.2
+      ],
+      "rms_position_error_nm": {
+        "uncorrected": [
+          56.3,
+          5.5,
+          532.9
+        ],
+        "constant_velocity": [
+          124.2,
+          18.8,
+          1372.8
+        ],
+        "twin": [
+          1.2,
+          1.3,
+          10.8
+        ]
+      },
+      "repaired_afterwards": {
+        "levelled_image_error_nm": 0.23,
+        "share_of_wanted_area_measured": 0.967
+      },
+      "levelled_image_error_nm": {
+        "uncorrected": 5.55,
+        "twin": 0.29
+      }
+    },
+    "end of hold": {
+      "drift_over_scan_nm": [
+        46.8,
+        -5.5,
+        177.4
+      ],
+      "rms_position_error_nm": {
+        "uncorrected": [
+          28.3,
+          3.2,
+          108.0
+        ],
+        "constant_velocity": [
+          7.8,
+          0.8,
+          34.4
+        ],
+        "twin": [
+          0.1,
+          0.2,
+          2.0
+        ]
+      },
+      "repaired_afterwards": {
+        "levelled_image_error_nm": 0.13,
+        "share_of_wanted_area_measured": 0.982
+      },
+      "levelled_image_error_nm": {
+        "uncorrected": 3.21,
+        "twin": 0.22
+      }
+    },
+    "during cooling": {
+      "drift_over_scan_nm": [
+        -148.0,
+        10.4,
+        -1793.9
+      ],
+      "rms_position_error_nm": {
+        "uncorrected": [
+          81.3,
+          6.0,
+          1005.8
+        ],
+        "constant_velocity": [
+          32.9,
+          4.8,
+          475.1
+        ],
+        "twin": [
+          0.2,
+          0.5,
+          2.1
+        ]
+      },
+      "repaired_afterwards": {
+        "levelled_image_error_nm": 0.15,
+        "share_of_wanted_area_measured": 0.956
+      },
+      "levelled_image_error_nm": {
+        "uncorrected": 7.16,
+        "twin": 0.23
+      }
+    }
+  },
+  "minutes_to_wait_for_sideways_drift_below_limit": {
+    "2.0": 33.0,
+    "4.0": 38.0,
+    "10.0": 40.0,
+    "20.0": 41.0
+  },
+  "drift_over_one_scan_started_at_cooling_by_hold_min": {
+    "5": [
+      -62.5,
+      7.9,
+      -930.1
+    ],
+    "15": [
+      -90.2,
+      9.9,
+      -1055.0
+    ],
+    "30": [
+      -101.1,
+      10.9,
+      -1097.4
+    ],
+    "60": [
+      -107.8,
+      12.6,
+      -1115.9
+    ],
+    "120": [
+      -110.8,
+      13.4,
+      -1123.1
+    ]
+  },
+  "heating_plans_on_the_stand_in_sideways_z_nm": {
+    "fast": {
+      "uncorrected": [
+        60.4,
+        864.4
+      ],
+      "corrected": [
+        3.06,
+        23.07
+      ]
+    },
+    "slow": {
+      "uncorrected": [
+        48.9,
+        270.6
+      ],
+      "corrected": [
+        0.21,
+        2.16
+      ]
+    },
+    "fast, then wait": {
+      "uncorrected": [
+        7.5,
+        15.8
+      ],
+      "corrected": [
+        0.42,
+        3.49
+      ]
+    }
+  },
+  "drift_over_one_scan_by_heating_plan_nm": {
+    "Heat fast, scan at once (20 \u00b0C per minute)": {
+      "sideways": 58.9,
+      "height": 840.4
+    },
+    "Heat slowly, scan at once (2 \u00b0C per minute)": {
+      "sideways": 48.7,
+      "height": 268.1
+    },
+    "Heat fast, then hold (20 \u00b0C per minute, wait 41 min)": {
+      "sideways": 7.9,
+      "height": 19.3
+    }
+  },
+  "repeat_cycle_difference_nm": {
+    "stand-in instrument, cycle 2 against 1": [
+      21.6,
+      5.8,
+      59.9
+    ],
+    "stand-in instrument, cycle 3 against 1": [
+      22.1,
+      5.9,
+      61.2
+    ],
+    "twin, cycle 2 against 1": [
+      21.7,
+      5.9,
+      60.5
+    ],
+    "twin, cycle 3 against 1": [
+      22.1,
+      6.1,
+      61.8
+    ]
+  },
+  "repeat_cycle_twin_error_rms_xyz_nm": {
+    "cycle 1": [
+      0.2,
+      0.2,
+      1.2
+    ],
+    "cycle 2": [
+      0.5,
+      0.2,
+      4.6
+    ],
+    "cycle 3": [
+      0.5,
+      0.2,
+      4.7
+    ]
+  },
+  "effect_of_25_percent_change_rms_xyz_nm": {
+    "stage heat capacity": [
+      2.7,
+      0.3,
+      23.5
+    ],
+    "sample heat capacity": [
+      1.0,
+      0.4,
+      7.6
+    ],
+    "holder heat capacity": [
+      6.2,
+      3.3,
+      56.0
+    ],
+    "scanner heat capacity": [
+      10.7,
+      1.0,
+      29.5
+    ],
+    "tip mount heat capacity": [
+      6.1,
+      3.1,
+      10.9
+    ],
+    "frame heat capacity": [
+      6.2,
+      1.8,
+      15.1
+    ],
+    "stage to sample link": [
+      0.5,
+      0.3,
+      3.5
+    ],
+    "stage to holder link": [
+      15.9,
+      7.7,
+      138.7
+    ],
+    "holder to scanner link": [
+      24.4,
+      7.3,
+      25.1
+    ],
+    "scanner to frame link": [
+      18.2,
+      0.9,
+      56.7
+    ],
+    "sample to tip mount link": [
+      19.3,
+      10.0,
+      33.2
+    ],
+    "tip mount to frame link": [
+      14.4,
+      7.4,
+      25.7
+    ],
+    "stage to ambient link": [
+      3.4,
+      0.4,
+      28.5
+    ],
+    "holder to ambient link": [
+      2.2,
+      0.8,
+      19.9
+    ],
+    "frame to ambient link": [
+      8.8,
+      2.5,
+      22.2
+    ]
+  }
+}

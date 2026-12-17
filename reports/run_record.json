@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "when_utc": "2026-12-17T21:57:30+00:00",
+  "seed": 20261215,
+  "python": "3.15.1",
+  "machine": "arm64",
+  "system": "Darwin",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "sha256": {
+    "config/config.toml": "69967f426118fac4aa8ddd5e4bacc93c048aec5c69c637d055e0022bc9cc9d44",
+    "scripts/run.py": "bb6cd7f01146681a7e49e062896ed4d5ebedf6af741d4348d16131a0190e97bf",
+    "src/thermal_drift_twin/__init__.py": "07e6b46ca2ebace21be6ab0191fd00db7253d7cdd5fc12af92a46b4ef092967e",
+    "src/thermal_drift_twin/figures.py": "0cffb8ce35d5cbdf87542089240e4bc615c4811e0645942c19f86d631b9931d2",
+    "src/thermal_drift_twin/images.py": "10bffa902ee9f408e8b90cf4056fb41aa72e17c1227a261c5d200b44bc651808",
+    "src/thermal_drift_twin/instrument.py": "8fc3492f7b8e409fe27f48b2b51afbf8cf81bbb5e64a4ecbffc577a4dad01652",
+    "src/thermal_drift_twin/paths.py": "68940e5f7bbe3dc9bc7152347861affdab19a672c7dd9c10adfca7dcbb066b2f",
+    "src/thermal_drift_twin/rivals.py": "9cbfd64538918bc926abc75db3708b46a844a0ff515c50e71e55f771fe48a299",
+    "src/thermal_drift_twin/scan.py": "caa43ba40e439793d7ac4ab7c918fb607a3371d02425fb887db6b144222056d6",
+    "src/thermal_drift_twin/surface.py": "3cadaeedc506d7b2d0aacb07b57f11a4ece81b5ab5abf930b9f6e0c7dcf62597",
+    "src/thermal_drift_twin/thermal.py": "8c8304949d73e328382d21b3e8710ddd82b1a169a3f20d5769edf6e8bd8dbfb4",
+    "src/thermal_drift_twin/twin.py": "5cf3dcbef6d1a46858bc52c5bf1c55d36b5d0b65a58c93cb9183325cb627dc0f",
+    "uv.lock": "5682ab9bc4e00d4f27e429801ad1af11978dfdf84c5ace8a3b28b3170f8c5cd4"
+  }
+}

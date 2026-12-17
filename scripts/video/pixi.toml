@@ -1,0 +1,17 @@
+# Environment for the video only (Manim needs cairo, pango and ffmpeg, which uv cannot install).
+# The study itself uses uv (pyproject.toml). Run from the repository root:
+#   pixi run --manifest-path scripts/video/pixi.toml video
+[workspace]
+name = "drift-video"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "osx-64", "linux-64", "win-64"]
+
+[dependencies]
+python = "3.14.11.*"
+manim = "0.22.1.*"
+numpy = "2.5.5.*"
+scipy = "1.18.1.*"
+matplotlib-base = "3.11.2.*"
+
+[tasks]
+video = { cmd = "python scripts/video/explainer.py", cwd = "../.." }
